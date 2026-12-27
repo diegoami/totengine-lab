@@ -8,7 +8,7 @@
 
 **What counts as success.** A difference is called sure below 0.01 and likely below 0.05 in the exact test of the pairs. The 28 questions share their one-bot games, so they are not independent.
 
-**Limits.** Some versions of the Fall of Rome play the same games seed for seed (the Vandals' and Visigoths' with the original's AI for all), so they must not be added up.
+**Limits.** Some versions of the Fall of Rome play the same games seed for seed (the Vandals' and Visigoths' with the original's AI for all), so they must not be added up. Constantine was measured before the engine read two of its events apart (pull request 900) and plays differently since; its rows hold for the commit named here only.
 
 **Scenario.** The seven versions of the Fall of Rome, AE 1200 BC, Hannibal, Roman Civil Wars, Constantine. **Engine.** Commit `6089c79f`; fixed before play: line-ups, seeds 1 to 12, what is compared.
 

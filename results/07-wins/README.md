@@ -10,7 +10,7 @@
 
 **Limits.** The game named for a win is the first seed with the best verdict, not a typical one; the share of wins says how likely it is. Scenarios without objectives cannot be won and are not here.
 
-**Scenario.** Every scenario of the two installations that sets objectives. **Engine.** Alexander, American Revolution, Great War, Napoleon, American Civil War and Crusades: `11dc4157`; the others `ec784b70`. Four games of each line-up of the first group came out the same on the second.
+**Scenario.** Every scenario of the two installations that sets objectives. **Engine.** Alexander, American Revolution, Great War, Napoleon, American Civil War and Crusades: `11dc4157`; the others `ec784b70` or, since engine pull request 902, `310854f6`. Four games of each finished line-up were played again on `310854f6`: where they changed, the scenario is marked below. One line-up of Hannibal and two of World War II were not among them.
 
 ## Arms
 
@@ -40,6 +40,20 @@
 | Alexander the Great: the original's AI for all | `original-units-1` |  | 1-24 | Macedonian Greeks | 7 | 8 | 7 to 13 | 0, 0, 24 |
 | Alexander the Great: ToTEngine's own for all | `builtin-1` |  | 1-24 | Macedonian Greeks | 7 | 0 | 0 to 8 | 0, 0, 24 |
 | Alexander the Great: the original's for the Macedonian Greeks, ToTEngine's own for the others | `builtin-1,1=original-units-1` |  | 1-24 | Macedonian Greeks | 7 | 22 | 13 to 29 | 16, 7, 1 |
+| Hannibal: the original's AI for all | `original-units-1` |  | 1-24 | Carthaginians | 12 | 18 | 15 to 23 | 0, 0, 24 |
+| Hannibal: ToTEngine's own for all | `builtin-1` |  | 1-24 | Carthaginians | 12 | 15 | 14 to 17 | 0, 0, 24 |
+| Hannibal: the original's for the Carthaginians, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | Carthaginians | 12 | 20 | 15 to 29 | 0, 1, 23 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Roman Senate | 13 | 13 | 11 to 16 | 0, 17, 7 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Syrian Legions | 2 | 2 | 0 to 6 | 0, 0, 24 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Gauls | 3 | 6 | 2 to 9 | 0, 0, 24 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Egyptians | 9 | 10 | 10 to 13 | 0, 1, 23 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Parthians | 7 | 10 | 8 to 12 | 0, 0, 24 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Spanish Legions | 4 | 0 | 0 to 5 | 0, 0, 24 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Cisalpine Legions | 2 | 2 | 0 to 5 | 0, 0, 24 |
+| The Fall of Rome, the West Romans' version: the original's AI for all | `original-units-1` |  | 1-24 | West Romans | 35 | 30.5 | 11 to 40 | 2, 8, 14 |
+| The Fall of Rome, the West Romans' version: ToTEngine's own for all | `builtin-1` |  | 1-24 | West Romans | 35 | 20.5 | 11 to 29 | 0, 0, 24 |
+| The Fall of Rome, the West Romans' version: the original's for the West Romans, ToTEngine's own for the others | `builtin-1,1=original-units-1` |  | 1-24 | West Romans | 35 | 52 | 45 to 61 | 24, 0, 0 |
+| The Fall of Rome, the Byzantines' version: the original's AI for all | `original-units-1` |  | 1-24 | Byzantines | 31 | 32 | 2 to 42 | 0, 7, 17 |
 | The Crusades: the original's AI for all | `original-units-1` |  | 1-24 | Seljuk Turks | 22 | 3 | 0 to 36 | 0, 1, 23 |
 | The Crusades: ToTEngine's own for all | `builtin-1` |  | 1-24 | Seljuk Turks | 22 | 31 | 0 to 42 | 3, 10, 11 |
 | The Crusades: the original's for the Seljuk Turks, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | Seljuk Turks | 22 | 50 | 48 to 52 | 24, 0, 0 |
@@ -111,7 +125,47 @@ Of the Multiplayer Gold Edition: copy `SCENARIO/ALEXANDR` from there to `Scenari
 cargo run --release -p totui --bin totplay -- --watch=Scenario/ALEXANDR/Alexandr.scn --seed=1 --bots=builtin-1,1=original-units-1 --follow=1
 ```
 
+### Hannibal
+
+No win. The best game: the Carthaginians, stalemate with 29 points, the original's for the Carthaginians, ToTEngine's own for the others.
+
+```bash
+cargo run --release -p totui --bin totplay -- --watch=Scenario/Hannibal/Hannibal.scn --seed=2 --bots=builtin-1,6=original-units-1 --follow=6
+```
+
+### Roman Civil Wars
+
+No win. The best game: the Roman Senate, stalemate with 16 points, the original's AI for all.
+
+```bash
+cargo run --release -p totui --bin totplay -- "--watch=Scenario/Roman Civil Wars/RomCivWars.SCN" --seed=17 --bots=original-units-1 --follow=1
+```
+
+### The Fall of Rome, the West Romans' version
+
+**West Romans**: decisive victory with 61 points, the original's for the West Romans, ToTEngine's own for the others. They win 24 of 24 games so.
+
+```bash
+cargo run --release -p totui --bin totplay -- --watch=FallRome/SCN/ROMFALL_WRE.scn --seed=1 --bots=builtin-1,1=original-units-1 --follow=1
+```
+
+**West Romans, the closest contest**: marginal victory with 40 points, the original's AI for all. They win 2 of 24 games so.
+
+```bash
+cargo run --release -p totui --bin totplay -- --watch=FallRome/SCN/ROMFALL_WRE.scn --seed=16 --bots=original-units-1 --follow=1
+```
+
+### The Fall of Rome, the Byzantines' version
+
+No win. The best game: the Byzantines, stalemate with 42 points, the original's AI for all.
+
+```bash
+cargo run --release -p totui --bin totplay -- --watch=FallRome/SCN/ROMFALL_ERE.scn --seed=9 --bots=original-units-1 --follow=6
+```
+
 ### The Crusades
+
+> **Measured before engine pull request 902; the commands do not give these games any more.** Since then an event of this scenario moves the computer's units as its author meant. It is played again.
 
 Of the Multiplayer Gold Edition: copy `SCENARIO/CRUSADES` from there to `Scenario/CRUSADES` in your Test of Time installation.
 
@@ -129,6 +183,8 @@ cargo run --release -p totui --bin totplay -- --watch=Scenario/CRUSADES/crusades
 
 ### The American Revolution
 
+> **Measured before engine pull request 902; the commands do not give these games any more.** A fault of the original's AI was found in this scenario besides: once the space-race wonder stands, the cities of those who know the advance for a spaceship part choose nothing new to build. So its results are not sound; they are played again after the repair.
+
 Of the Multiplayer Gold Edition: copy `SCENARIO/INDEPEND` from there to `Scenario/INDEPEND` in your Test of Time installation.
 
 **British**: decisive victory with 31 points, the original's for the British, ToTEngine's own for the others. They win 24 of 24 games so.
@@ -144,6 +200,8 @@ cargo run --release -p totui --bin totplay -- --watch=Scenario/INDEPEND/independ
 ```
 
 ### The Age of Napoleon
+
+> **Measured before engine pull request 902; the commands do not give these games any more.** A fault of the original's AI was found in this scenario besides: once the space-race wonder stands, the cities of those who know the advance for a spaceship part choose nothing new to build. So its results are not sound; they are played again after the repair.
 
 Of the Multiplayer Gold Edition: copy `SCENARIO/NAPOLEON` from there to `Scenario/NAPOLEON` in your Test of Time installation.
 
@@ -161,6 +219,8 @@ cargo run --release -p totui --bin totplay -- --watch=Scenario/NAPOLEON/napoleon
 
 ### The American Civil War
 
+> **Measured before engine pull request 902; the commands do not give these games any more.** Since then an event of this scenario moves the computer's units as its author meant. It is played again.
+
 Of the Multiplayer Gold Edition: copy `SCENARIO/CIVILWAR` from there to `Scenario/CIVILWAR` in your Test of Time installation.
 
 **Federals**: decisive victory with 54 points, the original's for the Federals, ToTEngine's own for the others. They win 21 of 24 games so.
@@ -170,6 +230,8 @@ cargo run --release -p totui --bin totplay -- --watch=Scenario/CIVILWAR/civilwar
 ```
 
 ### The Great War
+
+> **Measured before engine pull request 902; the commands do not give these games any more.** Since then an event of this scenario moves the computer's units as its author meant. It is played again.
 
 Of the Multiplayer Gold Edition: copy `SCENARIO/WW1` from there to `Scenario/WW1` in your Test of Time installation.
 
@@ -191,4 +253,4 @@ cargo run --release -p totui --bin totplay -- --watch=Scenario/WWII/WWII.SCN --s
 
 ## Still being played
 
-The Rise of Rome, Hannibal, Roman Civil Wars, Constantine, The Fall of Rome, The Fall of Rome, the West Romans' version, The Fall of Rome, the Byzantines' version, The Fall of Rome, the Huns' version, The Fall of Rome, the Vandals' version, The Fall of Rome, the Visigoths' version, The Fall of Rome, the Francs' version, The Fall of Rome, the Anglo-Saxons' version, The Fall of Great Kesh, Jihad, the Rise of Islam, The Conquest of Britain, The Mongol Horde, East Wind, Rain, Total War, The Alien Invasion, Atolon, Zeus, Hidden.
+The Rise of Rome, Roman Civil Wars, Constantine, The Fall of Rome, The Fall of Rome, the Byzantines' version, The Fall of Rome, the Huns' version, The Fall of Rome, the Vandals' version, The Fall of Rome, the Visigoths' version, The Fall of Rome, the Francs' version, The Fall of Rome, the Anglo-Saxons' version, The Fall of Great Kesh, Jihad, the Rise of Islam, The Conquest of Britain, The Mongol Horde, East Wind, Rain, Total War, The Alien Invasion, Atolon, Zeus, Hidden.
