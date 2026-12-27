@@ -1,0 +1,236 @@
+{
+ "title": "The same scenario in two applications",
+ "question": "Do the same sides come out ahead when a scenario is played by the original's AI ported to ToTEngine and by Multiplayer Gold's own AI in the OpenCiv2 lab?",
+ "answer": "Not played yet.",
+ "short": "Not played yet.",
+ "success": "Fixed before a game of the other application was seen; ToTEngine's own games were known. Four scenarios, seeds 1 to 24 in each application, one computer player in all seats. Ten sides are compared, those whose objectives decide: a side differs if chance alone is under 0.005 (0.05 shared among ten), else no difference is shown, which is not the same as none.",
+ "limits": "Two things differ at once, the application and its rules on the one side and the AI on the other: ToTEngine plays by Test of Time's rules with the AI of Test of Time, the OpenCiv2 lab reads the same files into Multiplayer Gold's game. A difference does not say which of the two made it. Seeds have nothing in common between applications.",
+ "scenario": "The Fall of Rome (`FallRome/ROMFALL.scn`), Bronze Age 1200 BC, Constantine, Hannibal",
+ "engine": "ToTEngine as in [the wins](../07-wins/README.md); the OpenCiv2 lab: to come",
+ "engine_short": "to come",
+ "civs": {},
+ "arms": [
+  {
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "file": "FallRome/ROMFALL.scn",
+   "names": {
+    "1": "West Romans",
+    "2": "Anglo-Saxons",
+    "3": "Francs",
+    "4": "Vandals",
+    "5": "Visigoths",
+    "6": "Byzantines",
+    "7": "Huns"
+   },
+   "name": "The Fall of Rome: ToTEngine",
+   "games": "../07-wins/fallrome_romfall.original-units-1.jsonl",
+   "civs": [
+    1
+   ],
+   "title": "The Fall of Rome"
+  },
+  {
+   "name": "The Fall of Rome: OpenCiv2 lab",
+   "title": "The Fall of Rome",
+   "scenario": "The Fall of Rome",
+   "age": "Ancient",
+   "application": "OpenCiv2 lab",
+   "lineup": "mge-ai",
+   "seeds": "1-24",
+   "games": "fall-of-rome.openciv2.jsonl",
+   "civs": [
+    1
+   ],
+   "names": {
+    "1": "West Romans",
+    "2": "Anglo-Saxons",
+    "3": "Francs",
+    "4": "Vandals",
+    "5": "Visigoths",
+    "6": "Byzantines",
+    "7": "Huns"
+   },
+   "commit": "0000000000000000000000000000000000000000",
+   "command": "to come",
+   "pending": true
+  },
+  {
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   },
+   "name": "Bronze Age, Ancient Empires 1200 BC: ToTEngine",
+   "games": "../07-wins/scenario_tot_ae-1200bc_ae-1200b.original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "title": "Bronze Age, Ancient Empires 1200 BC"
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: OpenCiv2 lab",
+   "title": "Bronze Age, Ancient Empires 1200 BC",
+   "scenario": "Bronze Age, Ancient Empires 1200 BC",
+   "age": "Ancient",
+   "application": "OpenCiv2 lab",
+   "lineup": "mge-ai",
+   "seeds": "1-24",
+   "games": "bronze-age.openciv2.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   },
+   "commit": "0000000000000000000000000000000000000000",
+   "command": "to come",
+   "pending": true
+  },
+  {
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "file": "Scenario/ToT_Constantine/Const.scn",
+   "names": {
+    "1": "Romans",
+    "2": "Persians",
+    "3": "Germans",
+    "4": "Eastern Dyarchy",
+    "5": "Western Dyarchy",
+    "6": "Armenians",
+    "7": "Huns"
+   },
+   "name": "Constantine: ToTEngine",
+   "games": "../07-wins/scenario_tot_constantine_const.original-units-1.jsonl",
+   "civs": [
+    5
+   ],
+   "title": "Constantine"
+  },
+  {
+   "name": "Constantine: OpenCiv2 lab",
+   "title": "Constantine",
+   "scenario": "Constantine",
+   "age": "Ancient",
+   "application": "OpenCiv2 lab",
+   "lineup": "mge-ai",
+   "seeds": "1-24",
+   "games": "constantine.openciv2.jsonl",
+   "civs": [
+    5
+   ],
+   "names": {
+    "1": "Romans",
+    "2": "Persians",
+    "3": "Germans",
+    "4": "Eastern Dyarchy",
+    "5": "Western Dyarchy",
+    "6": "Armenians",
+    "7": "Huns"
+   },
+   "commit": "0000000000000000000000000000000000000000",
+   "command": "to come",
+   "pending": true
+  },
+  {
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "file": "Scenario/Hannibal/Hannibal.scn",
+   "names": {
+    "1": "Romans",
+    "2": "The Tribes",
+    "5": "Macedonians",
+    "6": "Carthaginians"
+   },
+   "name": "Hannibal: ToTEngine",
+   "games": "../07-wins/scenario_hannibal_hannibal.original-units-1.jsonl",
+   "civs": [
+    6
+   ],
+   "title": "Hannibal"
+  },
+  {
+   "name": "Hannibal: OpenCiv2 lab",
+   "title": "Hannibal",
+   "scenario": "Hannibal",
+   "age": "Ancient",
+   "application": "OpenCiv2 lab",
+   "lineup": "mge-ai",
+   "seeds": "1-24",
+   "games": "hannibal.openciv2.jsonl",
+   "civs": [
+    6
+   ],
+   "names": {
+    "1": "Romans",
+    "2": "The Tribes",
+    "5": "Macedonians",
+    "6": "Carthaginians"
+   },
+   "commit": "0000000000000000000000000000000000000000",
+   "command": "to come",
+   "pending": true
+  }
+ ],
+ "apart": [
+  {
+   "one": "The Fall of Rome: ToTEngine",
+   "other": "The Fall of Rome: OpenCiv2 lab",
+   "civs": [
+    1
+   ]
+  },
+  {
+   "one": "Bronze Age, Ancient Empires 1200 BC: ToTEngine",
+   "other": "Bronze Age, Ancient Empires 1200 BC: OpenCiv2 lab",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "one": "Constantine: ToTEngine",
+   "other": "Constantine: OpenCiv2 lab",
+   "civs": [
+    5
+   ]
+  },
+  {
+   "one": "Hannibal: ToTEngine",
+   "other": "Hannibal: OpenCiv2 lab",
+   "civs": [
+    6
+   ]
+  }
+ ]
+}

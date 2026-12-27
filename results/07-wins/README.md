@@ -4,13 +4,13 @@
 
 **Question.** Who wins which scenario, with which computer players?
 
-**Answer.** In almost every scenario played so far the side whose objectives decide wins most often when it alone has the original's AI. With the original's AI for all it seldom wins.
+**Answer.** Mostly the side whose objectives decide, when it alone has the original's AI among ToTEngine's own. In the 24 scenarios played so far that have such a side it then wins 444 of 576 games, against 114 with the original's AI for all and 113 with ToTEngine's own for all. It is the best line-up in 20 of them and as good as another in two. In War of 1812 ToTEngine's own for all does better, and in Hannibal nobody wins. In Roman Civil Wars, where each side is judged for itself, nobody wins either.
 
 **What counts as success.** A marginal or decisive victory by the scenario's own thresholds, a major objective counting three points as ToTPP counts it. Fixed before play: 24 seeds a line-up, in the order original's AI for all, ToTEngine's own for all, the side whose objectives decide alone with the original's AI (without such a side each in turn).
 
 **Limits.** The game named for a win is the first seed with the best verdict, not a typical one; the share of wins says how likely it is. Scenarios without objectives cannot be won and are not here.
 
-**Scenario.** Every scenario of the two installations that sets objectives. **Engine.** Alexander, American Revolution, Great War, Napoleon, American Civil War and Crusades: `11dc4157`; the others `ec784b70` or, since engine pull request 902, `310854f6`. Four games of each finished line-up were played again on `310854f6`: where they changed, the scenario is marked below. One line-up of Hannibal and two of World War II were not among them.
+**Scenario.** Every scenario played so far that sets objectives: those installed with the two editions, and of the Scenario League. **Engine.** The games were played on several commits between engine pull requests 902 and 907, and some seeds of each line-up again after every change of play. Every game that [the victories](../../VICTORIES.md) name was played again on `bb421aa1` and is the same there; another game of a line-up may not be.
 
 ## Arms
 
@@ -43,214 +43,119 @@
 | Hannibal: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Carthaginians | 12 | 18 | 15 to 23 | 0, 0, 24 |
 | Hannibal: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Carthaginians | 12 | 15 | 14 to 17 | 0, 0, 24 |
 | Hannibal: the original's for the Carthaginians, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | 0 | Carthaginians | 12 | 20 | 15 to 29 | 0, 1, 23 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Roman Senate | 13 | 13 | 11 to 16 | 0, 17, 7 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Syrian Legions | 2 | 2 | 0 to 6 | 0, 0, 24 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Gauls | 3 | 6 | 2 to 9 | 0, 0, 24 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Egyptians | 9 | 10 | 10 to 13 | 0, 1, 23 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Parthians | 7 | 10 | 8 to 12 | 0, 0, 24 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Spanish Legions | 4 | 0 | 0 to 5 | 0, 0, 24 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Cisalpine Legions | 2 | 2 | 0 to 5 | 0, 0, 24 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Roman Senate | 13 | 13 | 11 to 16 | 0, 14, 10 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Syrian Legions | 2 | 2 | 1 to 4 | 0, 0, 24 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Gauls | 3 | 6.5 | 3 to 8 | 0, 0, 24 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Egyptians | 9 | 11 | 9 to 14 | 0, 4, 20 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Parthians | 7 | 10 | 8 to 14 | 0, 1, 23 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Spanish Legions | 4 | 0 | 0 to 4 | 0, 0, 24 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Cisalpine Legions | 2 | 2 | 1 to 4 | 0, 0, 24 |
+| Roman Civil Wars: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Roman Senate | 13 | 12 | 11 to 15 | 0, 10, 14 |
+| Roman Civil Wars: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Syrian Legions | 2 | 4 | 2 to 6 | 0, 0, 24 |
+| Roman Civil Wars: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Gauls | 3 | 3 | 2 to 4 | 0, 0, 24 |
+| Roman Civil Wars: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Egyptians | 9 | 10 | 9 to 11 | 0, 0, 24 |
+| Roman Civil Wars: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Parthians | 7 | 8 | 7 to 8 | 0, 0, 24 |
+| Roman Civil Wars: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Spanish Legions | 4 | 4 | 3 to 4 | 0, 0, 24 |
+| Roman Civil Wars: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Cisalpine Legions | 2 | 2 | 2 to 3 | 0, 0, 24 |
+| Roman Civil Wars: the original's for the Roman Senate, ToTEngine's own for the others | `builtin-1,1=original-units-1` |  | 1-24 | 0 | Roman Senate | 13 | 14 | 13 to 15 | 0, 24, 0 |
+| Roman Civil Wars: the original's for the Syrian Legions, ToTEngine's own for the others | `builtin-1,2=original-units-1` |  | 1-24 | 0 | Syrian Legions | 2 | 12 | 4 to 21 | 0, 8, 16 |
+| Roman Civil Wars: the original's for the Gauls, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | Gauls | 3 | 8.5 | 3 to 14 | 0, 6, 18 |
+| Roman Civil Wars: the original's for the Egyptians, ToTEngine's own for the others | `builtin-1,4=original-units-1` |  | 1-24 | 0 | Egyptians | 9 | 11 | 9 to 13 | 0, 2, 22 |
+| Roman Civil Wars: the original's for the Parthians, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Parthians | 7 | 11 | 8 to 19 | 0, 7, 17 |
+| Roman Civil Wars: the original's for the Spanish Legions, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | 0 | Spanish Legions | 4 | 5 | 4 to 12 | 0, 0, 24 |
+| Roman Civil Wars: the original's for the Cisalpine Legions, ToTEngine's own for the others | `builtin-1,7=original-units-1` |  | 1-24 | 0 | Cisalpine Legions | 2 | 2 | 1 to 4 | 0, 0, 24 |
+| Constantine: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Western Dyarchy | 21 | 16 | 11 to 19 | 23, 1, 0 |
+| Constantine: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Western Dyarchy | 21 | 19 | 16 to 20 | 24, 0, 0 |
+| Constantine: the original's for the Western Dyarchy, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Western Dyarchy | 21 | 23 | 19 to 30 | 24, 0, 0 |
+| The Fall of Rome: the original's AI for all | `original-units-1` |  | 1-24 | 0 | West Romans | 35 | 30.5 | 11 to 40 | 2, 8, 14 |
+| The Fall of Rome: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | West Romans | 35 | 20.5 | 11 to 29 | 0, 0, 24 |
+| The Fall of Rome: the original's for the West Romans, ToTEngine's own for the others | `builtin-1,1=original-units-1` |  | 1-24 | 0 | West Romans | 35 | 52 | 45 to 61 | 24, 0, 0 |
 | The Fall of Rome, the West Romans' version: the original's AI for all | `original-units-1` |  | 1-24 | 0 | West Romans | 35 | 30.5 | 11 to 40 | 2, 8, 14 |
 | The Fall of Rome, the West Romans' version: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | West Romans | 35 | 20.5 | 11 to 29 | 0, 0, 24 |
 | The Fall of Rome, the West Romans' version: the original's for the West Romans, ToTEngine's own for the others | `builtin-1,1=original-units-1` |  | 1-24 | 0 | West Romans | 35 | 52 | 45 to 61 | 24, 0, 0 |
 | The Fall of Rome, the Byzantines' version: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Byzantines | 31 | 32 | 2 to 42 | 0, 7, 17 |
-| The Crusades: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Seljuk Turks | 22 | 3 | 0 to 36 | 0, 1, 23 |
-| The Crusades: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Seljuk Turks | 22 | 31 | 0 to 42 | 3, 10, 11 |
-| The Crusades: the original's for the Seljuk Turks, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Seljuk Turks | 22 | 50 | 48 to 52 | 24, 0, 0 |
-| The American Revolution: the original's AI for all | `original-units-1` |  | 1-24 | 0 | British | 6 | 14.5 | 10 to 24 | 1, 10, 13 |
-| The American Revolution: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | British | 6 | 14 | 10 to 19 | 0, 6, 18 |
-| The American Revolution: the original's for the British, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | 0 | British | 6 | 30 | 27 to 34 | 24, 0, 0 |
-| The Age of Napoleon: the original's AI for all | `original-units-1` |  | 1-24 | 0 | French | 11 | 10 | 9 to 18 | 0, 1, 23 |
+| The Fall of Rome, the Byzantines' version: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Byzantines | 31 | 32 | 28 to 45 | 0, 5, 19 |
+| The Fall of Rome, the Byzantines' version: the original's for the Byzantines, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | 0 | Byzantines | 31 | 56 | 49 to 61 | 24, 0, 0 |
+| The Fall of Rome, the Huns' version: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Huns | 8 | 10.5 | 0 to 35 | 0, 0, 24 |
+| The Fall of Rome, the Huns' version: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Huns | 8 | 8.5 | 4 to 12 | 0, 0, 24 |
+| The Fall of Rome, the Huns' version: the original's for the Huns, ToTEngine's own for the others | `builtin-1,7=original-units-1` |  | 1-24 | 0 | Huns | 8 | 77.5 | 65 to 84 | 24, 0, 0 |
+| The Fall of Rome, the Vandals' version: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Vandals | 6 | 8 | 6 to 11 | 0, 0, 24 |
+| The Fall of Rome, the Vandals' version: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Vandals | 6 | 11 | 7 to 19 | 5, 5, 14 |
+| The Fall of Rome, the Vandals' version: the original's for the Vandals, ToTEngine's own for the others | `builtin-1,4=original-units-1` |  | 1-24 | 0 | Vandals | 6 | 25 | 16 to 39 | 24, 0, 0 |
+| The Fall of Rome, the Visigoths' version: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Visigoths | 5 | 4 | 2 to 7 | 0, 0, 24 |
+| The Fall of Rome, the Visigoths' version: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Visigoths | 5 | 5.5 | 2 to 10 | 0, 1, 23 |
+| The Fall of Rome, the Visigoths' version: the original's for the Visigoths, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Visigoths | 5 | 12 | 7 to 19 | 10, 8, 6 |
+| The Fall of Rome, the Francs' version: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Francs | 5 | 3 | 0 to 8 | 0, 0, 24 |
+| The Fall of Rome, the Francs' version: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Francs | 5 | 4 | 0 to 7 | 0, 0, 24 |
+| The Fall of Rome, the Francs' version: the original's for the Francs, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | Francs | 5 | 16 | 9 to 27 | 13, 3, 8 |
+| The Fall of Rome, the Anglo-Saxons' version: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Anglo-Saxons | 0 | 3 | 0 to 4 | 0, 0, 24 |
+| The Fall of Rome, the Anglo-Saxons' version: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Anglo-Saxons | 0 | 4.5 | 3 to 11 | 0, 1, 23 |
+| The Fall of Rome, the Anglo-Saxons' version: the original's for the Anglo-Saxons, ToTEngine's own for the others | `builtin-1,2=original-units-1` |  | 1-24 | 0 | Anglo-Saxons | 0 | 10.5 | 3 to 23 | 8, 5, 11 |
+| Jihad, the Rise of Islam: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Byzantines | 19 | 26 | 17 to 36 | 23, 0, 1 |
+| Jihad, the Rise of Islam: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Byzantines | 19 | 21 | 12 to 28 | 16, 2, 6 |
+| Jihad, the Rise of Islam: the original's for the Byzantines, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | 0 | Byzantines | 19 | 53 | 49 to 55 | 24, 0, 0 |
+| The Crusades: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Seljuk Turks | 22 | 0 | 0 to 31 | 0, 1, 23 |
+| The Crusades: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Seljuk Turks | 22 | 27 | 0 to 38 | 3, 5, 16 |
+| The Crusades: the original's for the Seljuk Turks, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Seljuk Turks | 22 | 50 | 46 to 52 | 24, 0, 0 |
+| The Spanish Armada: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Spanish | 6 | 10 | 2 to 18 | 6, 3, 15 |
+| The Spanish Armada: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Spanish | 6 | 7 | 5 to 8 | 0, 0, 24 |
+| The Spanish Armada: the original's for the Spanish, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | 0 | Spanish | 6 | 19 | 13 to 24 | 24, 0, 0 |
+| The Thirty Years' War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Imperials | 33 | 28.5 | 17 to 42 | 0, 2, 22 |
+| The Thirty Years' War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Danish | 22 | 18.5 | 0 to 27 | 0, 0, 24 |
+| The Thirty Years' War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | French | 6 | 18.5 | 14 to 31 | 0, 0, 24 |
+| The Thirty Years' War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Spanish | 46 | 39 | 31 to 51 | 5, 16, 3 |
+| The Thirty Years' War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Swedish | 24 | 43 | 30 to 71 | 11, 7, 6 |
+| The Thirty Years' War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Polish | 40 | 34 | 24 to 40 | 0, 9, 15 |
+| The Thirty Years' War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Protestants | 36 | 33 | 12 to 47 | 1, 4, 19 |
+| The Thirty Years' War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Imperials | 33 | 17.5 | 11 to 27 | 0, 0, 24 |
+| The Thirty Years' War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Danish | 22 | 31 | 24 to 41 | 0, 6, 18 |
+| The Thirty Years' War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | French | 6 | 13.5 | 5 to 24 | 0, 0, 24 |
+| The Thirty Years' War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Spanish | 46 | 31 | 21 to 39 | 0, 5, 19 |
+| The Thirty Years' War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Swedish | 24 | 9 | 3 to 15 | 0, 0, 24 |
+| The Thirty Years' War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Polish | 40 | 41 | 32 to 56 | 4, 15, 5 |
+| The Thirty Years' War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Protestants | 36 | 15 | 9 to 18 | 0, 0, 24 |
+| The Thirty Years' War: the original's for the Imperials, ToTEngine's own for the others | `builtin-1,1=original-units-1` |  | 1-24 | 0 | Imperials | 33 | 17 | 14 to 25 | 0, 0, 24 |
+| The Thirty Years' War: the original's for the Danish, ToTEngine's own for the others | `builtin-1,2=original-units-1` |  | 1-24 | 0 | Danish | 22 | 24.5 | 16 to 35 | 0, 0, 24 |
+| The Thirty Years' War: the original's for the French, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | French | 6 | 19.5 | 10 to 27 | 0, 0, 24 |
+| The Thirty Years' War: the original's for the Spanish, ToTEngine's own for the others | `builtin-1,4=original-units-1` |  | 1-24 | 0 | Spanish | 46 | 33 | 27 to 42 | 0, 7, 17 |
+| The Thirty Years' War: the original's for the Swedish, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Swedish | 24 | 20 | 12 to 37 | 0, 1, 23 |
+| The Thirty Years' War: the original's for the Polish, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | 0 | Polish | 40 | 34 | 27 to 40 | 0, 8, 16 |
+| The Thirty Years' War: the original's for the Protestants, ToTEngine's own for the others | `builtin-1,7=original-units-1` |  | 1-24 | 0 | Protestants | 36 | 3 | 3 to 9 | 0, 0, 24 |
+| The American Revolution: the original's AI for all | `original-units-1` |  | 1-24 | 0 | British | 6 | 15 | 11 to 23 | 0, 8, 16 |
+| The American Revolution: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | British | 6 | 9.5 | 8 to 12 | 0, 0, 24 |
+| The American Revolution: the original's for the British, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | 0 | British | 6 | 31 | 25 to 34 | 24, 0, 0 |
+| The Age of Napoleon: the original's AI for all | `original-units-1` |  | 1-24 | 0 | French | 11 | 12 | 10 to 17 | 0, 3, 21 |
 | The Age of Napoleon: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | French | 11 | 19 | 6 to 32 | 2, 18, 4 |
-| The Age of Napoleon: the original's for the French, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | French | 11 | 27.5 | 11 to 36 | 13, 9, 2 |
-| The American Civil War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Federals | 30 | 30.5 | 30 to 34 | 0, 0, 24 |
-| The American Civil War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Federals | 30 | 32 | 28 to 35 | 0, 0, 24 |
-| The American Civil War: the original's for the Federals, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Federals | 30 | 47.5 | 45 to 54 | 21, 3, 0 |
-| The Great War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Central Powers | 23 | 33.5 | 0 to 43 | 0, 2, 22 |
-| The Great War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Central Powers | 23 | 14 | 5 to 24 | 0, 0, 24 |
-| The Great War: the original's for the Central Powers, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | Central Powers | 23 | 55 | 48 to 63 | 13, 11, 0 |
+| The Age of Napoleon: the original's for the French, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | French | 11 | 34.5 | 27 to 39 | 24, 0, 0 |
+| War of 1812: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Americans | 20 | 0 | 0 to 28 | 4, 0, 20 |
+| War of 1812: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Americans | 20 | 25 | 20 to 28 | 15, 8, 1 |
+| War of 1812: the original's for the Americans, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Americans | 20 | 0 | 0 to 28 | 7, 0, 17 |
+| The American Civil War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Federals | 30 | 30 | 27 to 32 | 0, 0, 24 |
+| The American Civil War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Federals | 30 | 32.5 | 29 to 40 | 0, 0, 24 |
+| The American Civil War: the original's for the Federals, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Federals | 30 | 47.5 | 44 to 52 | 18, 6, 0 |
+| The Boer War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Boers | 14 | 19 | 14 to 23 | 18, 6, 0 |
+| The Boer War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Boers | 14 | 15 | 14 to 18 | 1, 23, 0 |
+| The Boer War: the original's for the Boers, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Boers | 14 | 26.5 | 21 to 33 | 24, 0, 0 |
+| The Great War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Central Powers | 23 | 34 | 2 to 41 | 0, 6, 18 |
+| The Great War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Central Powers | 23 | 13.5 | 5 to 37 | 0, 0, 24 |
+| The Great War: the original's for the Central Powers, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | Central Powers | 23 | 54 | 44 to 62 | 9, 15, 0 |
 | World War II, Europe: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Axis | 16 | 22 | 19 to 23 | 0, 24, 0 |
 | World War II, Europe: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Axis | 16 | 22 | 20 to 26 | 0, 24, 0 |
 | World War II, Europe: the original's for the Axis, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | Axis | 16 | 39.5 | 28 to 46 | 23, 1, 0 |
-
-## The wins, and how to see them
-
-Each command opens the game in the browser; for a window put `--features desktop --bin totdesktop` in place of `--bin totplay`. Run it in a checkout of the engine, with `CIVTOT_HOME` set to your own Test of Time installation. The same words give the same game until computer play changes.
-
-### Bronze Age, Ancient Empires 1200 BC
-
-**Sea Peoples**: decisive victory with 45 points, the original's for the Sea Peoples, ToTEngine's own for the others. They win 24 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/ToT_AE-1200BC/ae-1200b.scn --seed=1 --bots=builtin-1,1=original-units-1 --follow=1
-```
-
-**Hittites**: marginal victory with 37 points, the original's for the Hittites, ToTEngine's own for the others. They win 24 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/ToT_AE-1200BC/ae-1200b.scn --seed=1 --bots=builtin-1,3=original-units-1 --follow=3
-```
-
-**Assyrians**: marginal victory with 36 points, the original's for the Assyrians, ToTEngine's own for the others. They win 20 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/ToT_AE-1200BC/ae-1200b.scn --seed=1 --bots=builtin-1,4=original-units-1 --follow=4
-```
-
-**Egyptians**: marginal victory with 34 points, the original's for the Egyptians, ToTEngine's own for the others. They win 17 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/ToT_AE-1200BC/ae-1200b.scn --seed=3 --bots=builtin-1,5=original-units-1 --follow=5
-```
-
-**Minor Powers**: marginal victory with 30 points, the original's for the Minor Powers, ToTEngine's own for the others. They win 17 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/ToT_AE-1200BC/ae-1200b.scn --seed=1 --bots=builtin-1,7=original-units-1 --follow=7
-```
-
-**Babylonians**: marginal victory with 30 points, the original's for the Babylonians, ToTEngine's own for the others. They win 3 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/ToT_AE-1200BC/ae-1200b.scn --seed=4 --bots=builtin-1,2=original-units-1 --follow=2
-```
-
-### Alexander the Great
-
-Of the Multiplayer Gold Edition: copy `SCENARIO/ALEXANDR` from there to `Scenario/ALEXANDR` in your Test of Time installation.
-
-**Macedonian Greeks**: decisive victory with 28 points, the original's for the Macedonian Greeks, ToTEngine's own for the others. They win 16 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/ALEXANDR/Alexandr.scn --seed=1 --bots=builtin-1,1=original-units-1 --follow=1
-```
-
-### Hannibal
-
-No win. The best game: the Carthaginians, stalemate with 29 points, the original's for the Carthaginians, ToTEngine's own for the others.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/Hannibal/Hannibal.scn --seed=2 --bots=builtin-1,6=original-units-1 --follow=6
-```
-
-### Roman Civil Wars
-
-No win. The best game: the Roman Senate, stalemate with 16 points, the original's AI for all.
-
-```bash
-cargo run --release -p totui --bin totplay -- "--watch=Scenario/Roman Civil Wars/RomCivWars.SCN" --seed=17 --bots=original-units-1 --follow=1
-```
-
-### The Fall of Rome, the West Romans' version
-
-**West Romans**: decisive victory with 61 points, the original's for the West Romans, ToTEngine's own for the others. They win 24 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=FallRome/SCN/ROMFALL_WRE.scn --seed=1 --bots=builtin-1,1=original-units-1 --follow=1
-```
-
-**West Romans, the closest contest**: marginal victory with 40 points, the original's AI for all. They win 2 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=FallRome/SCN/ROMFALL_WRE.scn --seed=16 --bots=original-units-1 --follow=1
-```
-
-### The Fall of Rome, the Byzantines' version
-
-No win. The best game: the Byzantines, stalemate with 42 points, the original's AI for all.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=FallRome/SCN/ROMFALL_ERE.scn --seed=9 --bots=original-units-1 --follow=6
-```
-
-### The Crusades
-
-> **Measured before engine pull request 902; the commands do not give these games any more.** Since then an event of this scenario moves the computer's units as its author meant. It is played again.
-
-Of the Multiplayer Gold Edition: copy `SCENARIO/CRUSADES` from there to `Scenario/CRUSADES` in your Test of Time installation.
-
-**Seljuk Turks**: decisive victory with 51 points, the original's for the Seljuk Turks, ToTEngine's own for the others. They win 24 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/CRUSADES/crusades.scn --seed=1 --bots=builtin-1,5=original-units-1 --follow=5
-```
-
-**Seljuk Turks, the closest contest**: marginal victory with 42 points, ToTEngine's own for all. They win 3 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/CRUSADES/crusades.scn --seed=12 --bots=builtin-1 --follow=5
-```
-
-### The American Revolution
-
-> **Measured before engine pull request 902; the commands do not give these games any more.** A fault of the original's AI was found in this scenario besides: once the space-race wonder stands, the cities of those who know the advance for a spaceship part choose nothing new to build. So its results are not sound; they are played again after the repair.
-
-Of the Multiplayer Gold Edition: copy `SCENARIO/INDEPEND` from there to `Scenario/INDEPEND` in your Test of Time installation.
-
-**British**: decisive victory with 31 points, the original's for the British, ToTEngine's own for the others. They win 24 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/INDEPEND/independ.scn --seed=2 --bots=builtin-1,6=original-units-1 --follow=6
-```
-
-**British, the closest contest**: marginal victory with 24 points, the original's AI for all. They win 1 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/INDEPEND/independ.scn --seed=1 --bots=original-units-1 --follow=6
-```
-
-### The Age of Napoleon
-
-> **Measured before engine pull request 902; the commands do not give these games any more.** A fault of the original's AI was found in this scenario besides: once the space-race wonder stands, the cities of those who know the advance for a spaceship part choose nothing new to build. So its results are not sound; they are played again after the repair.
-
-Of the Multiplayer Gold Edition: copy `SCENARIO/NAPOLEON` from there to `Scenario/NAPOLEON` in your Test of Time installation.
-
-**French**: marginal victory with 36 points, the original's for the French, ToTEngine's own for the others. They win 13 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/NAPOLEON/napoleon.SCN --seed=1 --bots=builtin-1,3=original-units-1 --follow=3
-```
-
-**French, the closest contest**: marginal victory with 32 points, ToTEngine's own for all. They win 2 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/NAPOLEON/napoleon.SCN --seed=1 --bots=builtin-1 --follow=3
-```
-
-### The American Civil War
-
-> **Measured before engine pull request 902; the commands do not give these games any more.** Since then an event of this scenario moves the computer's units as its author meant. It is played again.
-
-Of the Multiplayer Gold Edition: copy `SCENARIO/CIVILWAR` from there to `Scenario/CIVILWAR` in your Test of Time installation.
-
-**Federals**: decisive victory with 54 points, the original's for the Federals, ToTEngine's own for the others. They win 21 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/CIVILWAR/civilwar.SCN --seed=21 --bots=builtin-1,5=original-units-1 --follow=5
-```
-
-### The Great War
-
-> **Measured before engine pull request 902; the commands do not give these games any more.** Since then an event of this scenario moves the computer's units as its author meant. It is played again.
-
-Of the Multiplayer Gold Edition: copy `SCENARIO/WW1` from there to `Scenario/WW1` in your Test of Time installation.
-
-**Central Powers**: marginal victory with 55 points, the original's for the Central Powers, ToTEngine's own for the others. They win 13 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/WW1/WW1.SCN --seed=1 --bots=builtin-1,3=original-units-1 --follow=3
-```
-
-### World War II, Europe
-
-Of the Multiplayer Gold Edition: copy `WWII.SCN and WWII.TXT` from there to `Scenario/WWII` in your Test of Time installation.
-
-**Axis**: marginal victory with 37 points, the original's for the Axis, ToTEngine's own for the others. They win 23 of 24 games so.
-
-```bash
-cargo run --release -p totui --bin totplay -- --watch=Scenario/WWII/WWII.SCN --seed=1 --bots=builtin-1,3=original-units-1 --follow=3
-```
-
-## Still being played
-
-The Rise of Rome, Roman Civil Wars, Constantine, The Fall of Rome, The Fall of Rome, the Byzantines' version, The Fall of Rome, the Huns' version, The Fall of Rome, the Vandals' version, The Fall of Rome, the Visigoths' version, The Fall of Rome, the Francs' version, The Fall of Rome, the Anglo-Saxons' version, The Fall of Great Kesh, Jihad, the Rise of Islam, The Conquest of Britain, The Mongol Horde, East Wind, Rain, Total War, The Alien Invasion, Atolon, Zeus, Hidden.
+| The First World War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Germans | 28 | 39 | 29 to 52 | 0, 0, 24 |
+| The First World War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Germans | 28 | 30 | 21 to 36 | 0, 0, 24 |
+| The First World War: the original's for the Germans, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | Germans | 28 | 69 | 60 to 79 | 4, 19, 1 |
+| The Falklands War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Argentinians | 0 | 6 | 0 to 9 | 13, 0, 11 |
+| The Falklands War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Argentinians | 0 | 9 | 3 to 9 | 23, 0, 1 |
+| The Falklands War: the original's for the Argentinians, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Argentinians | 0 | 9 | 6 to 9 | 24, 0, 0 |
+| Yom Kipur, Day of Treason: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Israelis | 28 | 18.5 | 11 to 25 | 23, 0, 1 |
+| Yom Kipur, Day of Treason: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Israelis | 28 | 27 | 21 to 28 | 24, 0, 0 |
+| Yom Kipur, Day of Treason: the original's for the Israelis, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Israelis | 28 | 35 | 32 to 35 | 24, 0, 0 |
+
+## See them
+
+[The victories](../../VICTORIES.md) name a game and its command for each. The engine has [a guide by age](https://github.com/diegoami/totengine/blob/main/docs/scenario-guide.md) with a section a scenario.
+
+## Still to be played
+
+The Rise of Rome; The Fall of Great Kesh; The Conquest of Britain; The Mongol Horde; The Habsburg Bid for Mastery; Bonaparte II; Blood and Iron; The Great Game, Russia and England in Central Asia; East Wind, Rain; World War One; Total War; The Alien Invasion; Iron Curtain; Atolon; Zeus; Hidden.
