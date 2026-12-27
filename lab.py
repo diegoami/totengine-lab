@@ -157,9 +157,57 @@ def scripted(name, exp):
     return out, len(rows)
 
 
+def played(name, exp, sets):
+    """The games of a player program, a set after the other. Each is a line of its own judge, not of the arena: the
+    verdict is the one of the side played, `deciding` the points of the side whose objectives decide."""
+    out = []
+    for part in exp["player"][sets]:
+        games = load(ROOT / "results" / name / part["games"])
+        if sorted(games) != seeds_of(part["seeds"]):
+            raise SystemExit(f"{name}/{part['games']}: the seeds are not those of the experiment")
+        out.append((part, games))
+    return out
+
+
+def program(name, exp):
+    """The page's tables of a player program: its games beside those of a seat that only ends its turns."""
+    p = exp["player"]
+    out = ["## Games", "", f"The {p['side']} against {p['against']}. Points are those of the {p['deciding']}, whose objectives decide: the fewer the better.", "",
+           "| Who plays | Seeds | Games | Won | Decisive | Lost | Points of the " + p["deciding"] + ", median | Seeds lost |", "| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |"]
+    total = 0
+    for sets in ("judged", "idle"):
+        for part, games in played(name, exp, sets):
+            total += len(games)
+            won = [g for g in games.values() if g["won"]]
+            lost = [str(s) for s, g in games.items() if not g["won"]]
+            out.append(f"| {part['name']} | {part['seeds']} | {len(games)} | {len(won)} | {sum(g['verdict'] == 'Decisive Victory' for g in won)} | {len(lost)} | "
+                       f"{number(statistics.median(g['deciding'] for g in games.values()))} | {'all' if len(lost) == len(games) else ', '.join(lost)} |")
+    return [*out, ""], total
+
+
+def programs(exps):
+    """The table of the player programs for the victories."""
+    out = []
+    for name, exp in exps.items():
+        if "player" not in exp:
+            continue
+        p = exp["player"]
+        won = "; ".join(f"{sum(g['won'] for g in games.values())} of {len(games)} (seeds {part['seeds']})" for part, games in played(name, exp, "judged"))
+        idle = [g for _, games in played(name, exp, "idle") for g in games.values()]
+        game = {s: g for _, games in played(name, exp, "judged") for s, g in games.items()}[p["show"]]
+        out.append(f"| {p['age']} | {p['scenario']} | {p['side']} | [{p['strategy_name']}]({p['strategy']}) | {p['application']} | {p['against']} | {won} | {sum(g['won'] for g in idle)} of {len(idle)} | "
+                   f"{game['verdict'].lower()} | {p['show']} | [`{p['commit'][:8]}`]({SOURCES[p['application']]}/commit/{p['commit']}) | `{p['command']}` | [experiment](results/{name}/README.md) |")
+    return ["## Won by a plan", "", "A **player program with a strategy** plays one side, straight through and with nothing taken back; the computer plays the others. The strategy is written down, and was found by playing. "
+            "*Seat that only ends its turns*: how often the side wins when nobody plays it.", "",
+            "| Age | Scenario | Side played | Strategy | Application | Against | Won | Seat that only ends its turns | Verdict | Seed | Commit | Show it again | Games |",
+            "| --- | --- | --- | --- | --- | --- | --- | ---: | --- | ---: | --- | --- | --- |", *out, "",
+            "**Show it again** gives the orders of the game named by the seed once more; it must end on the same board, and prints the result. It needs a checkout of the commit (not on the main branch yet: `git fetch origin claude/play-to-win` first), your own Test of Time with the scenario in its folder, and once:", "",
+            "```bash", "export CIVTOT_HOME=/path/to/CIVTOT", "cargo build --release -p totui --example seat", "```", ""]
+
+
 def tables(name, exp):
     arms = {arm["name"]: (arm, {} if arm.get("pending") else games_of(name, arm)) for arm in exp.get("arms", [])}
-    out = [f"# {exp['title']}", "", "*Made by `lab.py tables` from the raw games beside it.*" if arms else "*Kept as it was reported.*", "", f"**Question.** {exp['question']}", "",
+    out = [f"# {exp['title']}", "", "*Made by `lab.py tables` from the raw games beside it.*" if arms or "player" in exp else "*Kept as it was reported.*", "", f"**Question.** {exp['question']}", "",
            f"**Answer.** {exp['answer']}", ""]
     if exp.get("success"):
         out += [f"**What counts as success.** {exp['success']}", ""]
@@ -203,6 +251,9 @@ def tables(name, exp):
                            f"{number(statistics.median(end))} | {number(min(end))} to {number(max(end))} | {fate(games, civ)} |")
         out.append("")
     more = 0
+    if "player" in exp:
+        lines, more = program(name, exp)
+        out += lines
     if exp.get("scripted"):
         lines, more = scripted(name, exp)
         out += lines
@@ -219,15 +270,9 @@ def seat(lineup, civ):
 
 
 def who(arm, civ):
-    """The columns "in the winner's seat" and "in the others". A player program is a scripted player with a strategy of its
-    own in one seat, which the arm names: {"civ": 1, "name": "...", "strategy": "strategies/NAME.md"}."""
+    """The columns "in the winner's seat" and "in the others"."""
     mine, others, odd = seat(arm["lineup"], civ)
-    program = arm.get("program")
-    told = f"a player program, with a strategy: [{program['name']}]({program['strategy']})" if program else ""
-    rest = PLAYERS[others] + "".join(f"; {arm['names'][str(c)]}: {PLAYERS[p]}" for c, p in odd.items() if not (program and c == program["civ"]))
-    if program and civ != program["civ"]:
-        rest += f"; {arm['names'][str(program['civ'])]}: {told}"
-    return told if program and civ == program["civ"] else PLAYERS[mine], rest
+    return PLAYERS[mine], PLAYERS[others] + "".join(f"; {arm['names'][str(c)]}: {PLAYERS[p]}" for c, p in odd.items())
 
 
 def victories(exps):
@@ -282,17 +327,18 @@ def shown(row):
 
 
 def victory_page(exps):
-    programs = any("program" in arm for exp in exps.values() for arm in exp.get("arms", []) if not arm.get("pending"))
+    plans = programs(exps)
     out = ["# Victories", "", "*Made by `lab.py tables` from the raw games in `results/`.*", "",
-           "**These are games of computer players among themselves**: which side comes out ahead, with which AI, in which application. They are not a way to win: nobody plays to a plan here, and a seed only starts the same game again."
-           + ("" if programs else " Where a *player program, with a strategy*, wins a scenario, its row will link the strategy; there is none yet."), *(
-               ["", "**Rows of a *player program, with a strategy***, are another matter: there one seat follows a plan, and the row links it."] if programs else []), "",
+           "Two kinds of victory, in this order:", "", "1. [Won by a plan](#won-by-a-plan): a program plays one side by a strategy that is written down here. This is how to win.",
+              "2. [Computer players among themselves](#computer-players-among-themselves): which side comes out ahead, with which AI. This is no way to win.", "",
+           "None of this says how the original game would end a scenario.", "", *plans, "## Computer players among themselves", "",
+           "Which side comes out ahead, with which AI, in which application. Nobody plays to a plan here, and a seed only starts the same game again.", "",
            "- **Two rows a kind of player**: the *likeliest* win is the line-up in which that player wins most often; the *closest* the one whose share of wins is nearest to one half. *Only* means there is no second.",
            "- **Won** counts all games of the line-up. The verdict and the points are those of the one game that the seed and the command show: a decisive victory if there is one, else a marginal one, the first seed of that kind.",
            "- **A seed belongs to its application.** The same number starts another game elsewhere, so two applications can be compared by how often a side wins, never game by game.",
            "- **Points** are the scenario's objectives, a major one three. Verdicts go by the scenario's own thresholds; who alone is left before the last turn has won decisively.",
            "- **To watch one** in ToTEngine you need your own Test of Time: [once and every time](https://github.com/diegoami/totengine/issues/905), [where each scenario comes from](https://github.com/diegoami/totengine/blob/main/docs/scenarios.md).",
-           "- None of this says how the original game would end a scenario.", "",
+           "",
            "| Age | Scenario | Application | AI in the winner's seat | AI in the others | Winner | Win | Verdict | Points | Won | Seed | Commit | Command |",
            "| --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- | --- |"]
     rows, none = victories(exps)
@@ -302,7 +348,7 @@ def victory_page(exps):
         out.append(f"| {AGES[age]} | {scenario} | {application} | {mine} | {rest} | {arm['names'][str(civ)]} | {kind} | {VERDICTS[row['rank']]} | {row['points']} | "
                    f"{row['won']} of {row['of']} | {row['seed']} | [`{arm['commit'][:8]}`]({SOURCES[application]}/commit/{arm['commit']}) | `{shown(row)}` |")
     if none:
-        out += ["", "## No victory yet", "", "| Age | Scenario | Application | The best game | Verdict | Points | Seed | Command |", "| --- | --- | --- | --- | --- | ---: | ---: | --- |"]
+        out += ["", "### No victory", "", "| Age | Scenario | Application | The best game | Verdict | Points | Seed | Command |", "| --- | --- | --- | --- | --- | ---: | ---: | --- |"]
         for (age, _, scenario, application), row in none:
             out.append(f"| {AGES[age]} | {scenario} | {application} | {row['arm']['names'][str(row['civ'])]}, {who(row['arm'], row['civ'])[0]} | {VERDICTS[row['rank']]} | {row['points']} | {row['seed']} | `{shown(row)}` |")
     return "\n".join(out) + "\n"

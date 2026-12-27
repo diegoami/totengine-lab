@@ -52,11 +52,22 @@ class LabTests(unittest.TestCase):
         finally:
             lab.games_of = was
 
-    def test_a_player_program_is_a_kind_of_its_own(self):
-        arm = {"lineup": "original-units-1", "names": {"1": "Ones", "2": "Twos"}, "program": {"civ": 1, "name": "Hold the pass", "strategy": "strategies/pass.md"}}
-        program = "a player program, with a strategy: [Hold the pass](strategies/pass.md)"
-        self.assertEqual(lab.who(arm, 1), (program, "the original's AI, ported"))
-        self.assertEqual(lab.who(arm, 2), ("the original's AI, ported", f"the original's AI, ported; Ones: {program}"))
+    def test_a_player_programs_games(self):
+        def line(seed, won):
+            return {"seed": seed, "won": won, "verdict": "Decisive Victory" if won else "Marginal Defeat", "deciding": 0 if won else 6}
+        kept = {"p": {1: line(1, True), 2: line(2, False)}, "i": {1: line(1, False), 2: line(2, False)}}
+        part = lambda name: {"name": name, "seeds": "1-2", "games": name}
+        exp = {"player": {"judged": [part("p")], "idle": [part("i")], "show": 1, "side": "Ones", "deciding": "Twos", "against": "somebody", "age": "Modern", "scenario": "A Tale",
+                          "strategy": "strategies/a.md", "strategy_name": "First", "application": "ToTEngine", "commit": "c" * 40, "command": "again"}}
+        was, lab.load = lab.load, lambda path: kept[path.name]
+        try:
+            lines, total = lab.program("x", exp)
+            self.assertEqual(total, 4)
+            self.assertIn("| p | 1-2 | 2 | 1 | 1 | 1 | 3 | 2 |", lines)
+            row = next(l for l in lab.programs({"x": exp}) if "A Tale" in l)
+            self.assertIn("| [First](strategies/a.md) | ToTEngine | somebody | 1 of 2 (seeds 1-2) | 0 of 2 | decisive victory | 1 |", row)
+        finally:
+            lab.load = was
 
     def test_groups_without_common_seeds(self):
         low, high = ({s: game(s, v) for s, v in enumerate(range(n, n + 12))} for n in (0, 20))
@@ -70,9 +81,10 @@ class LabTests(unittest.TestCase):
 
     def test_nothing_but_numbers_in_the_raw_games(self):
         known = {"lineup", "seed", "protagonist", "rounds", "deadline", "start", "start_cities", "end", "end_cities", "verdict", "last_living", "way", "gaps", "seconds"}
+        player = {"seed", "verdict", "won", "own", "deciding", "total", "turn", "reason", "board", "seconds"}
         for path in (lab.ROOT / "results").rglob("*.jsonl"):
             for g in lab.load(path).values():
-                self.assertEqual(set(g), known, path)
+                self.assertIn(set(g), (known, player), path)
 
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
 
 Experiments with the computer players of [ToTEngine](https://github.com/diegoami/totengine), an engine that plays Civilization II: Test of Time scenarios by itself. Each asks one question, says in plain words what came out, and keeps the games it was counted from.
 
-**Which side comes out ahead, with which AI?** [Victories](VICTORIES.md): scenario, application, computer players, winner, seed, and the command that shows the game. These are computer players among themselves, not a way to win.
+**How is a scenario won?** [Victories](VICTORIES.md): first those won by a plan, each with its written strategy; then which side comes out ahead when computer players play among themselves, with application, players, seed and the command that shows the game.
 
 Most games are ToTEngine's. Some scenarios are to be played in a second application too, the [OpenCiv2 lab](https://github.com/diegoami/openciv2_lab) with the AI of Civilization II Multiplayer Gold.
 
@@ -21,6 +21,7 @@ Most games are ToTEngine's. Some scenarios are to be played in a second applicat
 | [Who wins which scenario, with which computer players?](results/07-wins/README.md) | Mostly the side that alone has the original's AI; every win with its command. | 2448 | `32284e61` |
 | [Which scenarios play in ToTEngine, by age?](results/08-scenarios-by-age/README.md) | Nearly all installed ones of both editions, and those of the Scenario League that have one map. | each once with each AI | several, in the tables |
 | [Do the same sides come out ahead when a scenario is played by the original's AI ported to ToTEngine and by Multiplayer Gold's own AI in the OpenCiv2 lab?](results/09-two-applications/README.md) | Not played yet. | 96 | to come |
+| [Can a program that follows a written plan win the Falklands War as the British against the original's AI?](results/10-falklands-british/README.md) | Yes: 47 of 48 games on fresh seeds; a seat that only ends its turns loses all 48. | 96 | `bd7fcffe` |
 
 <!-- /index -->
 
