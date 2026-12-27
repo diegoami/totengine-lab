@@ -1,11 +1,72 @@
 {
  "title": "A scripted West Rome in the person's seat",
  "question": "Can a scripted player in the person's seat win the Fall of Rome as West Rome?",
+ "answer": "Against ToTEngine's own AI once in 24 games of the closing table. Against the original's AI never in 120 games, and no better than the original's AI does in the same seat.",
  "short": "Once in 24 games against our own AI, never in 120 against the original's.",
- "answer": "See the page.",
+ "success": "37 of the points at the last turn, a marginal victory by the scenario. The player was frozen before any seed of the closing table was played.",
+ "limits": "The strategies were tuned on seeds 1 to 24 over 530 games by many builds of the player; only games of one set are to be compared, and twelve games of the tuning ended without a line. The first table is older than the last tuning and was played on another engine: its three wins are on seeds 1 to 24, some of which the tuning used.",
+ "scenario": "The Fall of Rome, `FallRome/ROMFALL.scn`, West Rome in the person's seat, Deity",
+ "engine": "Closing table, search and the computer in the same seat: commit `6089c79f`. The first table: `5b1b2e1c`. The full account, with the tuning, is `docs/lab/fall-of-rome-pilot.md` in the engine's repository.",
  "engine_short": "`6089c79f`",
- "engine": "`6089c79f`",
- "games": "208",
- "scenario": "The Fall of Rome",
- "page_by_hand": true
+ "civs": {
+  "1": "West Romans",
+  "2": "Anglo-Saxons",
+  "3": "Francs",
+  "4": "Vandals",
+  "5": "Visigoths",
+  "6": "Byzantines",
+  "7": "Huns"
+ },
+ "file": "FallRome/ROMFALL.scn",
+ "arms": [
+  {
+   "name": "original's AI in West Rome's seat",
+   "lineup": "original-units-1",
+   "seeds": "101-124",
+   "games": "computer.jsonl",
+   "civs": [
+    1
+   ]
+  }
+ ],
+ "scripted": {
+  "games": "west-rome.tsv",
+  "civ": 1,
+  "against_computer": [
+   "table",
+   "original-units-1",
+   "active"
+  ],
+  "sets": {
+   "The closing table": [
+    "table"
+   ],
+   "The search for a win against the original's AI": [
+    "search"
+   ],
+   "An earlier table, before the last tuning": [
+    "first-table"
+   ]
+  }
+ },
+ "notes": [
+  "## The lines",
+  "",
+  "`west-rome.tsv` has a line a game: the set, the opponents, the strategy, the seed, the last turn, a checksum of the board, the points, the verdict, and the points by turn. The sets named `tuning` are the 530 games of the tuning, with the setting in the name.",
+  "",
+  "## What a person playing West Rome could learn",
+  "",
+  "From the counts of these games; the trials behind them are on the commits named above. A script is no measure of what a good player can reach.",
+  "",
+  "1. **Take Arelate at once.** The barbarians hold it weakly, and it is worth three points. The script took it back in all 24 games against the original's AI, by turn 5 or 6. With Eburacum lost that makes exactly the 37 of a marginal victory, so from there on it is a matter of losing nothing.",
+  "2. **Do not count on Eburacum or Narona.** They fell in all 24 games. Losing Narona too puts the count at 36, one short: some lost city has to be won back, and the script has no good answer to that.",
+  "3. **The defeat is slow.** The mean is 36 on turn 10, 33 on turn 40, 28 on turn 80 and 25 on turn 110. After Narona the most frequent losses are Leptis Magna and Caesarea to the Vandals (18 and 17 of 24 games) and Ravenna to the Huns (15).",
+  "4. **Put science into luxuries on the first turn.** Taxes stay at 70%. With science at 30%, half the cities were in disorder by turn 45 in the game looked at; nothing learned would help in time.",
+  "5. **Guard the objectives, not the map**: about six units in a city of three points and three in one of one point. Fewer and more both did worse.",
+  "6. **Do not chase.** Lone attackers sent through open country were the largest waste, and even seven units together were mostly wiped out in the night beside their target. Move by quiet ground, and strike from inside a city.",
+  "7. **Spend the 10,000 gold early but not on whole units.** Let a city build a turn first, then buy the rest: the price rises steeply with what is missing. Sell buildings that cost more than they earn.",
+  "8. **Talk to the Francs and the Visigoths.** Both made peace in the games looked at. The Huns, Vandals and Anglo-Saxons did not offer talks there.",
+  "",
+  "Not tried: bribing units and inciting cities, the fleet, and a planned retreat to fewer cities."
+ ]
 }

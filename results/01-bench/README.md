@@ -56,97 +56,97 @@ The same seeds on both sides; objectives at the deadline.
 
 ## Arms
 
-| Arm | Line-up | Sheet | Seeds | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |
-| --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
-| Fall of Rome, West Romans' version: original's for all | `original-units-1` |  | 1-12 | West Romans | 35 | 31.5 | 15 to 36 | 0, 6, 6 |
-| Fall of Rome, West Romans' version: own for all | `builtin-1` |  | 1-12 | West Romans | 35 | 21 | 16 to 29 | 0, 0, 12 |
-| Fall of Rome, West Romans' version: own alone, West Romans | `original-units-1,1=builtin-1` |  | 1-12 | West Romans | 35 | 6 | 3 to 10 | 0, 0, 12 |
-| Fall of Rome, West Romans' version: original's alone, West Romans | `builtin-1,1=original-units-1` |  | 1-12 | West Romans | 35 | 51 | 46 to 61 | 12, 0, 0 |
-| Fall of Rome, Anglo-Saxons' version: original's for all | `original-units-1` |  | 1-12 | Anglo-Saxons | 0 | 3 | 0 to 4 | 0, 0, 12 |
-| Fall of Rome, Anglo-Saxons' version: own for all | `builtin-1` |  | 1-12 | Anglo-Saxons | 0 | 4 | 3 to 7 | 0, 0, 12 |
-| Fall of Rome, Anglo-Saxons' version: own alone, Anglo-Saxons | `original-units-1,2=builtin-1` |  | 1-12 | Anglo-Saxons | 0 | 0 | 0 to 4 | 0, 0, 12 |
-| Fall of Rome, Anglo-Saxons' version: original's alone, Anglo-Saxons | `builtin-1,2=original-units-1` |  | 1-12 | Anglo-Saxons | 0 | 9.5 | 6 to 22 | 4, 2, 6 |
-| Fall of Rome, Francs' version: original's for all | `original-units-1` |  | 1-12 | Francs | 5 | 3 | 0 to 6 | 0, 0, 12 |
-| Fall of Rome, Francs' version: own for all | `builtin-1` |  | 1-12 | Francs | 5 | 3.5 | 0 to 6 | 0, 0, 12 |
-| Fall of Rome, Francs' version: own alone, Francs | `original-units-1,3=builtin-1` |  | 1-12 | Francs | 5 | 2 | 0 to 4 | 0, 0, 12 |
-| Fall of Rome, Francs' version: original's alone, Francs | `builtin-1,3=original-units-1` |  | 1-12 | Francs | 5 | 16 | 9 to 27 | 7, 1, 4 |
-| Fall of Rome, Vandals' version: original's for all | `original-units-1` |  | 1-12 | Vandals | 6 | 7 | 6 to 10 | 0, 0, 12 |
-| Fall of Rome, Vandals' version: own for all | `builtin-1` |  | 1-12 | Vandals | 6 | 11 | 7 to 14 | 2, 3, 7 |
-| Fall of Rome, Vandals' version: own alone, Vandals | `original-units-1,4=builtin-1` |  | 1-12 | Vandals | 6 | 4.5 | 2 to 7 | 0, 0, 12 |
-| Fall of Rome, Vandals' version: original's alone, Vandals | `builtin-1,4=original-units-1` |  | 1-12 | Vandals | 6 | 24.5 | 16 to 34 | 12, 0, 0 |
-| Fall of Rome, Visigoths' version: original's for all | `original-units-1` |  | 1-12 | Visigoths | 5 | 4 | 2 to 5 | 0, 0, 12 |
-| Fall of Rome, Visigoths' version: own for all | `builtin-1` |  | 1-12 | Visigoths | 5 | 5.5 | 2 to 10 | 0, 1, 11 |
-| Fall of Rome, Visigoths' version: own alone, Visigoths | `original-units-1,5=builtin-1` |  | 1-12 | Visigoths | 5 | 3 | 1 to 5 | 0, 0, 12 |
-| Fall of Rome, Visigoths' version: original's alone, Visigoths | `builtin-1,5=original-units-1` |  | 1-12 | Visigoths | 5 | 12 | 7 to 17 | 5, 4, 3 |
-| Fall of Rome, Byzantines' version: original's for all | `original-units-1` |  | 1-12 | Byzantines | 31 | 34.5 | 23 to 42 | 0, 4, 8 |
-| Fall of Rome, Byzantines' version: own for all | `builtin-1` |  | 1-12 | Byzantines | 31 | 31 | 29 to 37 | 0, 2, 10 |
-| Fall of Rome, Byzantines' version: own alone, Byzantines | `original-units-1,6=builtin-1` |  | 1-12 | Byzantines | 31 | 2 | 2 to 2 | 0, 0, 12 |
-| Fall of Rome, Byzantines' version: original's alone, Byzantines | `builtin-1,6=original-units-1` |  | 1-12 | Byzantines | 31 | 56.5 | 49 to 61 | 12, 0, 0 |
-| Fall of Rome, Huns' version: original's for all | `original-units-1` |  | 1-12 | Huns | 8 | 5.5 | 0 to 35 | 0, 0, 12 |
-| Fall of Rome, Huns' version: own for all | `builtin-1` |  | 1-12 | Huns | 8 | 9 | 6 to 12 | 0, 0, 12 |
-| Fall of Rome, Huns' version: own alone, Huns | `original-units-1,7=builtin-1` |  | 1-12 | Huns | 8 | 0 | 0 to 1 | 0, 0, 12 |
-| Fall of Rome, Huns' version: original's alone, Huns | `builtin-1,7=original-units-1` |  | 1-12 | Huns | 8 | 78 | 65 to 83 | 12, 0, 0 |
-| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | Sea Peoples | 1 | 2.5 | 0 to 14 | 0, 0, 12 |
-| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | Babylonians | 7 | 3.5 | 0 to 17 | 0, 0, 12 |
-| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | Hittites | 9 | 0 | 0 to 1 | 0, 0, 12 |
-| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | Assyrians | 6 | 13.5 | 0 to 19 | 0, 0, 12 |
-| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | Egyptians | 13 | 17 | 10 to 19 | 0, 0, 12 |
-| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | Greeks | 4 | 5 | 3 to 6 | 0, 0, 12 |
-| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | Minor Powers | 7 | 2.5 | 1 to 4 | 0, 0, 12 |
-| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | Sea Peoples | 1 | 7 | 2 to 11 | 0, 0, 12 |
-| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | Babylonians | 7 | 3.5 | 0 to 10 | 0, 0, 12 |
-| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | Hittites | 9 | 1 | 0 to 3 | 0, 0, 12 |
-| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | Assyrians | 6 | 9 | 2 to 13 | 0, 0, 12 |
-| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | Egyptians | 13 | 12 | 10 to 16 | 0, 0, 12 |
-| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | Greeks | 4 | 4 | 2 to 4 | 0, 0, 12 |
-| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | Minor Powers | 7 | 5 | 3 to 9 | 0, 0, 12 |
-| AE 1200 BC: own alone, Sea Peoples | `original-units-1,1=builtin-1` |  | 1-12 | Sea Peoples | 1 | 1 | 0 to 2 | 0, 0, 12 |
-| AE 1200 BC: original's alone, Sea Peoples | `builtin-1,1=original-units-1` |  | 1-12 | Sea Peoples | 1 | 44.5 | 43 to 49 | 12, 0, 0 |
-| AE 1200 BC: own alone, Babylonians | `original-units-1,2=builtin-1` |  | 1-12 | Babylonians | 7 | 0 | 0 to 0 | 0, 0, 12 |
-| AE 1200 BC: original's alone, Babylonians | `builtin-1,2=original-units-1` |  | 1-12 | Babylonians | 7 | 26.5 | 26 to 30 | 1, 11, 0 |
-| AE 1200 BC: own alone, Hittites | `original-units-1,3=builtin-1` |  | 1-12 | Hittites | 9 | 0 | 0 to 0 | 0, 0, 12 |
-| AE 1200 BC: original's alone, Hittites | `builtin-1,3=original-units-1` |  | 1-12 | Hittites | 9 | 38 | 33 to 41 | 12, 0, 0 |
-| AE 1200 BC: own alone, Assyrians | `original-units-1,4=builtin-1` |  | 1-12 | Assyrians | 6 | 0 | 0 to 0 | 0, 0, 12 |
-| AE 1200 BC: original's alone, Assyrians | `builtin-1,4=original-units-1` |  | 1-12 | Assyrians | 6 | 32.5 | 27 to 36 | 11, 1, 0 |
-| AE 1200 BC: own alone, Egyptians | `original-units-1,5=builtin-1` |  | 1-12 | Egyptians | 13 | 0 | 0 to 0 | 0, 0, 12 |
-| AE 1200 BC: original's alone, Egyptians | `builtin-1,5=original-units-1` |  | 1-12 | Egyptians | 13 | 31 | 25 to 34 | 8, 4, 0 |
-| AE 1200 BC: own alone, Greeks | `original-units-1,6=builtin-1` |  | 1-12 | Greeks | 4 | 1.5 | 0 to 4 | 0, 0, 12 |
-| AE 1200 BC: original's alone, Greeks | `builtin-1,6=original-units-1` |  | 1-12 | Greeks | 4 | 6.5 | 3 to 15 | 0, 0, 12 |
-| AE 1200 BC: own alone, Minor Powers | `original-units-1,7=builtin-1` |  | 1-12 | Minor Powers | 7 | 2 | 1 to 2 | 0, 0, 12 |
-| AE 1200 BC: original's alone, Minor Powers | `builtin-1,7=original-units-1` |  | 1-12 | Minor Powers | 7 | 31.5 | 23 to 41 | 9, 3, 0 |
-| Hannibal: original's for all | `original-units-1` |  | 1-12 | Romans | 31 | 26 | 19 to 31 |  |
-| Hannibal: original's for all | `original-units-1` |  | 1-12 | The Tribes | 3 | 0 | 0 to 0 |  |
-| Hannibal: original's for all | `original-units-1` |  | 1-12 | Macedonians | 0 | 0 | 0 to 6 |  |
-| Hannibal: original's for all | `original-units-1` |  | 1-12 | Carthaginians | 12 | 18 | 15 to 23 | 0, 0, 12 |
-| Hannibal: own for all | `builtin-1` |  | 1-12 | Romans | 31 | 25.5 | 21 to 29 |  |
-| Hannibal: own for all | `builtin-1` |  | 1-12 | The Tribes | 3 | 0 | 0 to 1 |  |
-| Hannibal: own for all | `builtin-1` |  | 1-12 | Macedonians | 0 | 3.5 | 0 to 9 |  |
-| Hannibal: own for all | `builtin-1` |  | 1-12 | Carthaginians | 12 | 15 | 14 to 17 | 0, 0, 12 |
-| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | Roman Senate | 13 | 13.5 | 12 to 14 | 0, 8, 4 |
-| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | Syrian Legions | 2 | 2 | 1 to 6 | 0, 0, 12 |
-| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | Gauls | 3 | 6 | 2 to 8 | 0, 0, 12 |
-| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | Egyptians | 9 | 10 | 10 to 13 | 0, 1, 11 |
-| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | Parthians | 7 | 10 | 8 to 11 | 0, 0, 12 |
-| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | Spanish Legions | 4 | 0 | 0 to 4 | 0, 0, 12 |
-| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | Cisalpine Legions | 2 | 2 | 1 to 3 | 0, 0, 12 |
-| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | Roman Senate | 13 | 12.5 | 11 to 14 | 0, 6, 6 |
-| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | Syrian Legions | 2 | 3 | 2 to 6 | 0, 0, 12 |
-| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | Gauls | 3 | 3 | 2 to 3 | 0, 0, 12 |
-| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | Egyptians | 9 | 10 | 9 to 11 | 0, 0, 12 |
-| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | Parthians | 7 | 8 | 7 to 8 | 0, 0, 12 |
-| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | Spanish Legions | 4 | 4 | 4 to 4 | 0, 0, 12 |
-| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | Cisalpine Legions | 2 | 2 | 2 to 3 | 0, 0, 12 |
-| Constantine: original's for all | `original-units-1` |  | 1-12 | Romans | 0 | 0 | 0 to 1 |  |
-| Constantine: original's for all | `original-units-1` |  | 1-12 | Persians | 2 | 1.5 | 1 to 2 |  |
-| Constantine: original's for all | `original-units-1` |  | 1-12 | Germans | 5 | 9 | 7 to 16 |  |
-| Constantine: original's for all | `original-units-1` |  | 1-12 | Eastern Dyarchy | 23 | 23 | 21 to 24 |  |
-| Constantine: original's for all | `original-units-1` |  | 1-12 | Western Dyarchy | 21 | 15.5 | 10 to 18 | 11, 1, 0 |
-| Constantine: original's for all | `original-units-1` |  | 1-12 | Armenians | 1 | 1 | 0 to 3 |  |
-| Constantine: original's for all | `original-units-1` |  | 1-12 | Huns | 0 | 0 | 0 to 0 |  |
-| Constantine: own for all | `builtin-1` |  | 1-12 | Romans | 0 | 0 | 0 to 1 |  |
-| Constantine: own for all | `builtin-1` |  | 1-12 | Persians | 2 | 1 | 1 to 1 |  |
-| Constantine: own for all | `builtin-1` |  | 1-12 | Germans | 5 | 6 | 3 to 7 |  |
-| Constantine: own for all | `builtin-1` |  | 1-12 | Eastern Dyarchy | 23 | 21.5 | 19 to 23 |  |
-| Constantine: own for all | `builtin-1` |  | 1-12 | Western Dyarchy | 21 | 19 | 18 to 20 | 12, 0, 0 |
-| Constantine: own for all | `builtin-1` |  | 1-12 | Armenians | 1 | 0 | 0 to 0 |  |
-| Constantine: own for all | `builtin-1` |  | 1-12 | Huns | 0 | 0 | 0 to 1 |  |
+| Arm | Line-up | Sheet | Seeds | Faulty | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |
+| --- | --- | --- | --- | ---: | --- | ---: | ---: | --- | --- |
+| Fall of Rome, West Romans' version: original's for all | `original-units-1` |  | 1-12 | 0 | West Romans | 35 | 31.5 | 15 to 36 | 0, 6, 6 |
+| Fall of Rome, West Romans' version: own for all | `builtin-1` |  | 1-12 | 0 | West Romans | 35 | 21 | 16 to 29 | 0, 0, 12 |
+| Fall of Rome, West Romans' version: own alone, West Romans | `original-units-1,1=builtin-1` |  | 1-12 | 0 | West Romans | 35 | 6 | 3 to 10 | 0, 0, 12 |
+| Fall of Rome, West Romans' version: original's alone, West Romans | `builtin-1,1=original-units-1` |  | 1-12 | 0 | West Romans | 35 | 51 | 46 to 61 | 12, 0, 0 |
+| Fall of Rome, Anglo-Saxons' version: original's for all | `original-units-1` |  | 1-12 | 0 | Anglo-Saxons | 0 | 3 | 0 to 4 | 0, 0, 12 |
+| Fall of Rome, Anglo-Saxons' version: own for all | `builtin-1` |  | 1-12 | 0 | Anglo-Saxons | 0 | 4 | 3 to 7 | 0, 0, 12 |
+| Fall of Rome, Anglo-Saxons' version: own alone, Anglo-Saxons | `original-units-1,2=builtin-1` |  | 1-12 | 0 | Anglo-Saxons | 0 | 0 | 0 to 4 | 0, 0, 12 |
+| Fall of Rome, Anglo-Saxons' version: original's alone, Anglo-Saxons | `builtin-1,2=original-units-1` |  | 1-12 | 0 | Anglo-Saxons | 0 | 9.5 | 6 to 22 | 4, 2, 6 |
+| Fall of Rome, Francs' version: original's for all | `original-units-1` |  | 1-12 | 0 | Francs | 5 | 3 | 0 to 6 | 0, 0, 12 |
+| Fall of Rome, Francs' version: own for all | `builtin-1` |  | 1-12 | 0 | Francs | 5 | 3.5 | 0 to 6 | 0, 0, 12 |
+| Fall of Rome, Francs' version: own alone, Francs | `original-units-1,3=builtin-1` |  | 1-12 | 0 | Francs | 5 | 2 | 0 to 4 | 0, 0, 12 |
+| Fall of Rome, Francs' version: original's alone, Francs | `builtin-1,3=original-units-1` |  | 1-12 | 0 | Francs | 5 | 16 | 9 to 27 | 7, 1, 4 |
+| Fall of Rome, Vandals' version: original's for all | `original-units-1` |  | 1-12 | 0 | Vandals | 6 | 7 | 6 to 10 | 0, 0, 12 |
+| Fall of Rome, Vandals' version: own for all | `builtin-1` |  | 1-12 | 0 | Vandals | 6 | 11 | 7 to 14 | 2, 3, 7 |
+| Fall of Rome, Vandals' version: own alone, Vandals | `original-units-1,4=builtin-1` |  | 1-12 | 0 | Vandals | 6 | 4.5 | 2 to 7 | 0, 0, 12 |
+| Fall of Rome, Vandals' version: original's alone, Vandals | `builtin-1,4=original-units-1` |  | 1-12 | 0 | Vandals | 6 | 24.5 | 16 to 34 | 12, 0, 0 |
+| Fall of Rome, Visigoths' version: original's for all | `original-units-1` |  | 1-12 | 0 | Visigoths | 5 | 4 | 2 to 5 | 0, 0, 12 |
+| Fall of Rome, Visigoths' version: own for all | `builtin-1` |  | 1-12 | 0 | Visigoths | 5 | 5.5 | 2 to 10 | 0, 1, 11 |
+| Fall of Rome, Visigoths' version: own alone, Visigoths | `original-units-1,5=builtin-1` |  | 1-12 | 0 | Visigoths | 5 | 3 | 1 to 5 | 0, 0, 12 |
+| Fall of Rome, Visigoths' version: original's alone, Visigoths | `builtin-1,5=original-units-1` |  | 1-12 | 0 | Visigoths | 5 | 12 | 7 to 17 | 5, 4, 3 |
+| Fall of Rome, Byzantines' version: original's for all | `original-units-1` |  | 1-12 | 0 | Byzantines | 31 | 34.5 | 23 to 42 | 0, 4, 8 |
+| Fall of Rome, Byzantines' version: own for all | `builtin-1` |  | 1-12 | 0 | Byzantines | 31 | 31 | 29 to 37 | 0, 2, 10 |
+| Fall of Rome, Byzantines' version: own alone, Byzantines | `original-units-1,6=builtin-1` |  | 1-12 | 0 | Byzantines | 31 | 2 | 2 to 2 | 0, 0, 12 |
+| Fall of Rome, Byzantines' version: original's alone, Byzantines | `builtin-1,6=original-units-1` |  | 1-12 | 0 | Byzantines | 31 | 56.5 | 49 to 61 | 12, 0, 0 |
+| Fall of Rome, Huns' version: original's for all | `original-units-1` |  | 1-12 | 0 | Huns | 8 | 5.5 | 0 to 35 | 0, 0, 12 |
+| Fall of Rome, Huns' version: own for all | `builtin-1` |  | 1-12 | 0 | Huns | 8 | 9 | 6 to 12 | 0, 0, 12 |
+| Fall of Rome, Huns' version: own alone, Huns | `original-units-1,7=builtin-1` |  | 1-12 | 0 | Huns | 8 | 0 | 0 to 1 | 0, 0, 12 |
+| Fall of Rome, Huns' version: original's alone, Huns | `builtin-1,7=original-units-1` |  | 1-12 | 0 | Huns | 8 | 78 | 65 to 83 | 12, 0, 0 |
+| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | 0 | Sea Peoples | 1 | 2.5 | 0 to 14 | 0, 0, 12 |
+| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | 0 | Babylonians | 7 | 3.5 | 0 to 17 | 0, 0, 12 |
+| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | 0 | Hittites | 9 | 0 | 0 to 1 | 0, 0, 12 |
+| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | 0 | Assyrians | 6 | 13.5 | 0 to 19 | 0, 0, 12 |
+| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | 0 | Egyptians | 13 | 17 | 10 to 19 | 0, 0, 12 |
+| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | 0 | Greeks | 4 | 5 | 3 to 6 | 0, 0, 12 |
+| AE 1200 BC: original's for all | `original-units-1` |  | 1-12 | 0 | Minor Powers | 7 | 2.5 | 1 to 4 | 0, 0, 12 |
+| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | 0 | Sea Peoples | 1 | 7 | 2 to 11 | 0, 0, 12 |
+| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | 0 | Babylonians | 7 | 3.5 | 0 to 10 | 0, 0, 12 |
+| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | 0 | Hittites | 9 | 1 | 0 to 3 | 0, 0, 12 |
+| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | 0 | Assyrians | 6 | 9 | 2 to 13 | 0, 0, 12 |
+| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | 0 | Egyptians | 13 | 12 | 10 to 16 | 0, 0, 12 |
+| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | 0 | Greeks | 4 | 4 | 2 to 4 | 0, 0, 12 |
+| AE 1200 BC: own for all | `builtin-1` |  | 1-12 | 0 | Minor Powers | 7 | 5 | 3 to 9 | 0, 0, 12 |
+| AE 1200 BC: own alone, Sea Peoples | `original-units-1,1=builtin-1` |  | 1-12 | 0 | Sea Peoples | 1 | 1 | 0 to 2 | 0, 0, 12 |
+| AE 1200 BC: original's alone, Sea Peoples | `builtin-1,1=original-units-1` |  | 1-12 | 0 | Sea Peoples | 1 | 44.5 | 43 to 49 | 12, 0, 0 |
+| AE 1200 BC: own alone, Babylonians | `original-units-1,2=builtin-1` |  | 1-12 | 0 | Babylonians | 7 | 0 | 0 to 0 | 0, 0, 12 |
+| AE 1200 BC: original's alone, Babylonians | `builtin-1,2=original-units-1` |  | 1-12 | 0 | Babylonians | 7 | 26.5 | 26 to 30 | 1, 11, 0 |
+| AE 1200 BC: own alone, Hittites | `original-units-1,3=builtin-1` |  | 1-12 | 0 | Hittites | 9 | 0 | 0 to 0 | 0, 0, 12 |
+| AE 1200 BC: original's alone, Hittites | `builtin-1,3=original-units-1` |  | 1-12 | 0 | Hittites | 9 | 38 | 33 to 41 | 12, 0, 0 |
+| AE 1200 BC: own alone, Assyrians | `original-units-1,4=builtin-1` |  | 1-12 | 0 | Assyrians | 6 | 0 | 0 to 0 | 0, 0, 12 |
+| AE 1200 BC: original's alone, Assyrians | `builtin-1,4=original-units-1` |  | 1-12 | 0 | Assyrians | 6 | 32.5 | 27 to 36 | 11, 1, 0 |
+| AE 1200 BC: own alone, Egyptians | `original-units-1,5=builtin-1` |  | 1-12 | 0 | Egyptians | 13 | 0 | 0 to 0 | 0, 0, 12 |
+| AE 1200 BC: original's alone, Egyptians | `builtin-1,5=original-units-1` |  | 1-12 | 0 | Egyptians | 13 | 31 | 25 to 34 | 8, 4, 0 |
+| AE 1200 BC: own alone, Greeks | `original-units-1,6=builtin-1` |  | 1-12 | 0 | Greeks | 4 | 1.5 | 0 to 4 | 0, 0, 12 |
+| AE 1200 BC: original's alone, Greeks | `builtin-1,6=original-units-1` |  | 1-12 | 0 | Greeks | 4 | 6.5 | 3 to 15 | 0, 0, 12 |
+| AE 1200 BC: own alone, Minor Powers | `original-units-1,7=builtin-1` |  | 1-12 | 0 | Minor Powers | 7 | 2 | 1 to 2 | 0, 0, 12 |
+| AE 1200 BC: original's alone, Minor Powers | `builtin-1,7=original-units-1` |  | 1-12 | 0 | Minor Powers | 7 | 31.5 | 23 to 41 | 9, 3, 0 |
+| Hannibal: original's for all | `original-units-1` |  | 1-12 | 0 | Romans | 31 | 26 | 19 to 31 |  |
+| Hannibal: original's for all | `original-units-1` |  | 1-12 | 0 | The Tribes | 3 | 0 | 0 to 0 |  |
+| Hannibal: original's for all | `original-units-1` |  | 1-12 | 0 | Macedonians | 0 | 0 | 0 to 6 |  |
+| Hannibal: original's for all | `original-units-1` |  | 1-12 | 0 | Carthaginians | 12 | 18 | 15 to 23 | 0, 0, 12 |
+| Hannibal: own for all | `builtin-1` |  | 1-12 | 0 | Romans | 31 | 25.5 | 21 to 29 |  |
+| Hannibal: own for all | `builtin-1` |  | 1-12 | 0 | The Tribes | 3 | 0 | 0 to 1 |  |
+| Hannibal: own for all | `builtin-1` |  | 1-12 | 0 | Macedonians | 0 | 3.5 | 0 to 9 |  |
+| Hannibal: own for all | `builtin-1` |  | 1-12 | 0 | Carthaginians | 12 | 15 | 14 to 17 | 0, 0, 12 |
+| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | 0 | Roman Senate | 13 | 13.5 | 12 to 14 | 0, 8, 4 |
+| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | 0 | Syrian Legions | 2 | 2 | 1 to 6 | 0, 0, 12 |
+| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | 0 | Gauls | 3 | 6 | 2 to 8 | 0, 0, 12 |
+| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | 0 | Egyptians | 9 | 10 | 10 to 13 | 0, 1, 11 |
+| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | 0 | Parthians | 7 | 10 | 8 to 11 | 0, 0, 12 |
+| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | 0 | Spanish Legions | 4 | 0 | 0 to 4 | 0, 0, 12 |
+| Roman Civil Wars: original's for all | `original-units-1` |  | 1-12 | 0 | Cisalpine Legions | 2 | 2 | 1 to 3 | 0, 0, 12 |
+| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | 0 | Roman Senate | 13 | 12.5 | 11 to 14 | 0, 6, 6 |
+| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | 0 | Syrian Legions | 2 | 3 | 2 to 6 | 0, 0, 12 |
+| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | 0 | Gauls | 3 | 3 | 2 to 3 | 0, 0, 12 |
+| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | 0 | Egyptians | 9 | 10 | 9 to 11 | 0, 0, 12 |
+| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | 0 | Parthians | 7 | 8 | 7 to 8 | 0, 0, 12 |
+| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | 0 | Spanish Legions | 4 | 4 | 4 to 4 | 0, 0, 12 |
+| Roman Civil Wars: own for all | `builtin-1` |  | 1-12 | 0 | Cisalpine Legions | 2 | 2 | 2 to 3 | 0, 0, 12 |
+| Constantine: original's for all | `original-units-1` |  | 1-12 | 0 | Romans | 0 | 0 | 0 to 1 |  |
+| Constantine: original's for all | `original-units-1` |  | 1-12 | 0 | Persians | 2 | 1.5 | 1 to 2 |  |
+| Constantine: original's for all | `original-units-1` |  | 1-12 | 0 | Germans | 5 | 9 | 7 to 16 |  |
+| Constantine: original's for all | `original-units-1` |  | 1-12 | 0 | Eastern Dyarchy | 23 | 23 | 21 to 24 |  |
+| Constantine: original's for all | `original-units-1` |  | 1-12 | 0 | Western Dyarchy | 21 | 15.5 | 10 to 18 | 11, 1, 0 |
+| Constantine: original's for all | `original-units-1` |  | 1-12 | 0 | Armenians | 1 | 1 | 0 to 3 |  |
+| Constantine: original's for all | `original-units-1` |  | 1-12 | 0 | Huns | 0 | 0 | 0 to 0 |  |
+| Constantine: own for all | `builtin-1` |  | 1-12 | 0 | Romans | 0 | 0 | 0 to 1 |  |
+| Constantine: own for all | `builtin-1` |  | 1-12 | 0 | Persians | 2 | 1 | 1 to 1 |  |
+| Constantine: own for all | `builtin-1` |  | 1-12 | 0 | Germans | 5 | 6 | 3 to 7 |  |
+| Constantine: own for all | `builtin-1` |  | 1-12 | 0 | Eastern Dyarchy | 23 | 21.5 | 19 to 23 |  |
+| Constantine: own for all | `builtin-1` |  | 1-12 | 0 | Western Dyarchy | 21 | 19 | 18 to 20 | 12, 0, 0 |
+| Constantine: own for all | `builtin-1` |  | 1-12 | 0 | Armenians | 1 | 0 | 0 to 0 |  |
+| Constantine: own for all | `builtin-1` |  | 1-12 | 0 | Huns | 0 | 0 | 0 to 1 |  |

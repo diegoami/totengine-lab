@@ -15,7 +15,7 @@ Experiments with the computer players of [ToTEngine](https://github.com/diegoami
 | [Does West Rome hold more objectives when its objective cities keep a garrison?](results/03-hold-west-rome/README.md) | No: +5.4 on 24 seeds became +0.6 on 60 fresh ones. | 468 | `0c75a80f` |
 | [Does Byzantium hold more objectives when its objective cities keep a garrison?](results/04-hold-byzantium/README.md) | No difference shown. | 180 | `0c75a80f` |
 | [Do the Huns take more objectives when their armies are drawn to the nearest objective cities of their enemies?](results/05-targets-huns/README.md) | No: 0.0 and -0.2 on unseen seeds, though all eight forms looked better in tuning. | 276 | `e8bea618` |
-| [Can a scripted player in the person's seat win the Fall of Rome as West Rome?](results/06-scripted-west-rome/README.md) | Once in 24 games against our own AI, never in 120 against the original's. | 208 | `6089c79f` |
+| [Can a scripted player in the person's seat win the Fall of Rome as West Rome?](results/06-scripted-west-rome/README.md) | Once in 24 games against our own AI, never in 120 against the original's. | 866 | `6089c79f` |
 | [Who wins which scenario, with which computer players?](results/07-wins/README.md) | Mostly the side that alone has the original's AI; every win with its command. | 912 | `ec784b70` |
 | [Which scenarios play in ToTEngine, by age?](results/08-scenarios-by-age/README.md) | Nearly all installed ones of both editions, and those of the Scenario League that have one map. | each once with each AI | several, in the tables |
 
@@ -26,6 +26,7 @@ Experiments with the computer players of [ToTEngine](https://github.com/diegoami
 - **Two computer players.** "The original's AI" (`original-units-1`) is the original game's, ported to ToTEngine. "ToTEngine's own" (`builtin-1`) is ours. A line-up such as `builtin-1,1=original-units-1` gives everybody ours and civilization 1 the original's.
 - **Objectives** are the scenario's points at its last turn, a major one three, as ToTPP counts them. Won, stalemate and lost go by the scenario's own thresholds.
 - **The same seeds on both sides.** A comparison takes the two games of each seed as a pair. *Chance alone* says how often a mean difference at least as large would come about if each pair could as well have been the other way round. *95 in 100* is a bootstrap interval.
+- **Faulty games** are those in which the original's AI came to something the engine does not have yet (`gaps` in the raw line). They are kept, counted in a column of their own, and left out of everything else.
 - **What was fixed before play** stands on each page under "What counts as success". Tuning is marked as tuning: the best of many forms looks better than it is.
 - These are games of our engine. They do not say how the original game would end a scenario.
 

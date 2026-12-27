@@ -1,35 +1,61 @@
 # A scripted West Rome in the person's seat
 
-*Kept as it was reported in the engine's repository, `docs/lab/fall-of-rome-pilot.md`; the raw lines of these games are not here.*
+*Made by `lab.py tables` from the raw games beside it.*
 
 **Question.** Can a scripted player in the person's seat win the Fall of Rome as West Rome?
 
-**Answer.** Against ToTEngine's own AI once in 24 games; against the original's AI never in 120. There it does no better than the original's AI does in the same seat.
+**Answer.** Against ToTEngine's own AI once in 24 games of the closing table. Against the original's AI never in 120 games, and no better than the original's AI does in the same seat.
 
-## The final measurement
+**What counts as success.** 37 of the points at the last turn, a marginal victory by the scenario. The player was frozen before any seed of the closing table was played.
 
-Everything in this section is on engine commit `6089c79f`; the player was frozen before any of these seeds was played. Opening: the installed `FallRome/ROMFALL.scn`, West Rome in the person's seat, Deity, turn 0. Orders go through `HumanSession::submit`. The count is ToTPP's on the pre-event board of turn 111. All 112 games of the table were made again in a second process with the same board and result.
+**Limits.** The strategies were tuned on seeds 1 to 24 over 530 games by many builds of the player; only games of one set are to be compared, and twelve games of the tuning ended without a line. The first table is older than the last tuning and was played on another engine: its three wins are on seeds 1 to 24, some of which the tuning used.
 
-| Strategy | Opponents | Seeds | Median | Lowest to highest | 37 or more |
-| --- | --- | --- | --- | --- | --- |
-| `end-turn` | `original-units-1` | 101 to 108 | 4.5 | 3 to 12 | 0 |
-| `hold` | `original-units-1` | 101 to 108 | 13.5 | 10 to 22 | 0 |
-| `retake` | `original-units-1` | 101 to 108 | 11.5 | 3 to 27 | 0 |
-| `trade` | `original-units-1` | 101 to 108 | 17.5 | 12 to 23 | 0 |
-| `active` | `original-units-1` | 101 to 124 | 24.5 | 13 to 35 | 0 |
-| `end-turn` | `builtin-1` | 101 to 108 | 10.5 | 6 to 17 | 0 |
-| `hold` | `builtin-1` | 101 to 108 | 29.5 | 24 to 32 | 0 |
-| `retake` | `builtin-1` | 101 to 108 | 29.5 | 24 to 33 | 0 |
-| `trade` | `builtin-1` | 101 to 108 | 28 | 25 to 32 | 0 |
-| `active` | `builtin-1` | 101 to 124 | 33 | 28 to 37 | 1 |
+**Scenario.** The Fall of Rome, `FallRome/ROMFALL.scn`, West Rome in the person's seat, Deity. **Engine.** Closing table, search and the computer in the same seat: commit `6089c79f`. The first table: `5b1b2e1c`. The full account, with the tuning, is `docs/lab/fall-of-rome-pilot.md` in the engine's repository.
 
-**The verified victory** is seed 122 against `builtin-1`: 37 of 95 objectives, Marginal Victory, board `699be4065d7c6a56`, 1,661 orders, none refused. It is one of 24 seeds tried, and 37 is the least that wins.
+## The closing table
 
-**Against `original-units-1` there is no victory on this commit.** After the 24 seeds of the table, seeds 125 to 220 were searched too (not replayed, as none won). Over all 120 seeds the median is 24.5, the range 11 to 36: 10 stalemates, 39 marginal and 71 decisive defeats. The victories of seed 2 above belong to older commits, on which play was different, and seed 2 was a tuning seed.
+| Strategy | Opponents | Seeds | Games | Median | Lowest to highest | Won, stalemate, lost |
+| --- | --- | --- | ---: | ---: | --- | --- |
+| `active` | `original-units-1` | 101 to 124 | 24 | 24.5 | 13 to 35 | 0, 2, 22 |
+| `trade` | `original-units-1` | 101 to 108 | 8 | 17.5 | 12 to 23 | 0, 0, 8 |
+| `hold` | `original-units-1` | 101 to 108 | 8 | 13.5 | 10 to 22 | 0, 0, 8 |
+| `retake` | `original-units-1` | 101 to 108 | 8 | 11.5 | 3 to 27 | 0, 0, 8 |
+| `end-turn` | `original-units-1` | 101 to 108 | 8 | 4.5 | 3 to 12 | 0, 0, 8 |
+| `active` | `builtin-1` | 101 to 124 | 24 | 33 | 28 to 37 | 1, 17, 6 |
+| `hold` | `builtin-1` | 101 to 108 | 8 | 29.5 | 24 to 32 | 0, 2, 6 |
+| `retake` | `builtin-1` | 101 to 108 | 8 | 29.5 | 24 to 33 | 0, 2, 6 |
+| `trade` | `builtin-1` | 101 to 108 | 8 | 28 | 25 to 32 | 0, 1, 7 |
+| `end-turn` | `builtin-1` | 101 to 108 | 8 | 10.5 | 6 to 17 | 0, 0, 8 |
 
-**Against the original's AI in the same seat** (`tools/arena.py`, seeds 101 to 124, all other seats the same AI): median 23.5, mean 23.0, range 9 to 37, one victory (seed 105). The scripted player's mean is 24.7. The difference of 1.7 has an error of 2.2, and the player is ahead on 14 seeds and behind on 10: no difference is shown.
+## The search for a win against the original's AI
 
-### What a person playing West Rome could learn
+| Strategy | Opponents | Seeds | Games | Median | Lowest to highest | Won, stalemate, lost |
+| --- | --- | --- | ---: | ---: | --- | --- |
+| `active` | `original-units-1` | 125 to 220 | 96 | 24.5 | 11 to 36 | 0, 8, 88 |
+
+## An earlier table, before the last tuning
+
+| Strategy | Opponents | Seeds | Games | Median | Lowest to highest | Won, stalemate, lost |
+| --- | --- | --- | ---: | ---: | --- | --- |
+| `active` | `original-units-1` | 1 to 24 | 24 | 25 | 13 to 38 | 1, 5, 18 |
+| `trade` | `original-units-1` | 1 to 8 | 8 | 20 | 8 to 25 | 0, 0, 8 |
+| `retake` | `original-units-1` | 1 to 8 | 8 | 16 | 11 to 29 | 0, 0, 8 |
+| `hold` | `original-units-1` | 1 to 8 | 8 | 14.5 | 11 to 22 | 0, 0, 8 |
+| `end-turn` | `original-units-1` | 1 to 8 | 8 | 6.5 | 3 to 10 | 0, 0, 8 |
+| `active` | `builtin-1` | 1 to 24 | 24 | 33 | 31 to 37 | 1, 21, 2 |
+| `retake` | `builtin-1` | 1 to 8 | 8 | 30.5 | 25 to 40 | 1, 1, 6 |
+| `hold` | `builtin-1` | 1 to 8 | 8 | 29 | 24 to 33 | 0, 2, 6 |
+| `end-turn` | `builtin-1` | 1 to 8 | 8 | 9 | 6 to 15 | 0, 0, 8 |
+
+## Against a computer in the same seat
+
+The same 24 seeds with the original's AI in every seat. The scripted player has +1.7 objectives more on average (-2.5 to +5.9, 95 in 100; chance alone 0.447); it is ahead on 14 seeds and behind on 10.
+
+## The lines
+
+`west-rome.tsv` has a line a game: the set, the opponents, the strategy, the seed, the last turn, a checksum of the board, the points, the verdict, and the points by turn. The sets named `tuning` are the 530 games of the tuning, with the setting in the name.
+
+## What a person playing West Rome could learn
 
 From the counts of these games; the trials behind them are on the commits named above. A script is no measure of what a good player can reach.
 

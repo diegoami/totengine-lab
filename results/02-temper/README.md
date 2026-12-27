@@ -24,7 +24,7 @@ The same seeds on both sides; objectives at the deadline.
 
 ## Arms
 
-| Arm | Line-up | Sheet | Seeds | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |
-| --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
-| original's AI | `original-units-1` |  | 1-12 | Visigoths | 5 | 4 | 2 to 5 | 0, 0, 12 |
-| warlike temper | `original-units-1,5=character-1` | `sheets/temper-visigoths.txt` | 1-12 | Visigoths | 5 | 4 | 1 to 5 | 0, 0, 12 |
+| Arm | Line-up | Sheet | Seeds | Faulty | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |
+| --- | --- | --- | --- | ---: | --- | ---: | ---: | --- | --- |
+| original's AI | `original-units-1` |  | 1-12 | 0 | Visigoths | 5 | 4 | 2 to 5 | 0, 0, 12 |
+| warlike temper | `original-units-1,5=character-1` | `sheets/temper-visigoths.txt` | 1-12 | 0 | Visigoths | 5 | 4 | 1 to 5 | 0, 0, 12 |

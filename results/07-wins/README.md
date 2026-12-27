@@ -14,64 +14,64 @@
 
 ## Arms
 
-| Arm | Line-up | Sheet | Seeds | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |
-| --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
-| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | Sea Peoples | 1 | 2.5 | 0 to 19 | 0, 0, 24 |
-| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | Babylonians | 7 | 3 | 0 to 17 | 0, 0, 24 |
-| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | Hittites | 9 | 0 | 0 to 1 | 0, 0, 24 |
-| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | Assyrians | 6 | 14 | 0 to 21 | 0, 2, 22 |
-| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | Egyptians | 13 | 16.5 | 10 to 24 | 0, 1, 23 |
-| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | Greeks | 4 | 5 | 3 to 8 | 0, 0, 24 |
-| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | Minor Powers | 7 | 3 | 1 to 4 | 0, 0, 24 |
-| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | Sea Peoples | 1 | 8 | 1 to 15 | 0, 0, 24 |
-| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | Babylonians | 7 | 5 | 0 to 11 | 0, 0, 24 |
-| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | Hittites | 9 | 1 | 0 to 5 | 0, 0, 24 |
-| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | Assyrians | 6 | 6.5 | 0 to 13 | 0, 0, 24 |
-| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | Egyptians | 13 | 12 | 6 to 16 | 0, 0, 24 |
-| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | Greeks | 4 | 4 | 2 to 4 | 0, 0, 24 |
-| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | Minor Powers | 7 | 4 | 3 to 9 | 0, 0, 24 |
-| Bronze Age, Ancient Empires 1200 BC: the original's for the Sea Peoples, ToTEngine's own for the others | `builtin-1,1=original-units-1` |  | 1-24 | Sea Peoples | 1 | 44.5 | 42 to 51 | 24, 0, 0 |
-| Bronze Age, Ancient Empires 1200 BC: the original's for the Babylonians, ToTEngine's own for the others | `builtin-1,2=original-units-1` |  | 1-24 | Babylonians | 7 | 27.5 | 22 to 33 | 3, 21, 0 |
-| Bronze Age, Ancient Empires 1200 BC: the original's for the Hittites, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | Hittites | 9 | 38 | 33 to 42 | 24, 0, 0 |
-| Bronze Age, Ancient Empires 1200 BC: the original's for the Assyrians, ToTEngine's own for the others | `builtin-1,4=original-units-1` |  | 1-24 | Assyrians | 6 | 33 | 26 to 37 | 20, 4, 0 |
-| Bronze Age, Ancient Empires 1200 BC: the original's for the Egyptians, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | Egyptians | 13 | 31 | 25 to 36 | 17, 7, 0 |
-| Bronze Age, Ancient Empires 1200 BC: the original's for the Greeks, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | Greeks | 4 | 4 | 3 to 15 | 0, 0, 24 |
-| Bronze Age, Ancient Empires 1200 BC: the original's for the Minor Powers, ToTEngine's own for the others | `builtin-1,7=original-units-1` |  | 1-24 | Minor Powers | 7 | 32 | 23 to 41 | 17, 7, 0 |
-| Alexander the Great: the original's AI for all | `original-units-1` |  | 1-24 | Macedonian Greeks | 7 | 8 | 7 to 13 | 0, 0, 24 |
-| Alexander the Great: ToTEngine's own for all | `builtin-1` |  | 1-24 | Macedonian Greeks | 7 | 0 | 0 to 8 | 0, 0, 24 |
-| Alexander the Great: the original's for the Macedonian Greeks, ToTEngine's own for the others | `builtin-1,1=original-units-1` |  | 1-24 | Macedonian Greeks | 7 | 22 | 13 to 29 | 16, 7, 1 |
-| Hannibal: the original's AI for all | `original-units-1` |  | 1-24 | Carthaginians | 12 | 18 | 15 to 23 | 0, 0, 24 |
-| Hannibal: ToTEngine's own for all | `builtin-1` |  | 1-24 | Carthaginians | 12 | 15 | 14 to 17 | 0, 0, 24 |
-| Hannibal: the original's for the Carthaginians, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | Carthaginians | 12 | 20 | 15 to 29 | 0, 1, 23 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Roman Senate | 13 | 13 | 11 to 16 | 0, 17, 7 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Syrian Legions | 2 | 2 | 0 to 6 | 0, 0, 24 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Gauls | 3 | 6 | 2 to 9 | 0, 0, 24 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Egyptians | 9 | 10 | 10 to 13 | 0, 1, 23 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Parthians | 7 | 10 | 8 to 12 | 0, 0, 24 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Spanish Legions | 4 | 0 | 0 to 5 | 0, 0, 24 |
-| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | Cisalpine Legions | 2 | 2 | 0 to 5 | 0, 0, 24 |
-| The Fall of Rome, the West Romans' version: the original's AI for all | `original-units-1` |  | 1-24 | West Romans | 35 | 30.5 | 11 to 40 | 2, 8, 14 |
-| The Fall of Rome, the West Romans' version: ToTEngine's own for all | `builtin-1` |  | 1-24 | West Romans | 35 | 20.5 | 11 to 29 | 0, 0, 24 |
-| The Fall of Rome, the West Romans' version: the original's for the West Romans, ToTEngine's own for the others | `builtin-1,1=original-units-1` |  | 1-24 | West Romans | 35 | 52 | 45 to 61 | 24, 0, 0 |
-| The Fall of Rome, the Byzantines' version: the original's AI for all | `original-units-1` |  | 1-24 | Byzantines | 31 | 32 | 2 to 42 | 0, 7, 17 |
-| The Crusades: the original's AI for all | `original-units-1` |  | 1-24 | Seljuk Turks | 22 | 3 | 0 to 36 | 0, 1, 23 |
-| The Crusades: ToTEngine's own for all | `builtin-1` |  | 1-24 | Seljuk Turks | 22 | 31 | 0 to 42 | 3, 10, 11 |
-| The Crusades: the original's for the Seljuk Turks, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | Seljuk Turks | 22 | 50 | 48 to 52 | 24, 0, 0 |
-| The American Revolution: the original's AI for all | `original-units-1` |  | 1-24 | British | 6 | 14.5 | 10 to 24 | 1, 10, 13 |
-| The American Revolution: ToTEngine's own for all | `builtin-1` |  | 1-24 | British | 6 | 14 | 10 to 19 | 0, 6, 18 |
-| The American Revolution: the original's for the British, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | British | 6 | 30 | 27 to 34 | 24, 0, 0 |
-| The Age of Napoleon: the original's AI for all | `original-units-1` |  | 1-24 | French | 11 | 10 | 9 to 18 | 0, 1, 23 |
-| The Age of Napoleon: ToTEngine's own for all | `builtin-1` |  | 1-24 | French | 11 | 19 | 6 to 32 | 2, 18, 4 |
-| The Age of Napoleon: the original's for the French, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | French | 11 | 27.5 | 11 to 36 | 13, 9, 2 |
-| The American Civil War: the original's AI for all | `original-units-1` |  | 1-24 | Federals | 30 | 30.5 | 30 to 34 | 0, 0, 24 |
-| The American Civil War: ToTEngine's own for all | `builtin-1` |  | 1-24 | Federals | 30 | 32 | 28 to 35 | 0, 0, 24 |
-| The American Civil War: the original's for the Federals, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | Federals | 30 | 47.5 | 45 to 54 | 21, 3, 0 |
-| The Great War: the original's AI for all | `original-units-1` |  | 1-24 | Central Powers | 23 | 33.5 | 0 to 43 | 0, 2, 22 |
-| The Great War: ToTEngine's own for all | `builtin-1` |  | 1-24 | Central Powers | 23 | 14 | 5 to 24 | 0, 0, 24 |
-| The Great War: the original's for the Central Powers, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | Central Powers | 23 | 55 | 48 to 63 | 13, 11, 0 |
-| World War II, Europe: the original's AI for all | `original-units-1` |  | 1-24 | Axis | 16 | 22 | 19 to 23 | 0, 24, 0 |
-| World War II, Europe: ToTEngine's own for all | `builtin-1` |  | 1-24 | Axis | 16 | 22 | 20 to 26 | 0, 24, 0 |
-| World War II, Europe: the original's for the Axis, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | Axis | 16 | 39.5 | 28 to 46 | 23, 1, 0 |
+| Arm | Line-up | Sheet | Seeds | Faulty | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |
+| --- | --- | --- | --- | ---: | --- | ---: | ---: | --- | --- |
+| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Sea Peoples | 1 | 2.5 | 0 to 19 | 0, 0, 24 |
+| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Babylonians | 7 | 3 | 0 to 17 | 0, 0, 24 |
+| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Hittites | 9 | 0 | 0 to 1 | 0, 0, 24 |
+| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Assyrians | 6 | 14 | 0 to 21 | 0, 2, 22 |
+| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Egyptians | 13 | 16.5 | 10 to 24 | 0, 1, 23 |
+| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Greeks | 4 | 5 | 3 to 8 | 0, 0, 24 |
+| Bronze Age, Ancient Empires 1200 BC: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Minor Powers | 7 | 3 | 1 to 4 | 0, 0, 24 |
+| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Sea Peoples | 1 | 8 | 1 to 15 | 0, 0, 24 |
+| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Babylonians | 7 | 5 | 0 to 11 | 0, 0, 24 |
+| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Hittites | 9 | 1 | 0 to 5 | 0, 0, 24 |
+| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Assyrians | 6 | 6.5 | 0 to 13 | 0, 0, 24 |
+| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Egyptians | 13 | 12 | 6 to 16 | 0, 0, 24 |
+| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Greeks | 4 | 4 | 2 to 4 | 0, 0, 24 |
+| Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Minor Powers | 7 | 4 | 3 to 9 | 0, 0, 24 |
+| Bronze Age, Ancient Empires 1200 BC: the original's for the Sea Peoples, ToTEngine's own for the others | `builtin-1,1=original-units-1` |  | 1-24 | 0 | Sea Peoples | 1 | 44.5 | 42 to 51 | 24, 0, 0 |
+| Bronze Age, Ancient Empires 1200 BC: the original's for the Babylonians, ToTEngine's own for the others | `builtin-1,2=original-units-1` |  | 1-24 | 0 | Babylonians | 7 | 27.5 | 22 to 33 | 3, 21, 0 |
+| Bronze Age, Ancient Empires 1200 BC: the original's for the Hittites, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | Hittites | 9 | 38 | 33 to 42 | 24, 0, 0 |
+| Bronze Age, Ancient Empires 1200 BC: the original's for the Assyrians, ToTEngine's own for the others | `builtin-1,4=original-units-1` |  | 1-24 | 0 | Assyrians | 6 | 33 | 26 to 37 | 20, 4, 0 |
+| Bronze Age, Ancient Empires 1200 BC: the original's for the Egyptians, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Egyptians | 13 | 31 | 25 to 36 | 17, 7, 0 |
+| Bronze Age, Ancient Empires 1200 BC: the original's for the Greeks, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | 0 | Greeks | 4 | 4 | 3 to 15 | 0, 0, 24 |
+| Bronze Age, Ancient Empires 1200 BC: the original's for the Minor Powers, ToTEngine's own for the others | `builtin-1,7=original-units-1` |  | 1-24 | 0 | Minor Powers | 7 | 32 | 23 to 41 | 17, 7, 0 |
+| Alexander the Great: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Macedonian Greeks | 7 | 8 | 7 to 13 | 0, 0, 24 |
+| Alexander the Great: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Macedonian Greeks | 7 | 0 | 0 to 8 | 0, 0, 24 |
+| Alexander the Great: the original's for the Macedonian Greeks, ToTEngine's own for the others | `builtin-1,1=original-units-1` |  | 1-24 | 0 | Macedonian Greeks | 7 | 22 | 13 to 29 | 16, 7, 1 |
+| Hannibal: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Carthaginians | 12 | 18 | 15 to 23 | 0, 0, 24 |
+| Hannibal: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Carthaginians | 12 | 15 | 14 to 17 | 0, 0, 24 |
+| Hannibal: the original's for the Carthaginians, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | 0 | Carthaginians | 12 | 20 | 15 to 29 | 0, 1, 23 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Roman Senate | 13 | 13 | 11 to 16 | 0, 17, 7 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Syrian Legions | 2 | 2 | 0 to 6 | 0, 0, 24 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Gauls | 3 | 6 | 2 to 9 | 0, 0, 24 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Egyptians | 9 | 10 | 10 to 13 | 0, 1, 23 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Parthians | 7 | 10 | 8 to 12 | 0, 0, 24 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Spanish Legions | 4 | 0 | 0 to 5 | 0, 0, 24 |
+| Roman Civil Wars: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Cisalpine Legions | 2 | 2 | 0 to 5 | 0, 0, 24 |
+| The Fall of Rome, the West Romans' version: the original's AI for all | `original-units-1` |  | 1-24 | 0 | West Romans | 35 | 30.5 | 11 to 40 | 2, 8, 14 |
+| The Fall of Rome, the West Romans' version: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | West Romans | 35 | 20.5 | 11 to 29 | 0, 0, 24 |
+| The Fall of Rome, the West Romans' version: the original's for the West Romans, ToTEngine's own for the others | `builtin-1,1=original-units-1` |  | 1-24 | 0 | West Romans | 35 | 52 | 45 to 61 | 24, 0, 0 |
+| The Fall of Rome, the Byzantines' version: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Byzantines | 31 | 32 | 2 to 42 | 0, 7, 17 |
+| The Crusades: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Seljuk Turks | 22 | 3 | 0 to 36 | 0, 1, 23 |
+| The Crusades: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Seljuk Turks | 22 | 31 | 0 to 42 | 3, 10, 11 |
+| The Crusades: the original's for the Seljuk Turks, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Seljuk Turks | 22 | 50 | 48 to 52 | 24, 0, 0 |
+| The American Revolution: the original's AI for all | `original-units-1` |  | 1-24 | 0 | British | 6 | 14.5 | 10 to 24 | 1, 10, 13 |
+| The American Revolution: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | British | 6 | 14 | 10 to 19 | 0, 6, 18 |
+| The American Revolution: the original's for the British, ToTEngine's own for the others | `builtin-1,6=original-units-1` |  | 1-24 | 0 | British | 6 | 30 | 27 to 34 | 24, 0, 0 |
+| The Age of Napoleon: the original's AI for all | `original-units-1` |  | 1-24 | 0 | French | 11 | 10 | 9 to 18 | 0, 1, 23 |
+| The Age of Napoleon: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | French | 11 | 19 | 6 to 32 | 2, 18, 4 |
+| The Age of Napoleon: the original's for the French, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | French | 11 | 27.5 | 11 to 36 | 13, 9, 2 |
+| The American Civil War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Federals | 30 | 30.5 | 30 to 34 | 0, 0, 24 |
+| The American Civil War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Federals | 30 | 32 | 28 to 35 | 0, 0, 24 |
+| The American Civil War: the original's for the Federals, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Federals | 30 | 47.5 | 45 to 54 | 21, 3, 0 |
+| The Great War: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Central Powers | 23 | 33.5 | 0 to 43 | 0, 2, 22 |
+| The Great War: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Central Powers | 23 | 14 | 5 to 24 | 0, 0, 24 |
+| The Great War: the original's for the Central Powers, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | Central Powers | 23 | 55 | 48 to 63 | 13, 11, 0 |
+| World War II, Europe: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Axis | 16 | 22 | 19 to 23 | 0, 24, 0 |
+| World War II, Europe: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Axis | 16 | 22 | 20 to 26 | 0, 24, 0 |
+| World War II, Europe: the original's for the Axis, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | Axis | 16 | 39.5 | 28 to 46 | 23, 1, 0 |
 
 ## The wins, and how to see them
 
