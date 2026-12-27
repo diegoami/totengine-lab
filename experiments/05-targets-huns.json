@@ -1,0 +1,217 @@
+{
+ "title": "Targets for the Huns",
+ "question": "Do the Huns take more objectives when their armies are drawn to the nearest objective cities of their enemies?",
+ "answer": "No: 0.0 on seeds 101 to 124 and -0.2 on 201 to 260, though all eight forms looked better on the tuning seeds.",
+ "short": "No: 0.0 and -0.2 on unseen seeds, though all eight forms looked better in tuning.",
+ "success": "Fixed before the judged games: `target 3 30` alone, on both sets of seeds whatever the first shows; kept only if likely on 101 to 124 and on 201 to 260 in the same direction below 0.05.",
+ "limits": "The original's Huns have 8.6 objectives on average on seeds 1 to 12 and about 14 on the others. That is why every form looked better there: twelve seeds are too few to tune on.",
+ "scenario": "The Fall of Rome, the Huns' version",
+ "engine": "The code of commit `e8bea618`, the only one that has the setting. The original's AI of the tuning is that of the bench, `6089c79f`.",
+ "engine_short": "`e8bea618`",
+ "file": "FallRome/SCN/ROMFALL_HUN.scn",
+ "civs": {
+  "1": "West Romans",
+  "2": "Anglo-Saxons",
+  "3": "Francs",
+  "4": "Vandals",
+  "5": "Visigoths",
+  "6": "Byzantines",
+  "7": "Huns"
+ },
+ "arms": [
+  {
+   "name": "original's AI, tuning",
+   "lineup": "original-units-1",
+   "seeds": "1-12",
+   "games": "tuning/original.jsonl",
+   "civs": [
+    7
+   ]
+  },
+  {
+   "name": "target 1 12",
+   "lineup": "original-units-1,7=character-1",
+   "seeds": "1-12",
+   "games": "tuning/target-1-12.jsonl",
+   "civs": [
+    7
+   ],
+   "sheet": "sheets/target-huns-1-12.txt"
+  },
+  {
+   "name": "target 1 30",
+   "lineup": "original-units-1,7=character-1",
+   "seeds": "1-12",
+   "games": "tuning/target-1-30.jsonl",
+   "civs": [
+    7
+   ],
+   "sheet": "sheets/target-huns-1-30.txt"
+  },
+  {
+   "name": "target 1 99",
+   "lineup": "original-units-1,7=character-1",
+   "seeds": "1-12",
+   "games": "tuning/target-1-99.jsonl",
+   "civs": [
+    7
+   ],
+   "sheet": "sheets/target-huns-1-99.txt"
+  },
+  {
+   "name": "target 2 30",
+   "lineup": "original-units-1,7=character-1",
+   "seeds": "1-12",
+   "games": "tuning/target-2-30.jsonl",
+   "civs": [
+    7
+   ],
+   "sheet": "sheets/target-huns-2-30.txt"
+  },
+  {
+   "name": "target 3 12",
+   "lineup": "original-units-1,7=character-1",
+   "seeds": "1-12",
+   "games": "tuning/target-3-12.jsonl",
+   "civs": [
+    7
+   ],
+   "sheet": "sheets/target-huns-3-12.txt"
+  },
+  {
+   "name": "target 3 30",
+   "lineup": "original-units-1,7=character-1",
+   "seeds": "1-12",
+   "games": "tuning/target-3-30.jsonl",
+   "civs": [
+    7
+   ],
+   "sheet": "sheets/target-huns-3-30.txt"
+  },
+  {
+   "name": "target 3 4",
+   "lineup": "original-units-1,7=character-1",
+   "seeds": "1-12",
+   "games": "tuning/target-3-4.jsonl",
+   "civs": [
+    7
+   ],
+   "sheet": "sheets/target-huns-3-4.txt"
+  },
+  {
+   "name": "target 8 12",
+   "lineup": "original-units-1,7=character-1",
+   "seeds": "1-12",
+   "games": "tuning/target-8-12.jsonl",
+   "civs": [
+    7
+   ],
+   "sheet": "sheets/target-huns-8-12.txt"
+  },
+  {
+   "name": "original's AI, judged",
+   "lineup": "original-units-1",
+   "seeds": "101-124",
+   "games": "judged/original.jsonl",
+   "civs": [
+    7
+   ]
+  },
+  {
+   "name": "target 3 30, judged",
+   "lineup": "original-units-1,7=character-1",
+   "seeds": "101-124",
+   "games": "judged/target-3-30.jsonl",
+   "civs": [
+    7
+   ],
+   "sheet": "sheets/target-huns-3-30.txt"
+  },
+  {
+   "name": "original's AI, fresh",
+   "lineup": "original-units-1",
+   "seeds": "201-260",
+   "games": "fresh/original.jsonl",
+   "civs": [
+    7
+   ]
+  },
+  {
+   "name": "target 3 30, fresh",
+   "lineup": "original-units-1,7=character-1",
+   "seeds": "201-260",
+   "games": "fresh/target-3-30.jsonl",
+   "civs": [
+    7
+   ],
+   "sheet": "sheets/target-huns-3-30.txt"
+  }
+ ],
+ "comparisons": [
+  {
+   "part": "Fresh seeds 201 to 260",
+   "arm": "target 3 30, fresh",
+   "against": "original's AI, fresh",
+   "civ": 7
+  },
+  {
+   "part": "Judged, seeds 101 to 124",
+   "arm": "target 3 30, judged",
+   "against": "original's AI, judged",
+   "civ": 7
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "target 1 12",
+   "against": "original's AI, tuning",
+   "civ": 7
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "target 1 30",
+   "against": "original's AI, tuning",
+   "civ": 7
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "target 1 99",
+   "against": "original's AI, tuning",
+   "civ": 7
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "target 2 30",
+   "against": "original's AI, tuning",
+   "civ": 7
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "target 3 12",
+   "against": "original's AI, tuning",
+   "civ": 7
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "target 3 30",
+   "against": "original's AI, tuning",
+   "civ": 7
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "target 3 4",
+   "against": "original's AI, tuning",
+   "civ": 7
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "target 8 12",
+   "against": "original's AI, tuning",
+   "civ": 7
+  }
+ ],
+ "notes": [
+  "## The setting",
+  "",
+  "`target K V`: after the civ's own strategy pass, a note to attack worth V for each of the K objective cities of its enemies nearest to its own. The original's pass writes such notes itself, worth 2 to 4."
+ ]
+}

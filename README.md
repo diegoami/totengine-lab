@@ -1,0 +1,64 @@
+# ToTEngine lab
+
+Experiments with the computer players of [ToTEngine](https://github.com/diegoami/totengine), an engine that plays Civilization II: Test of Time scenarios by itself. Each asks one question, says in plain words what came out, and keeps the games it was counted from.
+
+**Want to watch one?** [The wins, each with the command that shows it](results/07-wins/README.md).
+
+## Experiments
+
+<!-- index -->
+
+| Question | Answer | Games | Engine |
+| --- | --- | ---: | --- |
+| [Which computer player is stronger in five scenarios, the original's AI or ToTEngine's own?](results/01-bench/README.md) | The original's: alone among ours it does better in all 14 seats asked. | 600 | `6089c79f` |
+| [Do the Visigoths do better with a warlike leader's traits (1, 1, 0) in place of the peaceful ones the file leaves them (0, 0, 0)?](results/02-temper/README.md) | No difference shown. | 24 | `98ca3582` |
+| [Does West Rome hold more objectives when its objective cities keep a garrison?](results/03-hold-west-rome/README.md) | No: +5.4 on 24 seeds became +0.6 on 60 fresh ones. | 468 | `0c75a80f` |
+| [Does Byzantium hold more objectives when its objective cities keep a garrison?](results/04-hold-byzantium/README.md) | No difference shown. | 180 | `0c75a80f` |
+| [Do the Huns take more objectives when their armies are drawn to the nearest objective cities of their enemies?](results/05-targets-huns/README.md) | No: 0.0 and -0.2 on unseen seeds, though all eight forms looked better in tuning. | 276 | `e8bea618` |
+| [Can a scripted player in the person's seat win the Fall of Rome as West Rome?](results/06-scripted-west-rome/README.md) | Once in 24 games against our own AI, never in 120 against the original's. | 208 | `6089c79f` |
+| [Who wins which scenario, with which computer players?](results/07-wins/README.md) | Mostly the side that alone has the original's AI; every win with its command. | 720 | `ec784b70` |
+| [Which scenarios play in ToTEngine, by age?](results/08-scenarios-by-age/README.md) | Nearly all installed ones of both editions, and those of the Scenario League that have one map. | each once with each AI | several, in the tables |
+
+<!-- /index -->
+
+## How to read them
+
+- **Two computer players.** "The original's AI" (`original-units-1`) is the original game's, ported to ToTEngine. "ToTEngine's own" (`builtin-1`) is ours. A line-up such as `builtin-1,1=original-units-1` gives everybody ours and civilization 1 the original's.
+- **Objectives** are the scenario's points at its last turn, a major one three, as ToTPP counts them. Won, stalemate and lost go by the scenario's own thresholds.
+- **The same seeds on both sides.** A comparison takes the two games of each seed as a pair. *Chance alone* says how often a mean difference at least as large would come about if each pair could as well have been the other way round. *95 in 100* is a bootstrap interval.
+- **What was fixed before play** stands on each page under "What counts as success". Tuning is marked as tuning: the best of many forms looks better than it is.
+- These are games of our engine. They do not say how the original game would end a scenario.
+
+## What the experiments taught us about experimenting
+
+1. **Twelve seeds are too few to tune on.** In the Fall of Rome one game spreads by five to eleven objectives. All eight forms of [targets for the Huns](results/05-targets-huns/README.md) looked better on twelve seeds, and the judged one gained nothing on 84 others.
+2. **A likely gain on 24 seeds can still be luck.** [Guards for West Rome](results/03-hold-west-rome/README.md) gained 5.4 objectives there, and 0.6 on 60 fresh seeds.
+3. **Look at the control too.** Both times the original's AI had done unusually badly on just the seeds that made the setting look good.
+
+## Run it again
+
+The games kept here can be counted by anybody, with Python 3.11 and nothing else:
+
+```bash
+python3 lab.py check     # every table is what the raw games give
+python3 -m unittest      # the counting itself
+```
+
+Playing them again needs a checkout of the engine at the commit the experiment names, and your own installation of Test of Time; the older scenarios lie where [the wins](results/07-wins/README.md) say.
+
+```bash
+cd ../totengine && git checkout COMMIT
+cargo build --release -p totui --example arena    # up to commit 813200e7: -p engine
+cd ../totengine-lab && export CIVTOT_HOME=/path/to/CIVTOT
+python3 lab.py plan 05-targets-huns               # the arena's commands, to read
+python3 lab.py run 05-targets-huns ../totengine   # plays them into work/ and compares with the games kept here
+```
+
+## A new experiment
+
+1. Write `experiments/NAME.json` after one that is there: the question, what counts as success, the arms with line-ups and seeds, what is compared. **Commit it before the first game**, with `"answer": "Not played yet."`.
+2. Tune on seeds of their own, sixty or more, and judge one form on seeds nobody has looked at.
+3. Put the arena's lines under `results/NAME/`, write the answer, run `python3 lab.py tables`.
+4. Results stay. An experiment that came out badly, or was wrong, keeps its place and says so.
+
+**Never in here:** files, pictures or texts of a game, saves, or anything made from them. Names and numbers only.

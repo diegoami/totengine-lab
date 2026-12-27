@@ -1,0 +1,461 @@
+{
+ "title": "Guards in the objective cities: West Rome",
+ "question": "Does West Rome hold more objectives when its objective cities keep a garrison?",
+ "answer": "No. The best of 22 forms gained 5.4 objectives on 24 unseen seeds, and 0.6 on 60 fresh ones: the gain did not come again.",
+ "short": "No: +5.4 on 24 seeds became +0.6 on 60 fresh ones.",
+ "success": "Fixed before the judged games: the best form of the tuning and the plan's own form, on seeds 101 to 124, against the original's AI on the same seeds; a setting without a gain there is taken out. Then, because the original's AI did badly on just those seeds, one more comparison fixed before it was played: the best form alone on seeds 201 to 260.",
+ "limits": "One game spreads by about seven objectives, so an effect under about three could have been missed.",
+ "scenario": "The Fall of Rome, the West Romans' version",
+ "engine": "Judged games: the code of commit `0c75a80f`. Tuning: trial states on the way to it, whose games came out the same on it where that was checked. The setting is in the engine up to commit `b8875820` and in no later one. The original's AI of the tuning is that of the bench, `6089c79f`.",
+ "engine_short": "`0c75a80f`",
+ "file": "FallRome/SCN/ROMFALL_WRE.scn",
+ "civs": {
+  "1": "West Romans",
+  "2": "Anglo-Saxons",
+  "3": "Francs",
+  "4": "Vandals",
+  "5": "Visigoths",
+  "6": "Byzantines",
+  "7": "Huns"
+ },
+ "arms": [
+  {
+   "name": "original's AI, tuning",
+   "lineup": "original-units-1",
+   "seeds": "1-12",
+   "games": "tuning/original.jsonl",
+   "civs": [
+    1
+   ]
+  },
+  {
+   "name": "1 2 stay build",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/1-2-stay-build.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-1-2-stay-build.txt"
+  },
+  {
+   "name": "2 3 stay build",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/2-3-stay-build.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-2-3-stay-build.txt"
+  },
+  {
+   "name": "3 6 stay build",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/3-6-stay-build.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-3-6-stay-build.txt"
+  },
+  {
+   "name": "1 2 build",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/1-2-build.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-1-2-build.txt"
+  },
+  {
+   "name": "3 6 build",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/3-6-build.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-3-6-build.txt"
+  },
+  {
+   "name": "1 2 stay build, defending role only",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/1-2-stay-build-defending-role-only.jsonl",
+   "civs": [
+    1
+   ],
+   "note": "a trial state that is in no commit: only units of the defending role stayed"
+  },
+  {
+   "name": "3 6 stay build, defending role only",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/3-6-stay-build-defending-role-only.jsonl",
+   "civs": [
+    1
+   ],
+   "note": "a trial state that is in no commit: only units of the defending role stayed"
+  },
+  {
+   "name": "1 2 stay",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/1-2-stay.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-1-2-stay.txt"
+  },
+  {
+   "name": "3 6 stay",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/3-6-stay.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-3-6-stay.txt"
+  },
+  {
+   "name": "1 2 stay, defending role only",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/1-2-stay-defending-role-only.jsonl",
+   "civs": [
+    1
+   ],
+   "note": "a trial state that is in no commit: only units of the defending role stayed"
+  },
+  {
+   "name": "3 6 stay, defending role only",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/3-6-stay-defending-role-only.jsonl",
+   "civs": [
+    1
+   ],
+   "note": "a trial state that is in no commit: only units of the defending role stayed"
+  },
+  {
+   "name": "2 3 near stay build",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/2-3-near-stay-build.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-2-3-near-stay-build.txt"
+  },
+  {
+   "name": "3 6 near stay build",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/3-6-near-stay-build.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-3-6-near-stay-build.txt"
+  },
+  {
+   "name": "2 3 near build",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/2-3-near-build.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-2-3-near-build.txt"
+  },
+  {
+   "name": "3 6 near build",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/3-6-near-build.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-3-6-near-build.txt"
+  },
+  {
+   "name": "2 3 near stay",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/2-3-near-stay.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-2-3-near-stay.txt"
+  },
+  {
+   "name": "3 6 near stay",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/3-6-near-stay.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-3-6-near-stay.txt"
+  },
+  {
+   "name": "2 3 near stay build send",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/2-3-near-stay-build-send.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-2-3-near-stay-build-send.txt"
+  },
+  {
+   "name": "2 3 near build send",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/2-3-near-build-send.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-2-3-near-build-send.txt"
+  },
+  {
+   "name": "3 6 near build send",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/3-6-near-build-send.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-3-6-near-build-send.txt"
+  },
+  {
+   "name": "2 3 near send",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/2-3-near-send.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-2-3-near-send.txt"
+  },
+  {
+   "name": "2 3 near stay send",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "1-12",
+   "games": "tuning/2-3-near-stay-send.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-2-3-near-stay-send.txt"
+  },
+  {
+   "name": "original's AI, judged",
+   "lineup": "original-units-1",
+   "seeds": "101-124",
+   "games": "judged/original.jsonl",
+   "civs": [
+    1
+   ]
+  },
+  {
+   "name": "2 3 near build send, judged",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "101-124",
+   "games": "judged/best.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-2-3-near-build-send.txt"
+  },
+  {
+   "name": "3 6 stay build, judged",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "101-124",
+   "games": "judged/plan.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-3-6-stay-build.txt"
+  },
+  {
+   "name": "original's AI, fresh seeds",
+   "lineup": "original-units-1",
+   "seeds": "201-260",
+   "games": "fresh/original.jsonl",
+   "civs": [
+    1
+   ]
+  },
+  {
+   "name": "2 3 near build send, fresh seeds",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "201-260",
+   "games": "fresh/best.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/hold-wre-2-3-near-build-send.txt"
+  }
+ ],
+ "comparisons": [
+  {
+   "part": "Fresh seeds 201 to 260",
+   "arm": "2 3 near build send, fresh seeds",
+   "against": "original's AI, fresh seeds",
+   "civ": 1
+  },
+  {
+   "part": "Judged, seeds 101 to 124",
+   "arm": "2 3 near build send, judged",
+   "against": "original's AI, judged",
+   "civ": 1
+  },
+  {
+   "part": "Judged, seeds 101 to 124",
+   "arm": "3 6 stay build, judged",
+   "against": "original's AI, judged",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "1 2 stay build",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "2 3 stay build",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "3 6 stay build",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "1 2 build",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "3 6 build",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "1 2 stay build, defending role only",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "3 6 stay build, defending role only",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "1 2 stay",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "3 6 stay",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "1 2 stay, defending role only",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "3 6 stay, defending role only",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "2 3 near stay build",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "3 6 near stay build",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "2 3 near build",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "3 6 near build",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "2 3 near stay",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "3 6 near stay",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "2 3 near stay build send",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "2 3 near build send",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "3 6 near build send",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "2 3 near send",
+   "against": "original's AI, tuning",
+   "civ": 1
+  },
+  {
+   "part": "Tuning, seeds 1 to 12",
+   "arm": "2 3 near stay send",
+   "against": "original's AI, tuning",
+   "civ": 1
+  }
+ ],
+ "notes": [
+  "## The forms",
+  "",
+  "`M N means`: an objective city that counts one is to have M defenders, one that counts three N. `stay`: the best defenders inside do not move; `build`: a city short of them builds one; `send`: soldiers within six steps come; `near`: only while an enemy is within three steps.",
+  "",
+  "## Why it does not help",
+  "",
+  "Looked at afterwards. West Rome's game is decided by the Huns: over the 84 unseen games its objectives go with theirs at a correlation of -0.82. Where the Huns end with 20 or more, West Rome has 16.9 on average, else 31.1. They come by one door, Narona, and then Ravenna, Mediolanum and Genua; a few guards more in each of two dozen cities do not close it."
+ ]
+}

@@ -1,0 +1,716 @@
+{
+ "title": "Who wins which scenario?",
+ "question": "Who wins which scenario, with which computer players?",
+ "answer": "In almost every scenario played so far the side whose objectives decide wins most often when it alone has the original's AI. With the original's AI for all it seldom wins.",
+ "short": "Mostly the side that alone has the original's AI; every win with its command.",
+ "success": "A marginal or decisive victory by the scenario's own thresholds, a major objective counting three points as ToTPP counts it. Fixed before play: 24 seeds a line-up, in the order original's AI for all, ToTEngine's own for all, the side whose objectives decide alone with the original's AI (without such a side each in turn).",
+ "limits": "The game named for a win is the first seed with the best verdict, not a typical one; the share of wins says how likely it is. Scenarios without objectives cannot be won and are not here.",
+ "scenario": "Every scenario of the two installations that sets objectives",
+ "engine": "Alexander, American Revolution, Great War, Napoleon, American Civil War and Crusades: `11dc4157`; the others `ec784b70`. Four games of each line-up of the first group came out the same on the second.",
+ "engine_short": "`ec784b70`",
+ "civs": {},
+ "arms": [
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's AI for all",
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   }
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all",
+   "lineup": "builtin-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   }
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Sea Peoples, ToTEngine's own for the others",
+   "lineup": "builtin-1,1=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_1=original-units-1.jsonl",
+   "civs": [
+    1
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   }
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Babylonians, ToTEngine's own for the others",
+   "lineup": "builtin-1,2=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_2=original-units-1.jsonl",
+   "civs": [
+    2
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   }
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Hittites, ToTEngine's own for the others",
+   "lineup": "builtin-1,3=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_3=original-units-1.jsonl",
+   "civs": [
+    3
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   }
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Assyrians, ToTEngine's own for the others",
+   "lineup": "builtin-1,4=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_4=original-units-1.jsonl",
+   "civs": [
+    4
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   }
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Egyptians, ToTEngine's own for the others",
+   "lineup": "builtin-1,5=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_5=original-units-1.jsonl",
+   "civs": [
+    5
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   }
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Greeks, ToTEngine's own for the others",
+   "lineup": "builtin-1,6=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_6=original-units-1.jsonl",
+   "civs": [
+    6
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   }
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Minor Powers, ToTEngine's own for the others",
+   "lineup": "builtin-1,7=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_7=original-units-1.jsonl",
+   "civs": [
+    7
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   }
+  },
+  {
+   "name": "Alexander the Great: the original's AI for all",
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_alexandr_alexandr.original-units-1.jsonl",
+   "civs": [
+    1
+   ],
+   "file": "Scenario/ALEXANDR/Alexandr.scn",
+   "names": {
+    "1": "Macedonian Greeks",
+    "2": "Independent Greeks",
+    "3": "Persians",
+    "4": "Indians",
+    "5": "Egyptians",
+    "6": "Phoenicians",
+    "7": "Thracians and Allies"
+   }
+  },
+  {
+   "name": "Alexander the Great: ToTEngine's own for all",
+   "lineup": "builtin-1",
+   "seeds": "1-24",
+   "games": "scenario_alexandr_alexandr.builtin-1.jsonl",
+   "civs": [
+    1
+   ],
+   "file": "Scenario/ALEXANDR/Alexandr.scn",
+   "names": {
+    "1": "Macedonian Greeks",
+    "2": "Independent Greeks",
+    "3": "Persians",
+    "4": "Indians",
+    "5": "Egyptians",
+    "6": "Phoenicians",
+    "7": "Thracians and Allies"
+   }
+  },
+  {
+   "name": "Alexander the Great: the original's for the Macedonian Greeks, ToTEngine's own for the others",
+   "lineup": "builtin-1,1=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_alexandr_alexandr.builtin-1_1=original-units-1.jsonl",
+   "civs": [
+    1
+   ],
+   "file": "Scenario/ALEXANDR/Alexandr.scn",
+   "names": {
+    "1": "Macedonian Greeks",
+    "2": "Independent Greeks",
+    "3": "Persians",
+    "4": "Indians",
+    "5": "Egyptians",
+    "6": "Phoenicians",
+    "7": "Thracians and Allies"
+   }
+  },
+  {
+   "name": "The Crusades: the original's AI for all",
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_crusades_crusades.original-units-1.jsonl",
+   "civs": [
+    5
+   ],
+   "file": "Scenario/CRUSADES/crusades.scn",
+   "names": {
+    "1": "English Normans",
+    "2": "Italians and Normans",
+    "3": "Germans",
+    "4": "French and Burgundians",
+    "5": "Seljuk Turks",
+    "6": "Byzantine Greeks",
+    "7": "Fatimid Egyptians"
+   }
+  },
+  {
+   "name": "The Crusades: ToTEngine's own for all",
+   "lineup": "builtin-1",
+   "seeds": "1-24",
+   "games": "scenario_crusades_crusades.builtin-1.jsonl",
+   "civs": [
+    5
+   ],
+   "file": "Scenario/CRUSADES/crusades.scn",
+   "names": {
+    "1": "English Normans",
+    "2": "Italians and Normans",
+    "3": "Germans",
+    "4": "French and Burgundians",
+    "5": "Seljuk Turks",
+    "6": "Byzantine Greeks",
+    "7": "Fatimid Egyptians"
+   }
+  },
+  {
+   "name": "The Crusades: the original's for the Seljuk Turks, ToTEngine's own for the others",
+   "lineup": "builtin-1,5=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_crusades_crusades.builtin-1_5=original-units-1.jsonl",
+   "civs": [
+    5
+   ],
+   "file": "Scenario/CRUSADES/crusades.scn",
+   "names": {
+    "1": "English Normans",
+    "2": "Italians and Normans",
+    "3": "Germans",
+    "4": "French and Burgundians",
+    "5": "Seljuk Turks",
+    "6": "Byzantine Greeks",
+    "7": "Fatimid Egyptians"
+   }
+  },
+  {
+   "name": "The American Revolution: the original's AI for all",
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_independ_independ.original-units-1.jsonl",
+   "civs": [
+    6
+   ],
+   "file": "Scenario/INDEPEND/independ.scn",
+   "names": {
+    "3": "French",
+    "5": "Americans",
+    "6": "British",
+    "7": "Iroquois and Allies"
+   }
+  },
+  {
+   "name": "The American Revolution: ToTEngine's own for all",
+   "lineup": "builtin-1",
+   "seeds": "1-24",
+   "games": "scenario_independ_independ.builtin-1.jsonl",
+   "civs": [
+    6
+   ],
+   "file": "Scenario/INDEPEND/independ.scn",
+   "names": {
+    "3": "French",
+    "5": "Americans",
+    "6": "British",
+    "7": "Iroquois and Allies"
+   }
+  },
+  {
+   "name": "The American Revolution: the original's for the British, ToTEngine's own for the others",
+   "lineup": "builtin-1,6=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_independ_independ.builtin-1_6=original-units-1.jsonl",
+   "civs": [
+    6
+   ],
+   "file": "Scenario/INDEPEND/independ.scn",
+   "names": {
+    "3": "French",
+    "5": "Americans",
+    "6": "British",
+    "7": "Iroquois and Allies"
+   }
+  },
+  {
+   "name": "The Age of Napoleon: the original's AI for all",
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_napoleon_napoleon.original-units-1.jsonl",
+   "civs": [
+    3
+   ],
+   "file": "Scenario/NAPOLEON/napoleon.SCN",
+   "names": {
+    "1": "Russians",
+    "2": "Austrians",
+    "3": "French",
+    "4": "Neutral Alliance",
+    "5": "Prussians",
+    "6": "British",
+    "7": "Ottoman Turks"
+   }
+  },
+  {
+   "name": "The Age of Napoleon: ToTEngine's own for all",
+   "lineup": "builtin-1",
+   "seeds": "1-24",
+   "games": "scenario_napoleon_napoleon.builtin-1.jsonl",
+   "civs": [
+    3
+   ],
+   "file": "Scenario/NAPOLEON/napoleon.SCN",
+   "names": {
+    "1": "Russians",
+    "2": "Austrians",
+    "3": "French",
+    "4": "Neutral Alliance",
+    "5": "Prussians",
+    "6": "British",
+    "7": "Ottoman Turks"
+   }
+  },
+  {
+   "name": "The Age of Napoleon: the original's for the French, ToTEngine's own for the others",
+   "lineup": "builtin-1,3=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_napoleon_napoleon.builtin-1_3=original-units-1.jsonl",
+   "civs": [
+    3
+   ],
+   "file": "Scenario/NAPOLEON/napoleon.SCN",
+   "names": {
+    "1": "Russians",
+    "2": "Austrians",
+    "3": "French",
+    "4": "Neutral Alliance",
+    "5": "Prussians",
+    "6": "British",
+    "7": "Ottoman Turks"
+   }
+  },
+  {
+   "name": "The American Civil War: the original's AI for all",
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_civilwar_civilwar.original-units-1.jsonl",
+   "civs": [
+    5
+   ],
+   "file": "Scenario/CIVILWAR/civilwar.SCN",
+   "names": {
+    "3": "Europeans",
+    "4": "Kentuckians",
+    "5": "Federals",
+    "6": "Confederates",
+    "7": "Indians"
+   }
+  },
+  {
+   "name": "The American Civil War: ToTEngine's own for all",
+   "lineup": "builtin-1",
+   "seeds": "1-24",
+   "games": "scenario_civilwar_civilwar.builtin-1.jsonl",
+   "civs": [
+    5
+   ],
+   "file": "Scenario/CIVILWAR/civilwar.SCN",
+   "names": {
+    "3": "Europeans",
+    "4": "Kentuckians",
+    "5": "Federals",
+    "6": "Confederates",
+    "7": "Indians"
+   }
+  },
+  {
+   "name": "The American Civil War: the original's for the Federals, ToTEngine's own for the others",
+   "lineup": "builtin-1,5=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_civilwar_civilwar.builtin-1_5=original-units-1.jsonl",
+   "civs": [
+    5
+   ],
+   "file": "Scenario/CIVILWAR/civilwar.SCN",
+   "names": {
+    "3": "Europeans",
+    "4": "Kentuckians",
+    "5": "Federals",
+    "6": "Confederates",
+    "7": "Indians"
+   }
+  },
+  {
+   "name": "The Great War: the original's AI for all",
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_ww1_ww1.original-units-1.jsonl",
+   "civs": [
+    3
+   ],
+   "file": "Scenario/WW1/WW1.SCN",
+   "names": {
+    "1": "Russians",
+    "2": "Ottoman Turks",
+    "3": "Central Powers",
+    "4": "French",
+    "5": "Americans and Neutrals",
+    "6": "British",
+    "7": "Italians"
+   }
+  },
+  {
+   "name": "The Great War: ToTEngine's own for all",
+   "lineup": "builtin-1",
+   "seeds": "1-24",
+   "games": "scenario_ww1_ww1.builtin-1.jsonl",
+   "civs": [
+    3
+   ],
+   "file": "Scenario/WW1/WW1.SCN",
+   "names": {
+    "1": "Russians",
+    "2": "Ottoman Turks",
+    "3": "Central Powers",
+    "4": "French",
+    "5": "Americans and Neutrals",
+    "6": "British",
+    "7": "Italians"
+   }
+  },
+  {
+   "name": "The Great War: the original's for the Central Powers, ToTEngine's own for the others",
+   "lineup": "builtin-1,3=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_ww1_ww1.builtin-1_3=original-units-1.jsonl",
+   "civs": [
+    3
+   ],
+   "file": "Scenario/WW1/WW1.SCN",
+   "names": {
+    "1": "Russians",
+    "2": "Ottoman Turks",
+    "3": "Central Powers",
+    "4": "French",
+    "5": "Americans and Neutrals",
+    "6": "British",
+    "7": "Italians"
+   }
+  },
+  {
+   "name": "World War II, Europe: the original's AI for all",
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_wwii_wwii.original-units-1.jsonl",
+   "civs": [
+    3
+   ],
+   "file": "Scenario/WWII/WWII.SCN",
+   "names": {
+    "1": "Russians",
+    "2": "Turks",
+    "3": "Axis",
+    "4": "Spanish",
+    "5": "Neutrals",
+    "6": "Allies",
+    "7": "French"
+   }
+  },
+  {
+   "name": "World War II, Europe: ToTEngine's own for all",
+   "lineup": "builtin-1",
+   "seeds": "1-24",
+   "games": "scenario_wwii_wwii.builtin-1.jsonl",
+   "civs": [
+    3
+   ],
+   "file": "Scenario/WWII/WWII.SCN",
+   "names": {
+    "1": "Russians",
+    "2": "Turks",
+    "3": "Axis",
+    "4": "Spanish",
+    "5": "Neutrals",
+    "6": "Allies",
+    "7": "French"
+   }
+  },
+  {
+   "name": "World War II, Europe: the original's for the Axis, ToTEngine's own for the others",
+   "lineup": "builtin-1,3=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_wwii_wwii.builtin-1_3=original-units-1.jsonl",
+   "civs": [
+    3
+   ],
+   "file": "Scenario/WWII/WWII.SCN",
+   "names": {
+    "1": "Russians",
+    "2": "Turks",
+    "3": "Axis",
+    "4": "Spanish",
+    "5": "Neutrals",
+    "6": "Allies",
+    "7": "French"
+   }
+  }
+ ],
+ "notes": [
+  "## The wins, and how to see them",
+  "",
+  "Each command opens the game in the browser; for a window put `--features desktop --bin totdesktop` in place of `--bin totplay`. Run it in a checkout of the engine, with `CIVTOT_HOME` set to your own Test of Time installation. The same words give the same game until computer play changes.",
+  "",
+  "### Bronze Age, Ancient Empires 1200 BC",
+  "",
+  "**Sea Peoples**: decisive victory with 45 points, the original's for the Sea Peoples, ToTEngine's own for the others. They win 24 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/ToT_AE-1200BC/ae-1200b.scn --seed=1 --bots=builtin-1,1=original-units-1 --follow=1",
+  "```",
+  "",
+  "**Hittites**: marginal victory with 37 points, the original's for the Hittites, ToTEngine's own for the others. They win 24 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/ToT_AE-1200BC/ae-1200b.scn --seed=1 --bots=builtin-1,3=original-units-1 --follow=3",
+  "```",
+  "",
+  "**Assyrians**: marginal victory with 36 points, the original's for the Assyrians, ToTEngine's own for the others. They win 20 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/ToT_AE-1200BC/ae-1200b.scn --seed=1 --bots=builtin-1,4=original-units-1 --follow=4",
+  "```",
+  "",
+  "**Egyptians**: marginal victory with 34 points, the original's for the Egyptians, ToTEngine's own for the others. They win 17 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/ToT_AE-1200BC/ae-1200b.scn --seed=3 --bots=builtin-1,5=original-units-1 --follow=5",
+  "```",
+  "",
+  "**Minor Powers**: marginal victory with 30 points, the original's for the Minor Powers, ToTEngine's own for the others. They win 17 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/ToT_AE-1200BC/ae-1200b.scn --seed=1 --bots=builtin-1,7=original-units-1 --follow=7",
+  "```",
+  "",
+  "**Babylonians**: marginal victory with 30 points, the original's for the Babylonians, ToTEngine's own for the others. They win 3 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/ToT_AE-1200BC/ae-1200b.scn --seed=4 --bots=builtin-1,2=original-units-1 --follow=2",
+  "```",
+  "",
+  "### Alexander the Great",
+  "",
+  "Of the Multiplayer Gold Edition: copy `SCENARIO/ALEXANDR` from there to `Scenario/ALEXANDR` in your Test of Time installation.",
+  "",
+  "**Macedonian Greeks**: decisive victory with 28 points, the original's for the Macedonian Greeks, ToTEngine's own for the others. They win 16 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/ALEXANDR/Alexandr.scn --seed=1 --bots=builtin-1,1=original-units-1 --follow=1",
+  "```",
+  "",
+  "### The Crusades",
+  "",
+  "Of the Multiplayer Gold Edition: copy `SCENARIO/CRUSADES` from there to `Scenario/CRUSADES` in your Test of Time installation.",
+  "",
+  "**Seljuk Turks**: decisive victory with 51 points, the original's for the Seljuk Turks, ToTEngine's own for the others. They win 24 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/CRUSADES/crusades.scn --seed=1 --bots=builtin-1,5=original-units-1 --follow=5",
+  "```",
+  "",
+  "**Seljuk Turks, the closest contest**: marginal victory with 42 points, ToTEngine's own for all. They win 3 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/CRUSADES/crusades.scn --seed=12 --bots=builtin-1 --follow=5",
+  "```",
+  "",
+  "### The American Revolution",
+  "",
+  "Of the Multiplayer Gold Edition: copy `SCENARIO/INDEPEND` from there to `Scenario/INDEPEND` in your Test of Time installation.",
+  "",
+  "**British**: decisive victory with 31 points, the original's for the British, ToTEngine's own for the others. They win 24 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/INDEPEND/independ.scn --seed=2 --bots=builtin-1,6=original-units-1 --follow=6",
+  "```",
+  "",
+  "**British, the closest contest**: marginal victory with 24 points, the original's AI for all. They win 1 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/INDEPEND/independ.scn --seed=1 --bots=original-units-1 --follow=6",
+  "```",
+  "",
+  "### The Age of Napoleon",
+  "",
+  "Of the Multiplayer Gold Edition: copy `SCENARIO/NAPOLEON` from there to `Scenario/NAPOLEON` in your Test of Time installation.",
+  "",
+  "**French**: marginal victory with 36 points, the original's for the French, ToTEngine's own for the others. They win 13 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/NAPOLEON/napoleon.SCN --seed=1 --bots=builtin-1,3=original-units-1 --follow=3",
+  "```",
+  "",
+  "**French, the closest contest**: marginal victory with 32 points, ToTEngine's own for all. They win 2 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/NAPOLEON/napoleon.SCN --seed=1 --bots=builtin-1 --follow=3",
+  "```",
+  "",
+  "### The American Civil War",
+  "",
+  "Of the Multiplayer Gold Edition: copy `SCENARIO/CIVILWAR` from there to `Scenario/CIVILWAR` in your Test of Time installation.",
+  "",
+  "**Federals**: decisive victory with 54 points, the original's for the Federals, ToTEngine's own for the others. They win 21 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/CIVILWAR/civilwar.SCN --seed=21 --bots=builtin-1,5=original-units-1 --follow=5",
+  "```",
+  "",
+  "### The Great War",
+  "",
+  "Of the Multiplayer Gold Edition: copy `SCENARIO/WW1` from there to `Scenario/WW1` in your Test of Time installation.",
+  "",
+  "**Central Powers**: marginal victory with 55 points, the original's for the Central Powers, ToTEngine's own for the others. They win 13 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/WW1/WW1.SCN --seed=1 --bots=builtin-1,3=original-units-1 --follow=3",
+  "```",
+  "",
+  "### World War II, Europe",
+  "",
+  "Of the Multiplayer Gold Edition: copy `WWII.SCN and WWII.TXT` from there to `Scenario/WWII` in your Test of Time installation.",
+  "",
+  "**Axis**: marginal victory with 37 points, the original's for the Axis, ToTEngine's own for the others. They win 23 of 24 games so.",
+  "",
+  "```bash",
+  "cargo run --release -p totui --bin totplay -- --watch=Scenario/WWII/WWII.SCN --seed=1 --bots=builtin-1,3=original-units-1 --follow=3",
+  "```",
+  "",
+  "## Still being played",
+  "",
+  "The Rise of Rome, Hannibal, Roman Civil Wars, Constantine, The Fall of Rome, The Fall of Rome, the West Romans' version, The Fall of Rome, the Byzantines' version, The Fall of Rome, the Huns' version, The Fall of Rome, the Vandals' version, The Fall of Rome, the Visigoths' version, The Fall of Rome, the Francs' version, The Fall of Rome, the Anglo-Saxons' version, The Fall of Great Kesh, Jihad, the Rise of Islam, The Conquest of Britain, The Mongol Horde, East Wind, Rain, Total War, The Alien Invasion, Atolon, Zeus, Hidden."
+ ]
+}

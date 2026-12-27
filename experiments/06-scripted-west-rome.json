@@ -1,0 +1,11 @@
+{
+ "title": "A scripted West Rome in the person's seat",
+ "question": "Can a scripted player in the person's seat win the Fall of Rome as West Rome?",
+ "short": "Once in 24 games against our own AI, never in 120 against the original's.",
+ "answer": "See the page.",
+ "engine_short": "`6089c79f`",
+ "engine": "`6089c79f`",
+ "games": "208",
+ "scenario": "The Fall of Rome",
+ "page_by_hand": true
+}
