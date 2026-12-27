@@ -52,6 +52,12 @@ class LabTests(unittest.TestCase):
         finally:
             lab.games_of = was
 
+    def test_a_player_program_is_a_kind_of_its_own(self):
+        arm = {"lineup": "original-units-1", "names": {"1": "Ones", "2": "Twos"}, "program": {"civ": 1, "name": "Hold the pass", "strategy": "strategies/pass.md"}}
+        program = "a player program, with a strategy: [Hold the pass](strategies/pass.md)"
+        self.assertEqual(lab.who(arm, 1), (program, "the original's AI, ported"))
+        self.assertEqual(lab.who(arm, 2), ("the original's AI, ported", f"the original's AI, ported; Ones: {program}"))
+
     def test_groups_without_common_seeds(self):
         low, high = ({s: game(s, v) for s, v in enumerate(range(n, n + 12))} for n in (0, 20))
         self.assertLess(lab.apart(low, high, 1)["p"], 0.001)

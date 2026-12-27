@@ -2,7 +2,7 @@
 
 Experiments with the computer players of [ToTEngine](https://github.com/diegoami/totengine), an engine that plays Civilization II: Test of Time scenarios by itself. Each asks one question, says in plain words what came out, and keeps the games it was counted from.
 
-**Who wins what?** [Victories](VICTORIES.md): scenario, application, computer players, winner, seed, and the command that shows the game.
+**Which side comes out ahead, with which AI?** [Victories](VICTORIES.md): scenario, application, computer players, winner, seed, and the command that shows the game. These are computer players among themselves, not a way to win.
 
 Most games are ToTEngine's. Some scenarios are to be played in a second application too, the [OpenCiv2 lab](https://github.com/diegoami/openciv2_lab) with the AI of Civilization II Multiplayer Gold.
 
@@ -18,7 +18,7 @@ Most games are ToTEngine's. Some scenarios are to be played in a second applicat
 | [Does Byzantium hold more objectives when its objective cities keep a garrison?](results/04-hold-byzantium/README.md) | No difference shown. | 180 | `0c75a80f` |
 | [Do the Huns take more objectives when their armies are drawn to the nearest objective cities of their enemies?](results/05-targets-huns/README.md) | No: 0.0 and -0.2 on unseen seeds, though all eight forms looked better in tuning. | 276 | `e8bea618` |
 | [Can a scripted player in the person's seat win the Fall of Rome as West Rome?](results/06-scripted-west-rome/README.md) | Once in 24 games against our own AI, never in 120 against the original's. | 866 | `6089c79f` |
-| [Who wins which scenario, with which computer players?](results/07-wins/README.md) | Mostly the side that alone has the original's AI; every win with its command. | 2376 | `bb421aa1` |
+| [Who wins which scenario, with which computer players?](results/07-wins/README.md) | Mostly the side that alone has the original's AI; every win with its command. | 2448 | `32284e61` |
 | [Which scenarios play in ToTEngine, by age?](results/08-scenarios-by-age/README.md) | Nearly all installed ones of both editions, and those of the Scenario League that have one map. | each once with each AI | several, in the tables |
 | [Do the same sides come out ahead when a scenario is played by the original's AI ported to ToTEngine and by Multiplayer Gold's own AI in the OpenCiv2 lab?](results/09-two-applications/README.md) | Not played yet. | 96 | to come |
 
