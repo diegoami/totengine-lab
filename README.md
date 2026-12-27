@@ -20,7 +20,7 @@ Most games are ToTEngine's. Five scenarios were played in a second application t
 | [Can a scripted player in the person's seat win the Fall of Rome as West Rome?](results/06-scripted-west-rome/README.md) | Once in 24 games against our own AI, never in 120 against the original's. | 866 | `6089c79f` |
 | [Who wins which scenario, with which computer players?](results/07-wins/README.md) | Mostly the side that alone has the original's AI; every win with its command. | 2448 | `32284e61` |
 | [Which scenarios play in ToTEngine, by age?](results/08-scenarios-by-age/README.md) | Nearly all installed ones of both editions, and those of the Scenario League that have one map. | each once with each AI | several, in the tables |
-| [Do the same sides come out ahead when a scenario is played by the original's AI ported to ToTEngine and by Multiplayer Gold's own AI in the OpenCiv2 lab?](results/09-two-applications/README.md) | Mostly yes: 13 of 17 sides show no difference; the four that do are all in the Roman Civil Wars. | 240 | `6342e1e5` and `46c94e25` |
+| [Do the same sides come out ahead when a scenario is played by the original's AI ported to ToTEngine and by Multiplayer Gold's own AI in the OpenCiv2 lab?](results/09-two-applications/README.md) | Mostly yes: 12 of 17 sides show no difference; four of the five that do are in the Roman Civil Wars. | 240 | `6342e1e5` and `4fa35f70` |
 | [Can a program that follows a written plan win the Falklands War as the British against the original's AI?](results/10-falklands-british/README.md) | Yes: 94 of 96 games, against the original's AI before and after it was corrected; a seat that only ends its turns loses all 96. | 192 | `8841f767` |
 
 <!-- /index -->
