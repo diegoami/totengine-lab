@@ -27,6 +27,37 @@ class LabTests(unittest.TestCase):
         self.assertEqual(lab.fate(games, 1), "2, 1, 2")
         self.assertEqual(lab.fate({1: game(1, 5, 0, protagonist=3)}, 1), "")
 
+    def test_the_seat_says_who_plays_whom(self):
+        self.assertEqual(lab.seat("builtin-1,3=original-units-1", 3), ("original-units-1", "builtin-1", {}))
+        self.assertEqual(lab.seat("builtin-1,3=original-units-1", 2), ("builtin-1", "builtin-1", {3: "original-units-1"}))
+
+    def test_a_game_that_ended_early(self):
+        early = {**game(1, 5), "verdict": [None] * 8}
+        self.assertEqual([lab.rank({**early, "end_cities": [0, 3] + [0] * 6}, c) for c in (1, 2)], [0, 4])
+        self.assertEqual(lab.rank({**early, "end_cities": [0] * 8}, 1), 4)
+        self.assertIsNone(lab.rank(early, 1))
+
+    def test_likeliest_and_closest(self):
+        def arm(name, lineup):
+            return {"name": name, "lineup": lineup, "scenario": "A Tale", "age": "Modern", "names": {"1": "Ones", "2": "Twos"}, "file": "a.scn", "commit": "c" * 40, "games": name}
+        kept = {"all": {s: game(s, 9, 1 if s < 4 else 4, protagonist=1) for s in range(1, 25)}, "alone": {s: game(s, 20 + s, 1 - (s == 7), protagonist=1) for s in range(1, 25)},
+                "own": {s: game(s, s, 4, protagonist=1) for s in range(1, 25)}}
+        was, lab.games_of = lab.games_of, lambda name, a: kept[a["name"]]
+        try:
+            rows, none = lab.victories({"x": {"arms": [arm("all", "original-units-1"), arm("alone", "builtin-1,1=original-units-1")]}})
+            self.assertEqual([(kind, r["seed"], r["won"], r["rank"]) for _, kind, r in rows], [("likeliest", 7, 24, 0), ("closest", 1, 3, 1)])
+            self.assertEqual(none, [])
+            rows, none = lab.victories({"x": {"arms": [arm("own", "builtin-1")]}})
+            self.assertEqual((rows, none[0][1]["seed"]), ([], 24))
+        finally:
+            lab.games_of = was
+
+    def test_groups_without_common_seeds(self):
+        low, high = ({s: game(s, v) for s, v in enumerate(range(n, n + 12))} for n in (0, 20))
+        self.assertLess(lab.apart(low, high, 1)["p"], 0.001)
+        self.assertEqual(lab.apart(low, high, 1)["mean"], 20)
+        self.assertGreater(lab.apart(low, low, 1)["p"], 0.9)
+
     def test_every_page_is_what_the_games_give(self):
         for path, text in lab.pages().items():
             self.assertEqual(path.read_text(), text, path)

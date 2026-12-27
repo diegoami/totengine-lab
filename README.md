@@ -2,7 +2,9 @@
 
 Experiments with the computer players of [ToTEngine](https://github.com/diegoami/totengine), an engine that plays Civilization II: Test of Time scenarios by itself. Each asks one question, says in plain words what came out, and keeps the games it was counted from.
 
-**Want to watch one?** [The wins, each with the command that shows it](results/07-wins/README.md).
+**Who wins what?** [Victories](VICTORIES.md): scenario, application, computer players, winner, seed, and the command that shows the game.
+
+Most games are ToTEngine's. Some scenarios are to be played in a second application too, the [OpenCiv2 lab](https://github.com/diegoami/openciv2_lab) with the AI of Civilization II Multiplayer Gold.
 
 ## Experiments
 
@@ -16,8 +18,9 @@ Experiments with the computer players of [ToTEngine](https://github.com/diegoami
 | [Does Byzantium hold more objectives when its objective cities keep a garrison?](results/04-hold-byzantium/README.md) | No difference shown. | 180 | `0c75a80f` |
 | [Do the Huns take more objectives when their armies are drawn to the nearest objective cities of their enemies?](results/05-targets-huns/README.md) | No: 0.0 and -0.2 on unseen seeds, though all eight forms looked better in tuning. | 276 | `e8bea618` |
 | [Can a scripted player in the person's seat win the Fall of Rome as West Rome?](results/06-scripted-west-rome/README.md) | Once in 24 games against our own AI, never in 120 against the original's. | 866 | `6089c79f` |
-| [Who wins which scenario, with which computer players?](results/07-wins/README.md) | Mostly the side that alone has the original's AI; every win with its command. | 912 | `ec784b70` |
+| [Who wins which scenario, with which computer players?](results/07-wins/README.md) | Mostly the side that alone has the original's AI; every win with its command. | 2376 | `bb421aa1` |
 | [Which scenarios play in ToTEngine, by age?](results/08-scenarios-by-age/README.md) | Nearly all installed ones of both editions, and those of the Scenario League that have one map. | each once with each AI | several, in the tables |
+| [Do the same sides come out ahead when a scenario is played by the original's AI ported to ToTEngine and by Multiplayer Gold's own AI in the OpenCiv2 lab?](results/09-two-applications/README.md) | Not played yet. | 96 | to come |
 
 <!-- /index -->
 
@@ -28,7 +31,7 @@ Experiments with the computer players of [ToTEngine](https://github.com/diegoami
 - **The same seeds on both sides.** A comparison takes the two games of each seed as a pair. *Chance alone* says how often a mean difference at least as large would come about if each pair could as well have been the other way round. *95 in 100* is a bootstrap interval.
 - **Faulty games** are those in which the original's AI came to something the engine does not have yet (`gaps` in the raw line). They are kept, counted in a column of their own, and left out of everything else.
 - **What was fixed before play** stands on each page under "What counts as success". Tuning is marked as tuning: the best of many forms looks better than it is.
-- These are games of our engine. They do not say how the original game would end a scenario.
+- These are games of our own applications. They do not say how the original game would end a scenario.
 
 ## What the experiments taught us about experimenting
 
@@ -45,7 +48,7 @@ python3 lab.py check     # every table is what the raw games give
 python3 -m unittest      # the counting itself
 ```
 
-Playing them again needs a checkout of the engine at the commit the experiment names, and your own installation of Test of Time; the older scenarios lie where [the wins](results/07-wins/README.md) say.
+Playing them again needs a checkout of the engine at the commit the experiment names, and your own installation of Test of Time; where the older scenarios come from and in which folder they go is in the engine's [list](https://github.com/diegoami/totengine/blob/main/docs/scenarios.md) and [guide](https://github.com/diegoami/totengine/blob/main/docs/scenario-guide.md).
 
 ```bash
 cd ../totengine && git checkout COMMIT

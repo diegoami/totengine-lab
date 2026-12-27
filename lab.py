@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ToTEngine lab: experiments with computer players, counted from the games kept here.
 
-    python3 lab.py tables            writes results/*/README.md and the index in README.md from the raw games
+    python3 lab.py tables            writes VICTORIES.md, results/*/README.md and the index in README.md from the raw games
     python3 lab.py check             says whether they are what the raw games give (nothing is written)
     python3 lab.py plan NAME         the arena's commands of an experiment, arm by arm
     python3 lab.py run NAME ENGINE   plays them with a checkout of the engine, into work/NAME (needs your own game files)
@@ -24,6 +24,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 MARK = "<!-- index -->", "<!-- /index -->"
+AGES = ["Ancient", "Medieval", "Renaissance and discovery", "18th century and Napoleonic", "Industrial", "World wars", "Modern", "Fantasy and other"]
+VERDICTS = ["decisive victory", "marginal victory", "stalemate", "marginal defeat", "decisive defeat"]
+#: The computer players, as the pages call them.
+PLAYERS = {"original-units-1": "the original's AI, ported", "builtin-1": "ToTEngine's own", "builtin-2": "ToTEngine's second", "mge-ai": "Multiplayer Gold's own"}
+SOURCES = {"ToTEngine": "https://github.com/diegoami/totengine", "OpenCiv2 lab": "https://github.com/diegoami/openciv2_lab"}
 
 
 def load(path):
@@ -69,6 +74,19 @@ def compared(before, after, civ):
     return {"n": len(seeds), "mean": statistics.fmean(d), "interval": interval(d), "better": sum(x > 0 for x in d), "worse": sum(x < 0 for x in d), "p": flips(d)}
 
 
+def apart(one, other, civ, rounds=10000):
+    """Two groups of games that have no seeds in common: the difference of the mean objectives, between what it lies (95 in
+    100), and how often dealing the same games out by chance gives one as large."""
+    a, b = ([g["end"][civ] for g in games.values()] for games in (one, other))
+    rng, seen = random.Random(1), statistics.fmean(b) - statistics.fmean(a)
+    means = sorted(statistics.fmean(rng.choices(b, k=len(b))) - statistics.fmean(rng.choices(a, k=len(a))) for _ in range(4000))
+    both, far = a + b, 0
+    for _ in range(rounds):
+        rng.shuffle(both)
+        far += abs(statistics.fmean(both[len(a):]) - statistics.fmean(both[:len(a)])) >= abs(seen) - 1e-9
+    return {"mean": seen, "interval": (means[100], means[3899]), "p": (far + 1) / (rounds + 1)}
+
+
 def experiments():
     return {p.stem: json.loads(p.read_text()) for p in sorted((ROOT / "experiments").glob("*.json"))}
 
@@ -93,14 +111,18 @@ def chance(p):
     return f"{p:.3f}" if p >= 0.001 else "under 0.001"
 
 
+def rank(game, civ):
+    """The civ's verdict, 0 for a decisive victory to 4 for a decisive defeat. A game that ended early has none of its
+    own: whoever is left alone has conquered all others, and where an event removed everybody all have lost."""
+    left = [c for c in range(1, 8) if game["end_cities"][c]]
+    if game["verdict"][civ] is None and len(left) < 2:
+        return 0 if left == [civ] else 4
+    return game["verdict"][civ]
+
+
 def fate(games, civ):
     """Won, stalemate, lost by the scenario's own thresholds; nothing where the civ has no verdict of its own."""
-    def rank(g):
-        # A game that ended early because one civilization had conquered all others is its decisive victory.
-        left = [c for c in range(1, 8) if g["end_cities"][c]]
-        return (0 if left == [civ] else 4) if g["verdict"][civ] is None and len(left) == 1 else g["verdict"][civ]
-
-    ranks = [r for r in (rank(g) for g in games.values() if g["protagonist"] in (0, civ)) if r is not None]
+    ranks = [r for r in (rank(g, civ) for g in games.values() if g["protagonist"] in (0, civ)) if r is not None]
     return f"{sum(r < 2 for r in ranks)}, {ranks.count(2)}, {sum(r > 2 for r in ranks)}" if ranks else ""
 
 
@@ -136,7 +158,7 @@ def scripted(name, exp):
 
 
 def tables(name, exp):
-    arms = {arm["name"]: (arm, games_of(name, arm)) for arm in exp.get("arms", [])}
+    arms = {arm["name"]: (arm, {} if arm.get("pending") else games_of(name, arm)) for arm in exp.get("arms", [])}
     out = [f"# {exp['title']}", "", "*Made by `lab.py tables` from the raw games beside it.*" if arms else "*Kept as it was reported.*", "", f"**Question.** {exp['question']}", "",
            f"**Answer.** {exp['answer']}", ""]
     if exp.get("success"):
@@ -157,11 +179,23 @@ def tables(name, exp):
                 out.append(f"| {c['arm']} | {c['against']} | {named(exp, arms[c['arm']][0], civ)} | {r['n']} | {number(medians[0])} to {number(medians[1])} | {r['mean']:+.1f} | "
                            f"{r['interval'][0]:+.1f} to {r['interval'][1]:+.1f} | {r['better']}, {r['worse']} | {chance(r['p'])} | {now}{f' (before: {was})' if was else ''} |")
             out.append("")
+    if exp.get("apart"):
+        out += ["## Side by side", "", "The two applications deal other games from the same seed, so nothing is paired: the distributions are compared.", "",
+                "| Scenario | Civ | Median: ToTEngine, OpenCiv2 lab | Mean difference | 95 in 100 | Chance alone | Won, stalemate, lost: ToTEngine | OpenCiv2 lab |", "| --- | --- | --- | ---: | :---: | ---: | --- | --- |"]
+        for pair in exp["apart"]:
+            (arm, one), (_, other) = arms[pair["one"]], arms[pair["other"]]
+            for civ in pair["civs"] if one and other else []:
+                r = apart(one, other, civ)
+                out.append(f"| {arm['title']} | {named(exp, arm, civ)} | {', '.join(number(statistics.median(g['end'][civ] for g in side.values())) for side in (one, other))} | {r['mean']:+.1f} | "
+                           f"{r['interval'][0]:+.1f} to {r['interval'][1]:+.1f} | {chance(r['p'])} | {fate(one, civ)} | {fate(other, civ)} |")
+            if not (one and other):
+                out.append(f"| {arm['title']} | not played in both yet | | | | | | |")
+        out.append("")
     if arms and not exp.get("scripted"):
         out += ["## Arms", "", "| Arm | Line-up | Sheet | Seeds | Faulty | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |", "| --- | --- | --- | --- | ---: | --- | ---: | ---: | --- | --- |"]
         for arm, games in arms.values():
             if not games:
-                out.append(f"| {arm['name']} | `{arm['lineup']}` | | {arm['seeds']} | {arm['faulty']} | | | | | |")
+                out.append(f"| {arm['name']} | `{arm['lineup']}` | | {arm['seeds']} | {arm.get('faulty', '')} | {'not played yet' if arm.get('pending') else ''} | | | | |")
             for civ in arm["civs"] if games else []:
                 end = [g["end"][civ] for g in games.values()]
                 start = statistics.median(g["start"][civ] for g in games.values())
@@ -174,6 +208,90 @@ def tables(name, exp):
         out += lines
     out += exp.get("notes", [])
     return "\n".join(out).rstrip() + "\n", more + sum(len(g) for _, g in arms.values())
+
+
+def seat(lineup, civ):
+    """Who plays the civ, and who the others."""
+    others, *odd = lineup.split(",")
+    odd = dict(part.split("=") for part in odd)
+    mine = odd.pop(str(civ), others)
+    return mine, others, {int(c): player for c, player in odd.items()}
+
+
+def victories(exps):
+    """One row for the likeliest and one for the closest win of each scenario, application and kind of player in the winner's seat."""
+    groups, best, order = {}, {}, {}
+    for name, exp in exps.items():
+        for arm in exp.get("arms", []):
+            if "scenario" not in arm or arm.get("pending"):
+                continue
+            place = (AGES.index(arm["age"]), order.setdefault(arm["scenario"], len(order)), arm["scenario"], arm.get("application", "ToTEngine"))
+            groups.setdefault(place, {})
+            games = games_of(name, arm)
+            if not games:
+                continue
+            chosen = next(iter(games.values()))["protagonist"]
+            for civ in [chosen] if chosen else [int(c) for c in arm["names"]]:
+                ranks = {s: rank(g, civ) for s, g in games.items()}
+                won = sum(r < 2 for r in ranks.values())
+                seed = min(games, key=lambda s: (ranks[s], 0 if ranks[s] < 2 else -games[s]["end"][civ], s))
+                row = {"arm": arm, "civ": civ, "seed": seed, "rank": ranks[seed], "points": games[seed]["end"][civ], "won": won, "of": len(games),
+                       "decisive": sum(r == 0 for r in ranks.values())}
+                if won:
+                    groups[place].setdefault(seat(arm["lineup"], civ)[0], []).append(row)
+                known = best.get(place)
+                if known is None or (row["rank"], -row["points"]) < (known["rank"], -known["points"]):
+                    best[place] = row
+    out, none = [], []
+    for place in sorted(groups):
+        if not groups[place]:
+            if place in best:
+                none.append((place, best[place]))
+            continue
+        # The kind of player that wins most often first; "closest" is the win share nearest to one half.
+        kinds = sorted(groups[place].values(), key=lambda rows: -max(r["won"] / r["of"] for r in rows))
+        for rows in kinds:
+            likeliest = max(rows, key=lambda r: (r["won"] / r["of"], r["decisive"] / r["of"]))
+            others = [r for r in rows if r is not likeliest]
+            out.append((place, "likeliest" if others else "only", likeliest))
+            if others:
+                out.append((place, "closest", min(others, key=lambda r: abs(r["won"] / r["of"] - 0.5))))
+    return out, none
+
+
+def shown(row):
+    """The game in the words of its application's command."""
+    arm = row["arm"]
+    if "command" in arm:
+        return arm["command"].format(seed=row["seed"], civ=row["civ"])
+    file = f"--watch={arm['file']}"
+    file = f'"{file}"' if " " in file or "&" in file else file
+    return f"cargo run --release -p totui --bin totplay -- {file} --seed={row['seed']} --bots={arm['lineup']} --follow={row['civ']}"
+
+
+def victory_page(exps):
+    out = ["# Victories", "", "*Made by `lab.py tables` from the raw games in `results/`.*", "",
+           "Who wins which scenario, with which computer player, in which application.", "",
+           "- **Two rows a kind of player**: the *likeliest* win is the line-up in which that player wins most often; the *closest* the one whose share of wins is nearest to one half. *Only* means there is no second.",
+           "- **Won** counts all games of the line-up. The verdict and the points are those of the one game that the seed and the command show: a decisive victory if there is one, else a marginal one, the first seed of that kind.",
+           "- **A seed belongs to its application.** The same number starts another game elsewhere, so two applications can be compared by how often a side wins, never game by game.",
+           "- **Points** are the scenario's objectives, a major one three. Verdicts go by the scenario's own thresholds; who alone is left before the last turn has won decisively.",
+           "- **To watch one** in ToTEngine you need your own Test of Time: [once and every time](https://github.com/diegoami/totengine/issues/905), [where each scenario comes from](https://github.com/diegoami/totengine/blob/main/docs/scenarios.md).",
+           "- None of this says how the original game would end a scenario.", "",
+           "| Age | Scenario | Application | AI in the winner's seat | AI in the others | Winner | Win | Verdict | Points | Won | Seed | Commit | Command |",
+           "| --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- | --- |"]
+    rows, none = victories(exps)
+    for (age, _, scenario, application), kind, row in rows:
+        arm, civ = row["arm"], row["civ"]
+        mine, others, odd = seat(arm["lineup"], civ)
+        rest = PLAYERS[others] + "".join(f"; {arm['names'][str(c)]}: {PLAYERS[p]}" for c, p in odd.items())
+        out.append(f"| {AGES[age]} | {scenario} | {application} | {PLAYERS[mine]} | {rest} | {arm['names'][str(civ)]} | {kind} | {VERDICTS[row['rank']]} | {row['points']} | "
+                   f"{row['won']} of {row['of']} | {row['seed']} | [`{arm['commit'][:8]}`]({SOURCES[application]}/commit/{arm['commit']}) | `{shown(row)}` |")
+    if none:
+        out += ["", "## No victory yet", "", "| Age | Scenario | Application | The best game | Verdict | Points | Seed | Command |", "| --- | --- | --- | --- | --- | ---: | ---: | --- |"]
+        for (age, _, scenario, application), row in none:
+            out.append(f"| {AGES[age]} | {scenario} | {application} | {row['arm']['names'][str(row['civ'])]}, {PLAYERS[seat(row['arm']['lineup'], row['civ'])[0]]} | {VERDICTS[row['rank']]} | {row['points']} | {row['seed']} | `{shown(row)}` |")
+    return "\n".join(out) + "\n"
 
 
 def index(rows):
@@ -195,6 +313,7 @@ def pages():
     readme = (ROOT / "README.md").read_text()
     before, rest = readme.split(MARK[0])
     made[ROOT / "README.md"] = before + index(rows) + rest.split(MARK[1])[1]
+    made[ROOT / "VICTORIES.md"] = victory_page(experiments())
     return made
 
 
