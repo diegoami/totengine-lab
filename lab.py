@@ -12,6 +12,7 @@ numbers, and nothing of a game's files is in it. Python 3.11 or later and nothin
 """
 
 import argparse
+import csv
 import itertools
 import json
 import os
@@ -79,9 +80,9 @@ def games_of(name, arm):
         raise SystemExit(f"{path}: the seeds are not those of the experiment")
     if any(g["lineup"] != arm["lineup"] for g in games.values()):
         raise SystemExit(f"{path}: another line-up than the experiment's")
-    if any(g["gaps"] for g in games.values()):
-        raise SystemExit(f"{path}: a game read something unwritten")
-    return games
+    # A game in which the original's AI came to something the engine lacks (`gaps`) is faulty and counts for nothing.
+    arm["faulty"] = sum(g["gaps"] > 0 for g in games.values())
+    return {seed: g for seed, g in games.items() if not g["gaps"]}
 
 
 def number(value):
@@ -94,12 +95,44 @@ def chance(p):
 
 def fate(games, civ):
     """Won, stalemate, lost by the scenario's own thresholds; nothing where the civ has no verdict of its own."""
-    ranks = [g["verdict"][civ] for g in games.values() if g["protagonist"] in (0, civ) and g["verdict"][civ] is not None]
+    def rank(g):
+        # A game that ended early because one civilization had conquered all others is its decisive victory.
+        left = [c for c in range(1, 8) if g["end_cities"][c]]
+        return (0 if left == [civ] else 4) if g["verdict"][civ] is None and len(left) == 1 else g["verdict"][civ]
+
+    ranks = [r for r in (rank(g) for g in games.values() if g["protagonist"] in (0, civ)) if r is not None]
     return f"{sum(r < 2 for r in ranks)}, {ranks.count(2)}, {sum(r > 2 for r in ranks)}" if ranks else ""
 
 
 def named(exp, arm, civ):
     return arm.get("names", exp["civs"]).get(str(civ), f"civ {civ}")
+
+
+def scripted(name, exp):
+    """The scripted player's games: a line of tab-separated values each, for they are not the arena's."""
+    spec = exp["scripted"]
+    with open(ROOT / "results" / name / spec["games"], newline="") as file:
+        rows = list(csv.DictReader(file, delimiter="\t"))
+    civ, (_, computer) = spec["civ"], next(iter({a["name"]: (a, games_of(name, a)) for a in exp["arms"]}.values()))
+    out = []
+    for title, sets in spec["sets"].items():
+        out += [f"## {title}", "", "| Strategy | Opponents | Seeds | Games | Median | Lowest to highest | Won, stalemate, lost |", "| --- | --- | --- | ---: | ---: | --- | --- |"]
+        groups = {}
+        for row in rows:
+            if row["set"] in sets:
+                groups.setdefault((row["opponents"], row["style"]), []).append(row)
+        for (opponents, style), group in sorted(groups.items(), key=lambda g: (g[0][0], statistics.median(int(r["points"]) for r in g[1])), reverse=True):
+            points, seeds = [int(r["points"]) for r in group], sorted(int(r["seed"]) for r in group)
+            ends = [r["verdict"] for r in group]
+            won, even = sum("Victory" in v for v in ends), ends.count("Stalemate")
+            out.append(f"| `{style}` | `{opponents}` | {seeds[0]} to {seeds[-1]} | {len(group)} | {number(statistics.median(points))} | {min(points)} to {max(points)} | {won}, {even}, {len(ends) - won - even} |")
+        out.append("")
+    mine = {int(r["seed"]): int(r["points"]) for r in rows if [r["set"], r["opponents"], r["style"]] == spec["against_computer"]}
+    d = [mine[s] - g["end"][civ] for s, g in computer.items()]
+    low, high = interval(d)
+    out += ["## Against a computer in the same seat", "", f"The same {len(d)} seeds with the original's AI in every seat. The scripted player has {statistics.fmean(d):+.1f} objectives more on average "
+            f"({low:+.1f} to {high:+.1f}, 95 in 100; chance alone {chance(flips(d))}); it is ahead on {sum(x > 0 for x in d)} seeds and behind on {sum(x < 0 for x in d)}.", ""]
+    return out, len(rows)
 
 
 def tables(name, exp):
@@ -124,17 +157,23 @@ def tables(name, exp):
                 out.append(f"| {c['arm']} | {c['against']} | {named(exp, arms[c['arm']][0], civ)} | {r['n']} | {number(medians[0])} to {number(medians[1])} | {r['mean']:+.1f} | "
                            f"{r['interval'][0]:+.1f} to {r['interval'][1]:+.1f} | {r['better']}, {r['worse']} | {chance(r['p'])} | {now}{f' (before: {was})' if was else ''} |")
             out.append("")
-    if arms and exp.get("standings", True):
-        out += ["## Arms", "", "| Arm | Line-up | Sheet | Seeds | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |", "| --- | --- | --- | --- | --- | ---: | ---: | --- | --- |"]
+    if arms and not exp.get("scripted"):
+        out += ["## Arms", "", "| Arm | Line-up | Sheet | Seeds | Faulty | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |", "| --- | --- | --- | --- | ---: | --- | ---: | ---: | --- | --- |"]
         for arm, games in arms.values():
-            for civ in arm["civs"]:
+            if not games:
+                out.append(f"| {arm['name']} | `{arm['lineup']}` | | {arm['seeds']} | {arm['faulty']} | | | | | |")
+            for civ in arm["civs"] if games else []:
                 end = [g["end"][civ] for g in games.values()]
                 start = statistics.median(g["start"][civ] for g in games.values())
-                out.append(f"| {arm['name']} | `{arm['lineup']}` | {'`' + arm['sheet'] + '`' if arm.get('sheet') else ''} | {arm['seeds']} | {named(exp, arm, civ)} | {number(start)} | "
+                out.append(f"| {arm['name']} | `{arm['lineup']}` | {'`' + arm['sheet'] + '`' if arm.get('sheet') else ''} | {arm['seeds']} | {arm['faulty']} | {named(exp, arm, civ)} | {number(start)} | "
                            f"{number(statistics.median(end))} | {number(min(end))} to {number(max(end))} | {fate(games, civ)} |")
         out.append("")
+    more = 0
+    if exp.get("scripted"):
+        lines, more = scripted(name, exp)
+        out += lines
     out += exp.get("notes", [])
-    return "\n".join(out).rstrip() + "\n", sum(len(g) for _, g in arms.values())
+    return "\n".join(out).rstrip() + "\n", more + sum(len(g) for _, g in arms.values())
 
 
 def index(rows):

@@ -58,36 +58,36 @@ The same seeds on both sides; objectives at the deadline.
 
 ## Arms
 
-| Arm | Line-up | Sheet | Seeds | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |
-| --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
-| original's AI, tuning | `original-units-1` |  | 1-12 | West Romans | 35 | 31.5 | 15 to 36 | 0, 6, 6 |
-| 1 2 stay build | `original-units-1,1=character-1` | `sheets/hold-wre-1-2-stay-build.txt` | 1-12 | West Romans | 35 | 26 | 8 to 33 | 0, 1, 11 |
-| 2 3 stay build | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-stay-build.txt` | 1-12 | West Romans | 35 | 22 | 7 to 34 | 0, 2, 10 |
-| 3 6 stay build | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-stay-build.txt` | 1-12 | West Romans | 35 | 30 | 9 to 34 | 0, 1, 11 |
-| 1 2 build | `original-units-1,1=character-1` | `sheets/hold-wre-1-2-build.txt` | 1-12 | West Romans | 35 | 31.5 | 9 to 38 | 2, 4, 6 |
-| 3 6 build | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-build.txt` | 1-12 | West Romans | 35 | 29 | 13 to 41 | 1, 4, 7 |
-| 1 2 stay build, defending role only | `original-units-1,1=character-1` |  | 1-12 | West Romans | 35 | 27.5 | 6 to 38 | 1, 3, 8 |
-| 3 6 stay build, defending role only | `original-units-1,1=character-1` |  | 1-12 | West Romans | 35 | 23 | 9 to 37 | 1, 1, 10 |
-| 1 2 stay | `original-units-1,1=character-1` | `sheets/hold-wre-1-2-stay.txt` | 1-12 | West Romans | 35 | 27 | 6 to 31 | 0, 0, 12 |
-| 3 6 stay | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-stay.txt` | 1-12 | West Romans | 35 | 26.5 | 21 to 34 | 0, 2, 10 |
-| 1 2 stay, defending role only | `original-units-1,1=character-1` |  | 1-12 | West Romans | 35 | 27.5 | 13 to 38 | 1, 3, 8 |
-| 3 6 stay, defending role only | `original-units-1,1=character-1` |  | 1-12 | West Romans | 35 | 26.5 | 11 to 34 | 0, 3, 9 |
-| 2 3 near stay build | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-stay-build.txt` | 1-12 | West Romans | 35 | 23 | 12 to 38 | 2, 2, 8 |
-| 3 6 near stay build | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-near-stay-build.txt` | 1-12 | West Romans | 35 | 26.5 | 10 to 36 | 0, 2, 10 |
-| 2 3 near build | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-build.txt` | 1-12 | West Romans | 35 | 30.5 | 9 to 42 | 3, 3, 6 |
-| 3 6 near build | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-near-build.txt` | 1-12 | West Romans | 35 | 26.5 | 14 to 35 | 0, 4, 8 |
-| 2 3 near stay | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-stay.txt` | 1-12 | West Romans | 35 | 26 | 11 to 36 | 0, 4, 8 |
-| 3 6 near stay | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-near-stay.txt` | 1-12 | West Romans | 35 | 28 | 11 to 35 | 0, 3, 9 |
-| 2 3 near stay build send | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-stay-build-send.txt` | 1-12 | West Romans | 35 | 22 | 9 to 39 | 1, 3, 8 |
-| 2 3 near build send | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-build-send.txt` | 1-12 | West Romans | 35 | 31.5 | 16 to 37 | 1, 5, 6 |
-| 3 6 near build send | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-near-build-send.txt` | 1-12 | West Romans | 35 | 27.5 | 11 to 41 | 1, 5, 6 |
-| 2 3 near send | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-send.txt` | 1-12 | West Romans | 35 | 30.5 | 6 to 37 | 1, 4, 7 |
-| 2 3 near stay send | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-stay-send.txt` | 1-12 | West Romans | 35 | 22 | 9 to 38 | 1, 1, 10 |
-| original's AI, judged | `original-units-1` |  | 101-124 | West Romans | 35 | 23.5 | 9 to 37 | 1, 3, 20 |
-| 2 3 near build send, judged | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-build-send.txt` | 101-124 | West Romans | 35 | 31 | 15 to 41 | 3, 7, 14 |
-| 3 6 stay build, judged | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-stay-build.txt` | 101-124 | West Romans | 35 | 26 | 14 to 34 | 0, 2, 22 |
-| original's AI, fresh seeds | `original-units-1` |  | 201-260 | West Romans | 35 | 28 | 3 to 48 | 6, 14, 40 |
-| 2 3 near build send, fresh seeds | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-build-send.txt` | 201-260 | West Romans | 35 | 28.5 | 6 to 39 | 5, 16, 39 |
+| Arm | Line-up | Sheet | Seeds | Faulty | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |
+| --- | --- | --- | --- | ---: | --- | ---: | ---: | --- | --- |
+| original's AI, tuning | `original-units-1` |  | 1-12 | 0 | West Romans | 35 | 31.5 | 15 to 36 | 0, 6, 6 |
+| 1 2 stay build | `original-units-1,1=character-1` | `sheets/hold-wre-1-2-stay-build.txt` | 1-12 | 0 | West Romans | 35 | 26 | 8 to 33 | 0, 1, 11 |
+| 2 3 stay build | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-stay-build.txt` | 1-12 | 0 | West Romans | 35 | 22 | 7 to 34 | 0, 2, 10 |
+| 3 6 stay build | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-stay-build.txt` | 1-12 | 0 | West Romans | 35 | 30 | 9 to 34 | 0, 1, 11 |
+| 1 2 build | `original-units-1,1=character-1` | `sheets/hold-wre-1-2-build.txt` | 1-12 | 0 | West Romans | 35 | 31.5 | 9 to 38 | 2, 4, 6 |
+| 3 6 build | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-build.txt` | 1-12 | 0 | West Romans | 35 | 29 | 13 to 41 | 1, 4, 7 |
+| 1 2 stay build, defending role only | `original-units-1,1=character-1` |  | 1-12 | 0 | West Romans | 35 | 27.5 | 6 to 38 | 1, 3, 8 |
+| 3 6 stay build, defending role only | `original-units-1,1=character-1` |  | 1-12 | 0 | West Romans | 35 | 23 | 9 to 37 | 1, 1, 10 |
+| 1 2 stay | `original-units-1,1=character-1` | `sheets/hold-wre-1-2-stay.txt` | 1-12 | 0 | West Romans | 35 | 27 | 6 to 31 | 0, 0, 12 |
+| 3 6 stay | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-stay.txt` | 1-12 | 0 | West Romans | 35 | 26.5 | 21 to 34 | 0, 2, 10 |
+| 1 2 stay, defending role only | `original-units-1,1=character-1` |  | 1-12 | 0 | West Romans | 35 | 27.5 | 13 to 38 | 1, 3, 8 |
+| 3 6 stay, defending role only | `original-units-1,1=character-1` |  | 1-12 | 0 | West Romans | 35 | 26.5 | 11 to 34 | 0, 3, 9 |
+| 2 3 near stay build | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-stay-build.txt` | 1-12 | 0 | West Romans | 35 | 23 | 12 to 38 | 2, 2, 8 |
+| 3 6 near stay build | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-near-stay-build.txt` | 1-12 | 0 | West Romans | 35 | 26.5 | 10 to 36 | 0, 2, 10 |
+| 2 3 near build | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-build.txt` | 1-12 | 0 | West Romans | 35 | 30.5 | 9 to 42 | 3, 3, 6 |
+| 3 6 near build | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-near-build.txt` | 1-12 | 0 | West Romans | 35 | 26.5 | 14 to 35 | 0, 4, 8 |
+| 2 3 near stay | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-stay.txt` | 1-12 | 0 | West Romans | 35 | 26 | 11 to 36 | 0, 4, 8 |
+| 3 6 near stay | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-near-stay.txt` | 1-12 | 0 | West Romans | 35 | 28 | 11 to 35 | 0, 3, 9 |
+| 2 3 near stay build send | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-stay-build-send.txt` | 1-12 | 0 | West Romans | 35 | 22 | 9 to 39 | 1, 3, 8 |
+| 2 3 near build send | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-build-send.txt` | 1-12 | 0 | West Romans | 35 | 31.5 | 16 to 37 | 1, 5, 6 |
+| 3 6 near build send | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-near-build-send.txt` | 1-12 | 0 | West Romans | 35 | 27.5 | 11 to 41 | 1, 5, 6 |
+| 2 3 near send | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-send.txt` | 1-12 | 0 | West Romans | 35 | 30.5 | 6 to 37 | 1, 4, 7 |
+| 2 3 near stay send | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-stay-send.txt` | 1-12 | 0 | West Romans | 35 | 22 | 9 to 38 | 1, 1, 10 |
+| original's AI, judged | `original-units-1` |  | 101-124 | 0 | West Romans | 35 | 23.5 | 9 to 37 | 1, 3, 20 |
+| 2 3 near build send, judged | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-build-send.txt` | 101-124 | 0 | West Romans | 35 | 31 | 15 to 41 | 3, 7, 14 |
+| 3 6 stay build, judged | `original-units-1,1=character-1` | `sheets/hold-wre-3-6-stay-build.txt` | 101-124 | 0 | West Romans | 35 | 26 | 14 to 34 | 0, 2, 22 |
+| original's AI, fresh seeds | `original-units-1` |  | 201-260 | 0 | West Romans | 35 | 28 | 3 to 48 | 6, 14, 40 |
+| 2 3 near build send, fresh seeds | `original-units-1,1=character-1` | `sheets/hold-wre-2-3-near-build-send.txt` | 201-260 | 0 | West Romans | 35 | 28.5 | 6 to 39 | 5, 16, 39 |
 
 ## The forms
 

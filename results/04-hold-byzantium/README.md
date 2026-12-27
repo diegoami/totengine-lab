@@ -38,20 +38,20 @@ The same seeds on both sides; objectives at the deadline.
 
 ## Arms
 
-| Arm | Line-up | Sheet | Seeds | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |
-| --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
-| original's AI, tuning | `original-units-1` |  | 1-12 | Byzantines | 31 | 34.5 | 23 to 42 | 0, 4, 8 |
-| 2 3 stay build | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-stay-build.txt` | 1-12 | Byzantines | 31 | 31.5 | 25 to 41 | 0, 4, 8 |
-| 2 3 build | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-build.txt` | 1-12 | Byzantines | 31 | 27.5 | 3 to 42 | 0, 3, 9 |
-| 2 3 near build | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-near-build.txt` | 1-12 | Byzantines | 31 | 36 | 22 to 46 | 1, 5, 6 |
-| 2 3 near stay build send | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-near-stay-build-send.txt` | 1-12 | Byzantines | 31 | 31 | 18 to 39 | 0, 5, 7 |
-| 2 3 near build send | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-near-build-send.txt` | 1-12 | Byzantines | 31 | 35 | 19 to 42 | 0, 6, 6 |
-| 3 6 near build send | `original-units-1,6=character-1` | `sheets/hold-ere-3-6-near-build-send.txt` | 1-12 | Byzantines | 31 | 28 | 23 to 41 | 0, 1, 11 |
-| 2 3 near send | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-near-send.txt` | 1-12 | Byzantines | 31 | 33 | 8 to 40 | 0, 5, 7 |
-| 2 3 near stay send | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-near-stay-send.txt` | 1-12 | Byzantines | 31 | 30 | 22 to 39 | 0, 3, 9 |
-| original's AI, judged | `original-units-1` |  | 101-124 | Byzantines | 31 | 30 | 18 to 41 | 0, 7, 17 |
-| 2 3 near build, judged | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-near-build.txt` | 101-124 | Byzantines | 31 | 30 | 20 to 43 | 0, 6, 18 |
-| 2 3 stay build, judged | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-stay-build.txt` | 101-124 | Byzantines | 31 | 32.5 | 14 to 42 | 0, 5, 19 |
+| Arm | Line-up | Sheet | Seeds | Faulty | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |
+| --- | --- | --- | --- | ---: | --- | ---: | ---: | --- | --- |
+| original's AI, tuning | `original-units-1` |  | 1-12 | 0 | Byzantines | 31 | 34.5 | 23 to 42 | 0, 4, 8 |
+| 2 3 stay build | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-stay-build.txt` | 1-12 | 0 | Byzantines | 31 | 31.5 | 25 to 41 | 0, 4, 8 |
+| 2 3 build | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-build.txt` | 1-12 | 0 | Byzantines | 31 | 27.5 | 3 to 42 | 0, 3, 9 |
+| 2 3 near build | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-near-build.txt` | 1-12 | 0 | Byzantines | 31 | 36 | 22 to 46 | 1, 5, 6 |
+| 2 3 near stay build send | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-near-stay-build-send.txt` | 1-12 | 0 | Byzantines | 31 | 31 | 18 to 39 | 0, 5, 7 |
+| 2 3 near build send | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-near-build-send.txt` | 1-12 | 0 | Byzantines | 31 | 35 | 19 to 42 | 0, 6, 6 |
+| 3 6 near build send | `original-units-1,6=character-1` | `sheets/hold-ere-3-6-near-build-send.txt` | 1-12 | 0 | Byzantines | 31 | 28 | 23 to 41 | 0, 1, 11 |
+| 2 3 near send | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-near-send.txt` | 1-12 | 0 | Byzantines | 31 | 33 | 8 to 40 | 0, 5, 7 |
+| 2 3 near stay send | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-near-stay-send.txt` | 1-12 | 0 | Byzantines | 31 | 30 | 22 to 39 | 0, 3, 9 |
+| original's AI, judged | `original-units-1` |  | 101-124 | 0 | Byzantines | 31 | 30 | 18 to 41 | 0, 7, 17 |
+| 2 3 near build, judged | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-near-build.txt` | 101-124 | 0 | Byzantines | 31 | 30 | 20 to 43 | 0, 6, 18 |
+| 2 3 stay build, judged | `original-units-1,6=character-1` | `sheets/hold-ere-2-3-stay-build.txt` | 101-124 | 0 | Byzantines | 31 | 32.5 | 14 to 42 | 0, 5, 19 |
 
 ## The forms
 

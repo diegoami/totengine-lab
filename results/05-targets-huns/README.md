@@ -43,21 +43,21 @@ The same seeds on both sides; objectives at the deadline.
 
 ## Arms
 
-| Arm | Line-up | Sheet | Seeds | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |
-| --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
-| original's AI, tuning | `original-units-1` |  | 1-12 | Huns | 8 | 5.5 | 0 to 35 | 0, 0, 12 |
-| target 1 12 | `original-units-1,7=character-1` | `sheets/target-huns-1-12.txt` | 1-12 | Huns | 8 | 12 | 1 to 44 | 0, 2, 10 |
-| target 1 30 | `original-units-1,7=character-1` | `sheets/target-huns-1-30.txt` | 1-12 | Huns | 8 | 19.5 | 1 to 37 | 0, 1, 11 |
-| target 1 99 | `original-units-1,7=character-1` | `sheets/target-huns-1-99.txt` | 1-12 | Huns | 8 | 13 | 1 to 32 | 0, 0, 12 |
-| target 2 30 | `original-units-1,7=character-1` | `sheets/target-huns-2-30.txt` | 1-12 | Huns | 8 | 10.5 | 3 to 27 | 0, 0, 12 |
-| target 3 12 | `original-units-1,7=character-1` | `sheets/target-huns-3-12.txt` | 1-12 | Huns | 8 | 7.5 | 0 to 23 | 0, 0, 12 |
-| target 3 30 | `original-units-1,7=character-1` | `sheets/target-huns-3-30.txt` | 1-12 | Huns | 8 | 18.5 | 2 to 45 | 0, 2, 10 |
-| target 3 4 | `original-units-1,7=character-1` | `sheets/target-huns-3-4.txt` | 1-12 | Huns | 8 | 12.5 | 0 to 49 | 1, 0, 11 |
-| target 8 12 | `original-units-1,7=character-1` | `sheets/target-huns-8-12.txt` | 1-12 | Huns | 8 | 7.5 | 3 to 39 | 0, 1, 11 |
-| original's AI, judged | `original-units-1` |  | 101-124 | Huns | 8 | 17 | 0 to 31 | 0, 0, 24 |
-| target 3 30, judged | `original-units-1,7=character-1` | `sheets/target-huns-3-30.txt` | 101-124 | Huns | 8 | 11.5 | 1 to 40 | 0, 2, 22 |
-| original's AI, fresh | `original-units-1` |  | 201-260 | Huns | 8 | 10.5 | 0 to 38 | 0, 1, 59 |
-| target 3 30, fresh | `original-units-1,7=character-1` | `sheets/target-huns-3-30.txt` | 201-260 | Huns | 8 | 4.5 | 1 to 51 | 1, 3, 56 |
+| Arm | Line-up | Sheet | Seeds | Faulty | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |
+| --- | --- | --- | --- | ---: | --- | ---: | ---: | --- | --- |
+| original's AI, tuning | `original-units-1` |  | 1-12 | 0 | Huns | 8 | 5.5 | 0 to 35 | 0, 0, 12 |
+| target 1 12 | `original-units-1,7=character-1` | `sheets/target-huns-1-12.txt` | 1-12 | 0 | Huns | 8 | 12 | 1 to 44 | 0, 2, 10 |
+| target 1 30 | `original-units-1,7=character-1` | `sheets/target-huns-1-30.txt` | 1-12 | 0 | Huns | 8 | 19.5 | 1 to 37 | 0, 1, 11 |
+| target 1 99 | `original-units-1,7=character-1` | `sheets/target-huns-1-99.txt` | 1-12 | 0 | Huns | 8 | 13 | 1 to 32 | 0, 0, 12 |
+| target 2 30 | `original-units-1,7=character-1` | `sheets/target-huns-2-30.txt` | 1-12 | 0 | Huns | 8 | 10.5 | 3 to 27 | 0, 0, 12 |
+| target 3 12 | `original-units-1,7=character-1` | `sheets/target-huns-3-12.txt` | 1-12 | 0 | Huns | 8 | 7.5 | 0 to 23 | 0, 0, 12 |
+| target 3 30 | `original-units-1,7=character-1` | `sheets/target-huns-3-30.txt` | 1-12 | 0 | Huns | 8 | 18.5 | 2 to 45 | 0, 2, 10 |
+| target 3 4 | `original-units-1,7=character-1` | `sheets/target-huns-3-4.txt` | 1-12 | 0 | Huns | 8 | 12.5 | 0 to 49 | 1, 0, 11 |
+| target 8 12 | `original-units-1,7=character-1` | `sheets/target-huns-8-12.txt` | 1-12 | 0 | Huns | 8 | 7.5 | 3 to 39 | 0, 1, 11 |
+| original's AI, judged | `original-units-1` |  | 101-124 | 0 | Huns | 8 | 17 | 0 to 31 | 0, 0, 24 |
+| target 3 30, judged | `original-units-1,7=character-1` | `sheets/target-huns-3-30.txt` | 101-124 | 0 | Huns | 8 | 11.5 | 1 to 40 | 0, 2, 22 |
+| original's AI, fresh | `original-units-1` |  | 201-260 | 0 | Huns | 8 | 10.5 | 0 to 38 | 0, 1, 59 |
+| target 3 30, fresh | `original-units-1,7=character-1` | `sheets/target-huns-3-30.txt` | 201-260 | 0 | Huns | 8 | 4.5 | 1 to 51 | 1, 3, 56 |
 
 ## The setting
 

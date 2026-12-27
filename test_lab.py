@@ -4,7 +4,7 @@ import lab
 
 
 def game(seed, points, verdict=4, protagonist=0):
-    return {"seed": seed, "end": [0, points] + [0] * 6, "verdict": [4, verdict] + [4] * 6, "protagonist": protagonist}
+    return {"seed": seed, "end": [0, points] + [0] * 6, "verdict": [4, verdict] + [4] * 6, "protagonist": protagonist, "end_cities": [1] * 8}
 
 
 class LabTests(unittest.TestCase):
