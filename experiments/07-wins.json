@@ -4,7 +4,7 @@
  "answer": "Mostly the side whose objectives decide, when it alone has the original's AI among ToTEngine's own. In the 25 scenarios searched that have such a side it then wins 468 of 600 games, against 136 with the original's AI for all and 130 with ToTEngine's own for all. It is the best line-up in 21 of them and as good as another in two. In War of 1812 ToTEngine's own for all does better, and in Hannibal nobody wins. In Roman Civil Wars, where each side is judged for itself, nobody wins either.",
  "short": "Mostly the side that alone has the original's AI; every win with its command.",
  "success": "A marginal or decisive victory by the scenario's own thresholds, a major objective counting three points as ToTPP counts it. Fixed before play: 24 seeds a line-up, in the order original's AI for all, ToTEngine's own for all, the side whose objectives decide alone with the original's AI (without such a side each in turn).",
- "limits": "The game named for a win is the first seed with the best verdict, not a typical one; the share of wins says how likely it is. Scenarios without objectives cannot be won and are not here. Computer play changes after this commit, so a newer version of the engine gives other games for the same seeds.",
+ "limits": "The game named for a win is the first seed with the best verdict, not a typical one; the share of wins says how likely it is. Scenarios without objectives cannot be won and are not here. Computer play changes after this commit, so a newer version of the engine gives other games for the same seeds. In the Fall of Rome (all its versions), the Bronze Age, Constantine and Hannibal the scenario's author also asks for rules of the community patch ToTPP (`@COSMIC2`: no stack kills, citizens lost by attacks, movement multipliers and others). ToTEngine plays by the original's rules and does not follow these yet.",
  "scenario": "The scenarios searched that set objectives: those installed with the two editions, and of the Scenario League",
  "engine": "The games were played on several commits between engine pull requests 902 and 909, and some seeds of each line-up again after every change of play. Every game that [the victories](../../VICTORIES.md) name was played again on `32284e61` and is the same there; another game of a line-up may not be.",
  "engine_short": "`32284e61`",
@@ -36,7 +36,8 @@
     "6": "Greeks",
     "7": "Minor Powers"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all",
@@ -64,7 +65,8 @@
     "6": "Greeks",
     "7": "Minor Powers"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Sea Peoples, ToTEngine's own for the others",
@@ -86,7 +88,8 @@
     "6": "Greeks",
     "7": "Minor Powers"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Babylonians, ToTEngine's own for the others",
@@ -108,7 +111,8 @@
     "6": "Greeks",
     "7": "Minor Powers"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Hittites, ToTEngine's own for the others",
@@ -130,7 +134,8 @@
     "6": "Greeks",
     "7": "Minor Powers"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Assyrians, ToTEngine's own for the others",
@@ -152,7 +157,8 @@
     "6": "Greeks",
     "7": "Minor Powers"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Egyptians, ToTEngine's own for the others",
@@ -174,7 +180,8 @@
     "6": "Greeks",
     "7": "Minor Powers"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Greeks, ToTEngine's own for the others",
@@ -196,7 +203,8 @@
     "6": "Greeks",
     "7": "Minor Powers"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Minor Powers, ToTEngine's own for the others",
@@ -218,7 +226,8 @@
     "6": "Greeks",
     "7": "Minor Powers"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Alexander the Great: the original's AI for all",
@@ -303,7 +312,8 @@
     "5": "Macedonians",
     "6": "Carthaginians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Hannibal: ToTEngine's own for all",
@@ -322,7 +332,8 @@
     "5": "Macedonians",
     "6": "Carthaginians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Hannibal: the original's for the Carthaginians, ToTEngine's own for the others",
@@ -341,7 +352,8 @@
     "5": "Macedonians",
     "6": "Carthaginians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Roman Civil Wars: the original's AI for all",
@@ -573,7 +585,8 @@
     "6": "Armenians",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Constantine: ToTEngine's own for all",
@@ -595,7 +608,8 @@
     "6": "Armenians",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Constantine: the original's for the Western Dyarchy, ToTEngine's own for the others",
@@ -617,7 +631,8 @@
     "6": "Armenians",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome: the original's AI for all",
@@ -639,7 +654,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome: ToTEngine's own for all",
@@ -661,7 +677,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome: the original's for the West Romans, ToTEngine's own for the others",
@@ -683,7 +700,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the West Romans' version: the original's AI for all",
@@ -705,7 +723,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the West Romans' version: ToTEngine's own for all",
@@ -727,7 +746,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the West Romans' version: the original's for the West Romans, ToTEngine's own for the others",
@@ -749,7 +769,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Byzantines' version: the original's AI for all",
@@ -771,7 +792,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Byzantines' version: ToTEngine's own for all",
@@ -793,7 +815,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Byzantines' version: the original's for the Byzantines, ToTEngine's own for the others",
@@ -815,7 +838,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Huns' version: the original's AI for all",
@@ -837,7 +861,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Huns' version: ToTEngine's own for all",
@@ -859,7 +884,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Huns' version: the original's for the Huns, ToTEngine's own for the others",
@@ -881,7 +907,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Vandals' version: the original's AI for all",
@@ -903,7 +930,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Vandals' version: ToTEngine's own for all",
@@ -925,7 +953,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Vandals' version: the original's for the Vandals, ToTEngine's own for the others",
@@ -947,7 +976,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Visigoths' version: the original's AI for all",
@@ -969,7 +999,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Visigoths' version: ToTEngine's own for all",
@@ -991,7 +1022,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Visigoths' version: the original's for the Visigoths, ToTEngine's own for the others",
@@ -1013,7 +1045,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Francs' version: the original's AI for all",
@@ -1035,7 +1068,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Francs' version: ToTEngine's own for all",
@@ -1057,7 +1091,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Francs' version: the original's for the Francs, ToTEngine's own for the others",
@@ -1079,7 +1114,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Anglo-Saxons' version: the original's AI for all",
@@ -1101,7 +1137,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Anglo-Saxons' version: ToTEngine's own for all",
@@ -1123,7 +1160,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "The Fall of Rome, the Anglo-Saxons' version: the original's for the Anglo-Saxons, ToTEngine's own for the others",
@@ -1145,7 +1183,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
+   "totpp": true
   },
   {
    "name": "Jihad, the Rise of Islam: the original's AI for all",
