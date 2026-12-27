@@ -4,7 +4,7 @@
  "answer": "Mostly the side whose objectives decide, when it alone has the original's AI among ToTEngine's own. In the 25 scenarios searched that have such a side it then wins 468 of 600 games, against 136 with the original's AI for all and 130 with ToTEngine's own for all. It is the best line-up in 21 of them and as good as another in two. In War of 1812 ToTEngine's own for all does better, and in Hannibal nobody wins. In Roman Civil Wars, where each side is judged for itself, nobody wins either.",
  "short": "Mostly the side that alone has the original's AI; every win with its command.",
  "success": "A marginal or decisive victory by the scenario's own thresholds, a major objective counting three points as ToTPP counts it. Fixed before play: 24 seeds a line-up, in the order original's AI for all, ToTEngine's own for all, the side whose objectives decide alone with the original's AI (without such a side each in turn).",
- "limits": "The game named for a win is the first seed with the best verdict, not a typical one; the share of wins says how likely it is. Scenarios without objectives cannot be won and are not here.",
+ "limits": "The game named for a win is the first seed with the best verdict, not a typical one; the share of wins says how likely it is. Scenarios without objectives cannot be won and are not here. Computer play changes after this commit, so a newer version of the engine gives other games for the same seeds.",
  "scenario": "The scenarios searched that set objectives: those installed with the two editions, and of the Scenario League",
  "engine": "The games were played on several commits between engine pull requests 902 and 909, and some seeds of each line-up again after every change of play. Every game that [the victories](../../VICTORIES.md) name was played again on `32284e61` and is the same there; another game of a line-up may not be.",
  "engine_short": "`32284e61`",
@@ -2242,5 +2242,6 @@
   "## Not played enough to say",
   "",
   "The Rise of Rome; The Fall of Great Kesh; The Conquest of Britain; The Mongol Horde; The Habsburg Bid for Mastery; Blood and Iron; The Great Game, Russia and England in Central Asia; East Wind, Rain; World War One; Total War; The Alien Invasion; Iron Curtain; Atolon; Zeus; Hidden."
- ]
+ ],
+ "superseded": "32284e6160feadc3f195ac26b1355e3d767f166e"
 }

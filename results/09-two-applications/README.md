@@ -6,11 +6,11 @@
 
 **Answer.** Not played yet.
 
-**What counts as success.** Fixed before a game of the other application was seen; ToTEngine's own games were known. Four scenarios, seeds 1 to 24 in each application, one computer player in all seats. Ten sides are compared, those whose objectives decide: a side differs if chance alone is under 0.005 (0.05 shared among ten), else no difference is shown, which is not the same as none.
+**What counts as success.** Fixed before a game of the other application was seen by those who count here; ToTEngine's own games were known. Roman Civil Wars was added on 2026-12-27, also before, and the measure made stricter for it. (That project's own notes had reported seeds 1 and 7 of some of these scenarios by then; they were not read for this.) Five scenarios, seeds 1 to 24 in each application, one computer player in all seats. Seventeen sides are compared, those whose objectives decide: a side differs if chance alone is under 0.003 (0.05 shared among seventeen), else no difference is shown, which is not the same as none.
 
 **Limits.** Two things differ at once, the application and its rules on the one side and the AI on the other: ToTEngine plays by Test of Time's rules with the AI of Test of Time, the OpenCiv2 lab reads the same files into Multiplayer Gold's game. A difference does not say which of the two made it. Seeds have nothing in common between applications.
 
-**Scenario.** The Fall of Rome (`FallRome/ROMFALL.scn`), Bronze Age 1200 BC, Constantine, Hannibal. **Engine.** ToTEngine as in [the wins](../07-wins/README.md); the OpenCiv2 lab: to come
+**Scenario.** The Fall of Rome (`FallRome/ROMFALL.scn`), Bronze Age 1200 BC, Constantine, Hannibal, Roman Civil Wars. **Engine.** ToTEngine as in [the wins](../07-wins/README.md); the OpenCiv2 lab: to come
 
 ## Side by side
 
@@ -22,6 +22,7 @@ The two applications deal other games from the same seed, so nothing is paired: 
 | Bronze Age, Ancient Empires 1200 BC | not played in both yet | | | | | | |
 | Constantine | not played in both yet | | | | | | |
 | Hannibal | not played in both yet | | | | | | |
+| Roman Civil Wars | not played in both yet | | | | | | |
 
 ## Arms
 
@@ -41,3 +42,11 @@ The two applications deal other games from the same seed, so nothing is paired: 
 | Constantine: OpenCiv2 lab | `mge-ai` | | 1-24 |  | not played yet | | | | |
 | Hannibal: ToTEngine | `original-units-1` |  | 1-24 | 0 | Carthaginians | 12 | 18 | 15 to 23 | 0, 0, 24 |
 | Hannibal: OpenCiv2 lab | `mge-ai` | | 1-24 |  | not played yet | | | | |
+| Roman Civil Wars: ToTEngine | `original-units-1` |  | 1-24 | 0 | Roman Senate | 13 | 13 | 11 to 16 | 0, 14, 10 |
+| Roman Civil Wars: ToTEngine | `original-units-1` |  | 1-24 | 0 | Syrian Legions | 2 | 2 | 1 to 4 | 0, 0, 24 |
+| Roman Civil Wars: ToTEngine | `original-units-1` |  | 1-24 | 0 | Gauls | 3 | 6.5 | 3 to 8 | 0, 0, 24 |
+| Roman Civil Wars: ToTEngine | `original-units-1` |  | 1-24 | 0 | Egyptians | 9 | 11 | 9 to 14 | 0, 4, 20 |
+| Roman Civil Wars: ToTEngine | `original-units-1` |  | 1-24 | 0 | Parthians | 7 | 10 | 8 to 14 | 0, 1, 23 |
+| Roman Civil Wars: ToTEngine | `original-units-1` |  | 1-24 | 0 | Spanish Legions | 4 | 0 | 0 to 4 | 0, 0, 24 |
+| Roman Civil Wars: ToTEngine | `original-units-1` |  | 1-24 | 0 | Cisalpine Legions | 2 | 2 | 1 to 4 | 0, 0, 24 |
+| Roman Civil Wars: OpenCiv2 lab | `mge-ai` | | 1-24 |  | not played yet | | | | |
