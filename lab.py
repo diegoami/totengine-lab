@@ -3,6 +3,7 @@
 
     python3 lab.py tables            writes VICTORIES.md, results/*/README.md and the index in README.md from the raw games
     python3 lab.py check             says whether they are what the raw games give (nothing is written)
+    python3 lab.py commits CHECKOUT  says which commits named in these pages no checkout has (several, separated by commas)
     python3 lab.py plan NAME         the arena's commands of an experiment, arm by arm
     python3 lab.py run NAME ENGINE   plays them with a checkout of the engine, into work/NAME (needs your own game files)
 
@@ -17,6 +18,7 @@ import itertools
 import json
 import os
 import random
+import re
 import statistics
 import subprocess
 import sys
@@ -173,14 +175,14 @@ def program(name, exp):
     """The page's tables of a player program: its games beside those of a seat that only ends its turns."""
     p = exp["player"]
     out = ["## Games", "", f"The {p['side']} against {p['against']}. Points are those of the {p['deciding']}, whose objectives decide: the fewer the better.", "",
-           "| Who plays | Seeds | Games | Won | Decisive | Lost | Points of the " + p["deciding"] + ", median | Seeds lost |", "| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |"]
+           "| Who plays | Against | Seeds | Games | Won | Decisive | Lost | Points of the " + p["deciding"] + ", median | Seeds lost |", "| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |"]
     total = 0
     for sets in ("judged", "idle"):
         for part, games in played(name, exp, sets):
             total += len(games)
             won = [g for g in games.values() if g["won"]]
             lost = [str(s) for s, g in games.items() if not g["won"]]
-            out.append(f"| {part['name']} | {part['seeds']} | {len(games)} | {len(won)} | {sum(g['verdict'] == 'Decisive Victory' for g in won)} | {len(lost)} | "
+            out.append(f"| {part['name']} | {part['play']} | {part['seeds']} | {len(games)} | {len(won)} | {sum(g['verdict'] == 'Decisive Victory' for g in won)} | {len(lost)} | "
                        f"{number(statistics.median(g['deciding'] for g in games.values()))} | {'all' if len(lost) == len(games) else ', '.join(lost)} |")
     return [*out, ""], total
 
@@ -192,17 +194,21 @@ def programs(exps):
         if "player" not in exp:
             continue
         p = exp["player"]
-        won = "; ".join(f"{sum(g['won'] for g in games.values())} of {len(games)} (seeds {part['seeds']})" for part, games in played(name, exp, "judged"))
+        sets = {}
+        for part, games in played(name, exp, "judged"):
+            sets.setdefault(part["play"], []).append(f"{sum(g['won'] for g in games.values())} of {len(games)} (seeds {part['seeds']})")
+        won = "; ".join(f"{play}: {', '.join(won)}" for play, won in sets.items())
         idle = [g for _, games in played(name, exp, "idle") for g in games.values()]
-        game = {s: g for _, games in played(name, exp, "judged") for s, g in games.items()}[p["show"]]
+        game = {s: g for part, games in played(name, exp, "judged") if part["play"] == p["current"] for s, g in games.items()}[p["show"]]
         out.append(f"| {p['age']} | {p['scenario']} | {p['side']} | [{p['strategy_name']}]({p['strategy']}) | {p['application']} | {p['against']} | {won} | {sum(g['won'] for g in idle)} of {len(idle)} | "
                    f"{game['verdict'].lower()} | {p['show']} | [`{p['commit'][:8]}`]({SOURCES[p['application']]}/commit/{p['commit']}) | `{p['command']}` | [experiment](results/{name}/README.md) |")
     return ["## Won by a plan", "", "A **player program with a strategy** plays one side, straight through and with nothing taken back; the computer plays the others. The strategy is written down, and was found by playing. "
             "*Seat that only ends its turns*: how often the side wins when nobody plays it.", "",
-            "| Age | Scenario | Side played | Strategy | Application | Against | Won | Seat that only ends its turns | Verdict | Seed | Commit | Show it again | Games |",
+            "| Age | Scenario | Side played | Strategy | Application | Against | Won | Seat that only ends its turns | Verdict | Seed | Commit | Watch it | Games |",
             "| --- | --- | --- | --- | --- | --- | --- | ---: | --- | ---: | --- | --- | --- |", *out, "",
-            "**Show it again** gives the orders of the game named by the seed once more; it must end on the same board, and prints the result. It needs a checkout of the commit, your own Test of Time with the scenario in its folder, and once:", "",
-            "```bash", "export CIVTOT_HOME=/path/to/CIVTOT", "cargo build --release -p totui --example seat", "```", ""]
+            "**Watch it** opens the recorded game of that seed in the browser, on the map; for a window of its own put `--features desktop --bin totdesktop` in place of `--bin totplay`. The keys 1 to 4 set the speed, and 1 shows the most. "
+            "At the end it says whether the board is the recorded one. It needs a checkout of the commit, your own Test of Time with the scenario in its folder, and:", "",
+            "```bash", "export CIVTOT_HOME=/path/to/CIVTOT", "```", ""]
 
 
 def tables(name, exp):
@@ -402,9 +408,19 @@ def run(name, engine):
         print(f"{arm['name']}: {same} of {len(now)} games are as kept here", flush=True)
 
 
+def strangers(checkouts):
+    """The commits named in the pages that none of the checkouts has: a name typed wrong, or history that is gone."""
+    named = set()
+    for path in [*ROOT.glob("*.md"), *ROOT.glob("strategies/*.md"), *ROOT.glob("results/*/*.md"), *ROOT.glob("experiments/*.json")]:
+        named |= set(re.findall(r"(?:`|/commit/|/blob/|/tree/|checkout )([0-9a-f]{7,40})\b", path.read_text()))
+    here = lambda name: any(subprocess.run(["git", "-C", c, "cat-file", "-e", f"{name}^{{commit}}"], capture_output=True).returncode == 0 for c in checkouts)
+    # Sixteen digits are the checksum of a board.
+    return sorted(name for name in named if len(name) != 16 and not here(name))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("what", choices=["tables", "check", "plan", "run"])
+    parser.add_argument("what", choices=["tables", "check", "commits", "plan", "run"])
     parser.add_argument("name", nargs="?")
     parser.add_argument("engine", nargs="?")
     args = parser.parse_args()
@@ -417,6 +433,11 @@ def main():
                 stale.append(str(path.relative_to(ROOT)))
         if stale:
             raise SystemExit("not what the raw games give: " + ", ".join(stale))
+        return
+    if args.what == "commits":
+        lost = strangers((args.name or sys.exit("which checkouts?")).split(","))
+        if lost:
+            raise SystemExit("in no checkout: " + ", ".join(lost))
         return
     if args.name not in experiments():
         raise SystemExit("which experiment? " + ", ".join(experiments()))

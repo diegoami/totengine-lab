@@ -56,16 +56,16 @@ class LabTests(unittest.TestCase):
         def line(seed, won):
             return {"seed": seed, "won": won, "verdict": "Decisive Victory" if won else "Marginal Defeat", "deciding": 0 if won else 6}
         kept = {"p": {1: line(1, True), 2: line(2, False)}, "i": {1: line(1, False), 2: line(2, False)}}
-        part = lambda name: {"name": name, "seeds": "1-2", "games": name}
+        part = lambda name: {"play": "now", "name": name, "seeds": "1-2", "games": name}
         exp = {"player": {"judged": [part("p")], "idle": [part("i")], "show": 1, "side": "Ones", "deciding": "Twos", "against": "somebody", "age": "Modern", "scenario": "A Tale",
-                          "strategy": "strategies/a.md", "strategy_name": "First", "application": "ToTEngine", "commit": "c" * 40, "command": "again"}}
+                          "strategy": "strategies/a.md", "strategy_name": "First", "application": "ToTEngine", "commit": "c" * 40, "command": "again", "current": "now"}}
         was, lab.load = lab.load, lambda path: kept[path.name]
         try:
             lines, total = lab.program("x", exp)
             self.assertEqual(total, 4)
-            self.assertIn("| p | 1-2 | 2 | 1 | 1 | 1 | 3 | 2 |", lines)
+            self.assertIn("| p | now | 1-2 | 2 | 1 | 1 | 1 | 3 | 2 |", lines)
             row = next(l for l in lab.programs({"x": exp}) if "A Tale" in l)
-            self.assertIn("| [First](strategies/a.md) | ToTEngine | somebody | 1 of 2 (seeds 1-2) | 0 of 2 | decisive victory | 1 |", row)
+            self.assertIn("| [First](strategies/a.md) | ToTEngine | somebody | now: 1 of 2 (seeds 1-2) | 0 of 2 | decisive victory | 1 |", row)
         finally:
             lab.load = was
 

@@ -10,7 +10,7 @@
 
 **Limits.** One game spreads by about five objectives, so a small effect could have been missed.
 
-**Scenario.** The Fall of Rome, the Byzantines' version. **Engine.** Judged games: the code of commit `0c75a80f`. Tuning: trial states on the way to it, whose games came out the same on it where that was checked. The setting is in the engine up to commit `b8875820` and in no later one. The original's AI of the tuning is that of the bench, `6089c79f`.
+**Scenario.** The Fall of Rome, the Byzantines' version. **Engine.** Judged games: the code of commit `0c75a806`. Tuning: trial states on the way to it, whose games came out the same on it where that was checked. The setting is in the engine up to commit `b8875826` and in no later one. The original's AI of the tuning is that of the bench, `6089c79f`.
 
 ## Comparisons
 
