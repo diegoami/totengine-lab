@@ -4,13 +4,13 @@
 
 **Question.** Who wins which scenario, with which computer players?
 
-**Answer.** Mostly the side whose objectives decide, when it alone has the original's AI among ToTEngine's own. In the 24 scenarios played so far that have such a side it then wins 444 of 576 games, against 114 with the original's AI for all and 113 with ToTEngine's own for all. It is the best line-up in 20 of them and as good as another in two. In War of 1812 ToTEngine's own for all does better, and in Hannibal nobody wins. In Roman Civil Wars, where each side is judged for itself, nobody wins either.
+**Answer.** Mostly the side whose objectives decide, when it alone has the original's AI among ToTEngine's own. In the 25 scenarios searched that have such a side it then wins 468 of 600 games, against 136 with the original's AI for all and 130 with ToTEngine's own for all. It is the best line-up in 21 of them and as good as another in two. In War of 1812 ToTEngine's own for all does better, and in Hannibal nobody wins. In Roman Civil Wars, where each side is judged for itself, nobody wins either.
 
 **What counts as success.** A marginal or decisive victory by the scenario's own thresholds, a major objective counting three points as ToTPP counts it. Fixed before play: 24 seeds a line-up, in the order original's AI for all, ToTEngine's own for all, the side whose objectives decide alone with the original's AI (without such a side each in turn).
 
 **Limits.** The game named for a win is the first seed with the best verdict, not a typical one; the share of wins says how likely it is. Scenarios without objectives cannot be won and are not here.
 
-**Scenario.** Every scenario played so far that sets objectives: those installed with the two editions, and of the Scenario League. **Engine.** The games were played on several commits between engine pull requests 902 and 907, and some seeds of each line-up again after every change of play. Every game that [the victories](../../VICTORIES.md) name was played again on `bb421aa1` and is the same there; another game of a line-up may not be.
+**Scenario.** The scenarios searched that set objectives: those installed with the two editions, and of the Scenario League. **Engine.** The games were played on several commits between engine pull requests 902 and 909, and some seeds of each line-up again after every change of play. Every game that [the victories](../../VICTORIES.md) name was played again on `32284e61` and is the same there; another game of a line-up may not be.
 
 ## Arms
 
@@ -127,6 +127,9 @@
 | The Age of Napoleon: the original's AI for all | `original-units-1` |  | 1-24 | 0 | French | 11 | 12 | 10 to 17 | 0, 3, 21 |
 | The Age of Napoleon: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | French | 11 | 19 | 6 to 32 | 2, 18, 4 |
 | The Age of Napoleon: the original's for the French, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | French | 11 | 34.5 | 27 to 39 | 24, 0, 0 |
+| Bonaparte II: the original's AI for all | `original-units-1` |  | 1-24 | 0 | French | 36 | 55.5 | 45 to 69 | 22, 2, 0 |
+| Bonaparte II: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | French | 36 | 53 | 40 to 60 | 17, 7, 0 |
+| Bonaparte II: the original's for the French, ToTEngine's own for the others | `builtin-1,3=original-units-1` |  | 1-24 | 0 | French | 36 | 82 | 74 to 95 | 24, 0, 0 |
 | War of 1812: the original's AI for all | `original-units-1` |  | 1-24 | 0 | Americans | 20 | 0 | 0 to 28 | 4, 0, 20 |
 | War of 1812: ToTEngine's own for all | `builtin-1` |  | 1-24 | 0 | Americans | 20 | 25 | 20 to 28 | 15, 8, 1 |
 | War of 1812: the original's for the Americans, ToTEngine's own for the others | `builtin-1,5=original-units-1` |  | 1-24 | 0 | Americans | 20 | 0 | 0 to 28 | 7, 0, 17 |
@@ -156,6 +159,6 @@
 
 [The victories](../../VICTORIES.md) name a game and its command for each. The engine has [a guide by age](https://github.com/diegoami/totengine/blob/main/docs/scenario-guide.md) with a section a scenario.
 
-## Still to be played
+## Not played enough to say
 
-The Rise of Rome; The Fall of Great Kesh; The Conquest of Britain; The Mongol Horde; The Habsburg Bid for Mastery; Bonaparte II; Blood and Iron; The Great Game, Russia and England in Central Asia; East Wind, Rain; World War One; Total War; The Alien Invasion; Iron Curtain; Atolon; Zeus; Hidden.
+The Rise of Rome; The Fall of Great Kesh; The Conquest of Britain; The Mongol Horde; The Habsburg Bid for Mastery; Blood and Iron; The Great Game, Russia and England in Central Asia; East Wind, Rain; World War One; Total War; The Alien Invasion; Iron Curtain; Atolon; Zeus; Hidden.

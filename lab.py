@@ -218,6 +218,18 @@ def seat(lineup, civ):
     return mine, others, {int(c): player for c, player in odd.items()}
 
 
+def who(arm, civ):
+    """The columns "in the winner's seat" and "in the others". A player program is a scripted player with a strategy of its
+    own in one seat, which the arm names: {"civ": 1, "name": "...", "strategy": "strategies/NAME.md"}."""
+    mine, others, odd = seat(arm["lineup"], civ)
+    program = arm.get("program")
+    told = f"a player program, with a strategy: [{program['name']}]({program['strategy']})" if program else ""
+    rest = PLAYERS[others] + "".join(f"; {arm['names'][str(c)]}: {PLAYERS[p]}" for c, p in odd.items() if not (program and c == program["civ"]))
+    if program and civ != program["civ"]:
+        rest += f"; {arm['names'][str(program['civ'])]}: {told}"
+    return told if program and civ == program["civ"] else PLAYERS[mine], rest
+
+
 def victories(exps):
     """One row for the likeliest and one for the closest win of each scenario, application and kind of player in the winner's seat."""
     groups, best, order = {}, {}, {}
@@ -238,7 +250,7 @@ def victories(exps):
                 row = {"arm": arm, "civ": civ, "seed": seed, "rank": ranks[seed], "points": games[seed]["end"][civ], "won": won, "of": len(games),
                        "decisive": sum(r == 0 for r in ranks.values())}
                 if won:
-                    groups[place].setdefault(seat(arm["lineup"], civ)[0], []).append(row)
+                    groups[place].setdefault(who(arm, civ)[0], []).append(row)
                 known = best.get(place)
                 if known is None or (row["rank"], -row["points"]) < (known["rank"], -known["points"]):
                     best[place] = row
@@ -270,8 +282,11 @@ def shown(row):
 
 
 def victory_page(exps):
+    programs = any("program" in arm for exp in exps.values() for arm in exp.get("arms", []) if not arm.get("pending"))
     out = ["# Victories", "", "*Made by `lab.py tables` from the raw games in `results/`.*", "",
-           "Who wins which scenario, with which computer player, in which application.", "",
+           "**These are games of computer players among themselves**: which side comes out ahead, with which AI, in which application. They are not a way to win: nobody plays to a plan here, and a seed only starts the same game again."
+           + ("" if programs else " Where a *player program, with a strategy*, wins a scenario, its row will link the strategy; there is none yet."), *(
+               ["", "**Rows of a *player program, with a strategy***, are another matter: there one seat follows a plan, and the row links it."] if programs else []), "",
            "- **Two rows a kind of player**: the *likeliest* win is the line-up in which that player wins most often; the *closest* the one whose share of wins is nearest to one half. *Only* means there is no second.",
            "- **Won** counts all games of the line-up. The verdict and the points are those of the one game that the seed and the command show: a decisive victory if there is one, else a marginal one, the first seed of that kind.",
            "- **A seed belongs to its application.** The same number starts another game elsewhere, so two applications can be compared by how often a side wins, never game by game.",
@@ -283,14 +298,13 @@ def victory_page(exps):
     rows, none = victories(exps)
     for (age, _, scenario, application), kind, row in rows:
         arm, civ = row["arm"], row["civ"]
-        mine, others, odd = seat(arm["lineup"], civ)
-        rest = PLAYERS[others] + "".join(f"; {arm['names'][str(c)]}: {PLAYERS[p]}" for c, p in odd.items())
-        out.append(f"| {AGES[age]} | {scenario} | {application} | {PLAYERS[mine]} | {rest} | {arm['names'][str(civ)]} | {kind} | {VERDICTS[row['rank']]} | {row['points']} | "
+        mine, rest = who(arm, civ)
+        out.append(f"| {AGES[age]} | {scenario} | {application} | {mine} | {rest} | {arm['names'][str(civ)]} | {kind} | {VERDICTS[row['rank']]} | {row['points']} | "
                    f"{row['won']} of {row['of']} | {row['seed']} | [`{arm['commit'][:8]}`]({SOURCES[application]}/commit/{arm['commit']}) | `{shown(row)}` |")
     if none:
         out += ["", "## No victory yet", "", "| Age | Scenario | Application | The best game | Verdict | Points | Seed | Command |", "| --- | --- | --- | --- | --- | ---: | ---: | --- |"]
         for (age, _, scenario, application), row in none:
-            out.append(f"| {AGES[age]} | {scenario} | {application} | {row['arm']['names'][str(row['civ'])]}, {PLAYERS[seat(row['arm']['lineup'], row['civ'])[0]]} | {VERDICTS[row['rank']]} | {row['points']} | {row['seed']} | `{shown(row)}` |")
+            out.append(f"| {AGES[age]} | {scenario} | {application} | {row['arm']['names'][str(row['civ'])]}, {who(row['arm'], row['civ'])[0]} | {VERDICTS[row['rank']]} | {row['points']} | {row['seed']} | `{shown(row)}` |")
     return "\n".join(out) + "\n"
 
 
