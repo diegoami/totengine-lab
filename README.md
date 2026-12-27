@@ -62,3 +62,7 @@ python3 lab.py run 05-targets-huns ../totengine   # plays them into work/ and co
 4. Results stay. An experiment that came out badly, or was wrong, keeps its place and says so.
 
 **Never in here:** files, pictures or texts of a game, saves, or anything made from them. Names and numbers only.
+
+## Licence
+
+MIT, the same as ToTEngine: see [LICENSE](LICENSE).
