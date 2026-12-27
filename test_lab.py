@@ -81,10 +81,11 @@ class LabTests(unittest.TestCase):
 
     def test_nothing_but_numbers_in_the_raw_games(self):
         known = {"lineup", "seed", "protagonist", "rounds", "deadline", "start", "start_cities", "end", "end_cities", "verdict", "last_living", "way", "gaps", "seconds"}
+        openciv2 = known - {"last_living", "way"} | {"application", "commit", "ai", "scenario", "names", "limits", "difficulty", "rules_left_out"}
         player = {"seed", "verdict", "won", "own", "deciding", "total", "turn", "reason", "board", "seconds"}
         for path in (lab.ROOT / "results").rglob("*.jsonl"):
             for g in lab.load(path).values():
-                self.assertIn(set(g), (known, player), path)
+                self.assertIn(set(g), (known, player, openciv2), path)
 
 
 if __name__ == "__main__":
