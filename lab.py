@@ -340,7 +340,7 @@ def victory_page(exps):
            *([f"- **Played on commit `{old[0][:8]}`.** Computer play changes after it: on a newer version of ToTEngine the same seed plays another game. To see the games of this table, `git checkout {old[0][:8]}` first."] if old else []),
            "- **A seed belongs to its application.** The same number starts another game elsewhere, so two applications can be compared by how often a side wins, never game by game.",
            "- **Points** are the scenario's objectives, a major one three. Verdicts go by the scenario's own thresholds; who alone is left before the last turn has won decisively.",
-           "- **To watch one** in ToTEngine you need your own Test of Time: [once and every time](https://github.com/diegoami/totengine/issues/905), [where each scenario comes from](https://github.com/diegoami/totengine/blob/main/docs/scenarios.md).",
+           "- **To watch one** in ToTEngine you need your own Test of Time: [once and every time](https://github.com/diegoami/totengine/issues/905), [where each scenario comes from](https://github.com/diegoami/totengine/blob/main/docs/scenarios.md). In the OpenCiv2 lab: [its recorded games](https://github.com/diegoami/openciv2_lab/tree/claude/tot-support/docs/tot-games), by the commit named here.",
            "",
            "| Age | Scenario | Application | AI in the winner's seat | AI in the others | Winner | Win | Verdict | Points | Won | Seed | Commit | Command |",
            "| --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- | --- |"]
