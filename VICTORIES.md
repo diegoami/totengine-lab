@@ -17,7 +17,7 @@ A **player program with a strategy** plays one side, straight through and with n
 | --- | --- | --- | --- | --- | --- | --- | ---: | --- | ---: | --- | --- | --- |
 | Modern | The Falklands War | British | [Take the three towns at once](strategies/falklands-british.md) | ToTEngine | the original's AI, ported | 24 of 24 (seeds 1001-1024); 23 of 24 (seeds 7001-7024) | 0 of 48 | decisive victory | 1001 | [`bd7fcffe`](https://github.com/diegoami/totengine/commit/bd7fcffe4271bd233530940f4177338e8581d593) | `python3 tools/player/seat.py replay docs/play/falklands/program-seed1001.orders` | [experiment](results/10-falklands-british/README.md) |
 
-**Show it again** gives the orders of the game named by the seed once more; it must end on the same board, and prints the result. It needs a checkout of the commit (not on the main branch yet: `git fetch origin claude/play-to-win` first), your own Test of Time with the scenario in its folder, and once:
+**Show it again** gives the orders of the game named by the seed once more; it must end on the same board, and prints the result. It needs a checkout of the commit, your own Test of Time with the scenario in its folder, and once:
 
 ```bash
 export CIVTOT_HOME=/path/to/CIVTOT
@@ -30,6 +30,7 @@ Which side comes out ahead, with which AI, in which application. Nobody plays to
 
 - **Two rows a kind of player**: the *likeliest* win is the line-up in which that player wins most often; the *closest* the one whose share of wins is nearest to one half. *Only* means there is no second.
 - **Won** counts all games of the line-up. The verdict and the points are those of the one game that the seed and the command show: a decisive victory if there is one, else a marginal one, the first seed of that kind.
+- **Played on commit `32284e61`.** Computer play changes after it: on a newer version of ToTEngine the same seed plays another game. To see the games of this table, `git checkout 32284e61` first.
 - **A seed belongs to its application.** The same number starts another game elsewhere, so two applications can be compared by how often a side wins, never game by game.
 - **Points** are the scenario's objectives, a major one three. Verdicts go by the scenario's own thresholds; who alone is left before the last turn has won decisively.
 - **To watch one** in ToTEngine you need your own Test of Time: [once and every time](https://github.com/diegoami/totengine/issues/905), [where each scenario comes from](https://github.com/diegoami/totengine/blob/main/docs/scenarios.md).

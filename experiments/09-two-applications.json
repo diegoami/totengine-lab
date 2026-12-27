@@ -3,9 +3,9 @@
  "question": "Do the same sides come out ahead when a scenario is played by the original's AI ported to ToTEngine and by Multiplayer Gold's own AI in the OpenCiv2 lab?",
  "answer": "Not played yet.",
  "short": "Not played yet.",
- "success": "Fixed before a game of the other application was seen; ToTEngine's own games were known. Four scenarios, seeds 1 to 24 in each application, one computer player in all seats. Ten sides are compared, those whose objectives decide: a side differs if chance alone is under 0.005 (0.05 shared among ten), else no difference is shown, which is not the same as none.",
+ "success": "Fixed before a game of the other application was seen by those who count here; ToTEngine's own games were known. Roman Civil Wars was added on 2026-12-27, also before, and the measure made stricter for it. (That project's own notes had reported seeds 1 and 7 of some of these scenarios by then; they were not read for this.) Five scenarios, seeds 1 to 24 in each application, one computer player in all seats. Seventeen sides are compared, those whose objectives decide: a side differs if chance alone is under 0.003 (0.05 shared among seventeen), else no difference is shown, which is not the same as none.",
  "limits": "Two things differ at once, the application and its rules on the one side and the AI on the other: ToTEngine plays by Test of Time's rules with the AI of Test of Time, the OpenCiv2 lab reads the same files into Multiplayer Gold's game. A difference does not say which of the two made it. Seeds have nothing in common between applications.",
- "scenario": "The Fall of Rome (`FallRome/ROMFALL.scn`), Bronze Age 1200 BC, Constantine, Hannibal",
+ "scenario": "The Fall of Rome (`FallRome/ROMFALL.scn`), Bronze Age 1200 BC, Constantine, Hannibal, Roman Civil Wars",
  "engine": "ToTEngine as in [the wins](../07-wins/README.md); the OpenCiv2 lab: to come",
  "engine_short": "to come",
  "civs": {},
@@ -195,6 +195,63 @@
    "commit": "0000000000000000000000000000000000000000",
    "command": "to come",
    "pending": true
+  },
+  {
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
+   "names": {
+    "1": "Roman Senate",
+    "2": "Syrian Legions",
+    "3": "Gauls",
+    "4": "Egyptians",
+    "5": "Parthians",
+    "6": "Spanish Legions",
+    "7": "Cisalpine Legions"
+   },
+   "name": "Roman Civil Wars: ToTEngine",
+   "games": "../07-wins/scenario_roman-civil-wars_romcivwars.original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "title": "Roman Civil Wars"
+  },
+  {
+   "name": "Roman Civil Wars: OpenCiv2 lab",
+   "title": "Roman Civil Wars",
+   "scenario": "Roman Civil Wars",
+   "age": "Ancient",
+   "application": "OpenCiv2 lab",
+   "lineup": "mge-ai",
+   "seeds": "1-24",
+   "games": "roman-civil-wars.openciv2.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "names": {
+    "1": "Roman Senate",
+    "2": "Syrian Legions",
+    "3": "Gauls",
+    "4": "Egyptians",
+    "5": "Parthians",
+    "6": "Spanish Legions",
+    "7": "Cisalpine Legions"
+   },
+   "commit": "0000000000000000000000000000000000000000",
+   "command": "to come",
+   "pending": true
   }
  ],
  "apart": [
@@ -230,6 +287,19 @@
    "other": "Hannibal: OpenCiv2 lab",
    "civs": [
     6
+   ]
+  },
+  {
+   "one": "Roman Civil Wars: ToTEngine",
+   "other": "Roman Civil Wars: OpenCiv2 lab",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
    ]
   }
  ]
