@@ -8,7 +8,7 @@
 
 **What counts as success.** A marginal or decisive victory by the scenario's own thresholds, a major objective counting three points as ToTPP counts it. Fixed before play: 24 seeds a line-up, in the order original's AI for all, ToTEngine's own for all, the side whose objectives decide alone with the original's AI (without such a side each in turn).
 
-**Limits.** The game named for a win is the first seed with the best verdict, not a typical one; the share of wins says how likely it is. Scenarios without objectives cannot be won and are not here. Computer play changes after this commit, so a newer version of the engine gives other games for the same seeds.
+**Limits.** The game named for a win is the first seed with the best verdict, not a typical one; the share of wins says how likely it is. Scenarios without objectives cannot be won and are not here. Computer play changes after this commit, so a newer version of the engine gives other games for the same seeds. In the Fall of Rome (all its versions), the Bronze Age, Constantine and Hannibal the scenario's author also asks for rules of the community patch ToTPP (`@COSMIC2`: no stack kills, citizens lost by attacks, movement multipliers and others). ToTEngine plays by the original's rules and does not follow these yet.
 
 **Scenario.** The scenarios searched that set objectives: those installed with the two editions, and of the Scenario League. **Engine.** The games were played on several commits between engine pull requests 902 and 909, and some seeds of each line-up again after every change of play. Every game that [the victories](../../VICTORIES.md) name was played again on `32284e61` and is the same there; another game of a line-up may not be.
 

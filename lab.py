@@ -332,6 +332,11 @@ def shown(row):
     return f"cargo run --release -p totui --bin totplay -- {file} --seed={row['seed']} --bots={arm['lineup']} --follow={row['civ']}"
 
 
+def asks(arm):
+    """The mark of a scenario that asks for rules its application does not follow."""
+    return " †" if arm.get("totpp") else ""
+
+
 def victory_page(exps):
     plans = programs(exps)
     # An experiment says so until its games are played again on newer play.
@@ -344,6 +349,8 @@ def victory_page(exps):
            "- **Two rows a kind of player**: the *likeliest* win is the line-up in which that player wins most often; the *closest* the one whose share of wins is nearest to one half. *Only* means there is no second.",
            "- **Won** counts all games of the line-up. The verdict and the points are those of the one game that the seed and the command show: a decisive victory if there is one, else a marginal one, the first seed of that kind.",
            *([f"- **Played on commit `{old[0][:8]}`.** Computer play changes after it: on a newer version of ToTEngine the same seed plays another game. To see the games of this table, `git checkout {old[0][:8]}` first."] if old else []),
+           *(["- **†** Played by the original's rules. The scenario's author also asks for rules of the community patch ToTPP (`@COSMIC2`: no stack kills and others), which ToTEngine does not follow yet."]
+             if any(arm.get("totpp") for exp in exps.values() for arm in exp.get("arms", [])) else []),
            "- **A seed belongs to its application.** The same number starts another game elsewhere, so two applications can be compared by how often a side wins, never game by game.",
            "- **Points** are the scenario's objectives, a major one three. Verdicts go by the scenario's own thresholds; who alone is left before the last turn has won decisively.",
            "- **To watch one** in ToTEngine you need your own Test of Time: [once and every time](https://github.com/diegoami/totengine/issues/905), [where each scenario comes from](https://github.com/diegoami/totengine/blob/main/docs/scenarios.md). In the OpenCiv2 lab: [its recorded games](https://github.com/diegoami/openciv2_lab/tree/claude/tot-support/docs/tot-games), by the commit named here.",
@@ -354,12 +361,12 @@ def victory_page(exps):
     for (age, _, scenario, application), kind, row in rows:
         arm, civ = row["arm"], row["civ"]
         mine, rest = who(arm, civ)
-        out.append(f"| {AGES[age]} | {scenario} | {application} | {mine} | {rest} | {arm['names'][str(civ)]} | {kind} | {VERDICTS[row['rank']]} | {row['points']} | "
+        out.append(f"| {AGES[age]} | {scenario}{asks(arm)} | {application} | {mine} | {rest} | {arm['names'][str(civ)]} | {kind} | {VERDICTS[row['rank']]} | {row['points']} | "
                    f"{row['won']} of {row['of']} | {row['seed']} | [`{arm['commit'][:8]}`]({SOURCES[application]}/commit/{arm['commit']}) | `{shown(row)}` |")
     if none:
         out += ["", "### No victory", "", "| Age | Scenario | Application | The best game | Verdict | Points | Seed | Command |", "| --- | --- | --- | --- | --- | ---: | ---: | --- |"]
         for (age, _, scenario, application), row in none:
-            out.append(f"| {AGES[age]} | {scenario} | {application} | {row['arm']['names'][str(row['civ'])]}, {who(row['arm'], row['civ'])[0]} | {VERDICTS[row['rank']]} | {row['points']} | {row['seed']} | `{shown(row)}` |")
+            out.append(f"| {AGES[age]} | {scenario}{asks(row['arm'])} | {application} | {row['arm']['names'][str(row['civ'])]}, {who(row['arm'], row['civ'])[0]} | {VERDICTS[row['rank']]} | {row['points']} | {row['seed']} | `{shown(row)}` |")
     return "\n".join(out) + "\n"
 
 
