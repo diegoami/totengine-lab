@@ -14,14 +14,14 @@ Most games are ToTEngine's. Five scenarios were played in a second application t
 | --- | --- | ---: | --- |
 | [Which computer player is stronger in five scenarios, the original's AI or ToTEngine's own?](results/01-bench/README.md) | The original's: alone among ours it does better in all 14 seats asked. | 600 | `6089c79f` |
 | [Do the Visigoths do better with a warlike leader's traits (1, 1, 0) in place of the peaceful ones the file leaves them (0, 0, 0)?](results/02-temper/README.md) | No difference shown. | 24 | `98ca3582` |
-| [Does West Rome hold more objectives when its objective cities keep a garrison?](results/03-hold-west-rome/README.md) | No: +5.4 on 24 seeds became +0.6 on 60 fresh ones. | 468 | `0c75a80f` |
-| [Does Byzantium hold more objectives when its objective cities keep a garrison?](results/04-hold-byzantium/README.md) | No difference shown. | 180 | `0c75a80f` |
+| [Does West Rome hold more objectives when its objective cities keep a garrison?](results/03-hold-west-rome/README.md) | No: +5.4 on 24 seeds became +0.6 on 60 fresh ones. | 468 | `0c75a806` |
+| [Does Byzantium hold more objectives when its objective cities keep a garrison?](results/04-hold-byzantium/README.md) | No difference shown. | 180 | `0c75a806` |
 | [Do the Huns take more objectives when their armies are drawn to the nearest objective cities of their enemies?](results/05-targets-huns/README.md) | No: 0.0 and -0.2 on unseen seeds, though all eight forms looked better in tuning. | 276 | `e8bea618` |
 | [Can a scripted player in the person's seat win the Fall of Rome as West Rome?](results/06-scripted-west-rome/README.md) | Once in 24 games against our own AI, never in 120 against the original's. | 866 | `6089c79f` |
 | [Who wins which scenario, with which computer players?](results/07-wins/README.md) | Mostly the side that alone has the original's AI; every win with its command. | 2448 | `32284e61` |
 | [Which scenarios play in ToTEngine, by age?](results/08-scenarios-by-age/README.md) | Nearly all installed ones of both editions, and those of the Scenario League that have one map. | each once with each AI | several, in the tables |
 | [Do the same sides come out ahead when a scenario is played by the original's AI ported to ToTEngine and by Multiplayer Gold's own AI in the OpenCiv2 lab?](results/09-two-applications/README.md) | Mostly yes: 13 of 17 sides show no difference; the four that do are all in the Roman Civil Wars. | 240 | `6342e1e5` and `46c94e25` |
-| [Can a program that follows a written plan win the Falklands War as the British against the original's AI?](results/10-falklands-british/README.md) | Yes: 47 of 48 games on fresh seeds; a seat that only ends its turns loses all 48. | 96 | `bd7fcffe` |
+| [Can a program that follows a written plan win the Falklands War as the British against the original's AI?](results/10-falklands-british/README.md) | Yes: 94 of 96 games, against the original's AI before and after it was corrected; a seat that only ends its turns loses all 96. | 192 | `8841f767` |
 
 <!-- /index -->
 

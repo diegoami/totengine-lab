@@ -6,8 +6,8 @@
  "success": "Fixed before the judged games: the best form of the tuning and the plan's own form, on seeds 101 to 124, against the original's AI on the same seeds; a setting without a gain there is taken out.",
  "limits": "One game spreads by about five objectives, so a small effect could have been missed.",
  "scenario": "The Fall of Rome, the Byzantines' version",
- "engine": "Judged games: the code of commit `0c75a80f`. Tuning: trial states on the way to it, whose games came out the same on it where that was checked. The setting is in the engine up to commit `b8875820` and in no later one. The original's AI of the tuning is that of the bench, `6089c79f`.",
- "engine_short": "`0c75a80f`",
+ "engine": "Judged games: the code of commit `0c75a806`. Tuning: trial states on the way to it, whose games came out the same on it where that was checked. The setting is in the engine up to commit `b8875826` and in no later one. The original's AI of the tuning is that of the bench, `6089c79f`.",
+ "engine_short": "`0c75a806`",
  "file": "FallRome/SCN/ROMFALL_ERE.scn",
  "civs": {
   "1": "West Romans",
