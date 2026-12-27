@@ -1,13 +1,13 @@
 {
  "title": "The same scenario in two applications",
  "question": "Do the same sides come out ahead when a scenario is played by the original's AI ported to ToTEngine and by Multiplayer Gold's own AI in the OpenCiv2 lab?",
- "answer": "In four of the five scenarios no side comes out measurably different: West Rome loses most of its games in both applications, the Western Dyarchy wins most of its games in both, Carthage never wins, and in the Bronze Age nobody does. In the Roman Civil Wars four of the seven sides differ, by one to two objectives each: with Multiplayer Gold's AI the Roman Senate and the Parthians hold more, the Syrian and the Cisalpine Legions fewer, and nobody wins in either.",
- "short": "Mostly yes: 13 of 17 sides show no difference; the four that do are all in the Roman Civil Wars.",
- "success": "Fixed before a game of the other application was seen by those who count here; ToTEngine's own games were known. Roman Civil Wars was added on 2026-12-27, also before, and the measure made stricter for it. (That project's own notes had reported seeds 1 and 7 of some of these scenarios by then; they were not read for this.) Five scenarios, seeds 1 to 24 in each application, one computer player in all seats. Seventeen sides are compared, those whose objectives decide: a side differs if chance alone is under 0.003 (0.05 shared among seventeen), else no difference is shown, which is not the same as none.",
- "limits": "Two things differ at once, the application and its rules on the one side and the AI on the other: ToTEngine plays by Test of Time's rules with the AI of Test of Time, the OpenCiv2 lab reads the same files into Multiplayer Gold's game. A difference does not say which of the two made it. Seeds have nothing in common between applications. The four sides that differ are of one scenario, where one side's gain is another's loss, so they are less than four separate findings. The Fall of Rome, the Bronze Age, Constantine and Hannibal ask for rules of the community patch ToTPP (`@COSMIC2`: no stack kills, citizens lost by attacks, movement multipliers and others). The OpenCiv2 lab follows several of these rows (what it leaves out stands in each raw line, `rules_left_out`), ToTEngine none, so a difference in these four may come from there, and one may be hidden by it. The Roman Civil Wars, where the sides differ, ask for none of them. At the commit played here the OpenCiv2 lab also counted the citizens lost by attacks wrongly in the Fall of Rome, the Bronze Age and Constantine; its games of these are being played again, and what is said of them holds for these games only. Where one side's objectives decide, only that side is counted, for the others' verdicts merely mirror it. Where no difference is shown the interval says how large one could still be: for West Rome about five objectives either way.",
+ "answer": "In three of the five scenarios no side comes out measurably different: West Rome loses most of its games in both applications, the Western Dyarchy wins 22 of 24 in both, and Carthage never wins. Five sides differ, four of the seven in the Roman Civil Wars and the Greeks in the Bronze Age, by one to two objectives each, and in those two scenarios nobody wins in either application.",
+ "short": "Mostly yes: 12 of 17 sides show no difference; four of the five that do are in the Roman Civil Wars.",
+ "success": "Fixed before a game of the other application was seen by those who count here; ToTEngine's own games were known. Roman Civil Wars was added on 2026-12-27, also before, and the measure made stricter for it. (That project's own notes had reported seeds 1 and 7 of some of these scenarios by then; they were not read for this.) Five scenarios, seeds 1 to 24 in each application, one computer player in all seats. Seventeen sides are compared, those whose objectives decide: a side differs if chance alone is under 0.003 (0.05 shared among seventeen), else no difference is shown, which is not the same as none. The OpenCiv2 lab's second set of games is judged by the same measure.",
+ "limits": "Two things differ at once, the application and its rules on the one side and the AI on the other: ToTEngine plays by Test of Time's rules with the AI of Test of Time, the OpenCiv2 lab reads the same files into Multiplayer Gold's game. A difference does not say which of the two made it. Seeds have nothing in common between applications. Four of the sides that differ are of one scenario, where one side's gain is another's loss, so they are less than four separate findings. The Fall of Rome, the Bronze Age, Constantine and Hannibal ask for rules of the community patch ToTPP (`@COSMIC2`: no stack kills, citizens lost by attacks, movement multipliers and others). The OpenCiv2 lab follows them, ToTEngine none, so a difference in these four may come from there, the Greeks' above all, and one may be hidden by it. The Roman Civil Wars ask for none of them. The OpenCiv2 lab had first played four of the scenarios with a wrong reading of the citizens lost; those games are kept in `first/`, counted no more, and with them only the four sides of the Roman Civil Wars differed. Where one side's objectives decide, only that side is counted, for the others' verdicts merely mirror it. Where no difference is shown the interval says how large one could still be: for West Rome about six objectives one way and three the other.",
  "scenario": "The Fall of Rome (`FallRome/ROMFALL.scn`), Bronze Age 1200 BC, Constantine, Hannibal, Roman Civil Wars",
- "engine": "ToTEngine commit `6342e1e5`, with the original's AI as it has been since engine pull request 912, played for this comparison. [OpenCiv2 lab](https://github.com/diegoami/openciv2_lab/tree/claude/tot-support/docs/tot-games) commit `46c94e25`, played by that project",
- "engine_short": "`6342e1e5` and `46c94e25`",
+ "engine": "ToTEngine commit `6342e1e5`, with the original's AI as it has been since engine pull request 912, played for this comparison. [OpenCiv2 lab](https://github.com/diegoami/openciv2_lab/tree/claude/tot-support/docs/tot-games) commit `4fa35f70`, played by that project",
+ "engine_short": "`6342e1e5` and `4fa35f70`",
  "civs": {},
  "arms": [
   {
@@ -51,7 +51,7 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "46c94e25b244842d34ba8b90494b4659904290ab",
+   "commit": "4fa35f70ddeffc6fc55b8798e4e98a34b82ffb82",
    "command": "tools/tot/play.sh --seed {seed} FallRome/ROMFALL.scn"
   },
   {
@@ -107,7 +107,7 @@
     "6": "Greeks",
     "7": "Minor Powers"
    },
-   "commit": "46c94e25b244842d34ba8b90494b4659904290ab",
+   "commit": "4fa35f70ddeffc6fc55b8798e4e98a34b82ffb82",
    "command": "tools/tot/play.sh --seed {seed} ToT_AE-1200BC/ae-1200b.scn"
   },
   {
@@ -151,7 +151,7 @@
     "6": "Armenians",
     "7": "Huns"
    },
-   "commit": "46c94e25b244842d34ba8b90494b4659904290ab",
+   "commit": "4fa35f70ddeffc6fc55b8798e4e98a34b82ffb82",
    "command": "tools/tot/play.sh --seed {seed} ToT_Constantine/Const.scn"
   },
   {
@@ -189,7 +189,7 @@
     "5": "Macedonians",
     "6": "Carthaginians"
    },
-   "commit": "46c94e25b244842d34ba8b90494b4659904290ab",
+   "commit": "4fa35f70ddeffc6fc55b8798e4e98a34b82ffb82",
    "command": "tools/tot/play.sh --seed {seed} Hannibal/Hannibal.scn"
   },
   {
@@ -245,7 +245,7 @@
     "6": "Spanish Legions",
     "7": "Cisalpine Legions"
    },
-   "commit": "46c94e25b244842d34ba8b90494b4659904290ab",
+   "commit": "4fa35f70ddeffc6fc55b8798e4e98a34b82ffb82",
    "command": "tools/tot/play.sh --seed {seed} \"Roman Civil Wars/RomCivWars.SCN\""
   }
  ],
@@ -299,6 +299,6 @@
   }
  ],
  "notes": [
-  "The OpenCiv2 lab's lines are kept as that project wrote them ([its own page](https://github.com/diegoami/openciv2_lab/blob/179a2650096106aab2871a38ff9830ed18cf8dce/docs/tot-games/README.md)). Every one of the 240 games reached the scenario's last turn, none is faulty, and both applications count the same objectives for every side at the start."
+  "The OpenCiv2 lab's lines are kept as that project wrote them ([its own page](https://github.com/diegoami/openciv2_lab/blob/3ec633c6c96bd1ac8dd97666290004c3505d61d2/docs/tot-games/README.md)). Every one of the 240 games reached the scenario's last turn, none is faulty, and both applications count the same objectives for every side at the start."
  ]
 }
