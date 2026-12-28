@@ -1,13 +1,13 @@
 {
  "title": "Who wins which scenario?",
  "question": "Who wins which scenario, with which computer players?",
- "answer": "Mostly the side whose objectives decide, when it alone has the original's AI among ToTEngine's own. In the 25 scenarios searched that have such a side it then wins 468 of 600 games, against 136 with the original's AI for all and 130 with ToTEngine's own for all. It is the best line-up in 21 of them and as good as another in two. In War of 1812 ToTEngine's own for all does better, and in Hannibal nobody wins. In Roman Civil Wars, where each side is judged for itself, nobody wins either.",
+ "answer": "Mostly the side whose objectives decide, when it alone has the original's AI among ToTEngine's own. In the 26 scenarios searched that have such a side it then wins 477 of 624 games, against 146 with the original's AI for all and 128 with ToTEngine's own for all. It is the best line-up in 21 of them. In Constantine and Yom Kipur another line-up does as well, in War of 1812 ToTEngine's own for all does better, and in Hannibal and World War One nobody wins. Four scenarios judge each side for itself; in one of them, Roman Civil Wars, nobody wins either.",
  "short": "Mostly the side that alone has the original's AI; every win with its command.",
  "success": "A marginal or decisive victory by the scenario's own thresholds, a major objective counting three points as ToTPP counts it. Fixed before play: 24 seeds a line-up, in the order original's AI for all, ToTEngine's own for all, the side whose objectives decide alone with the original's AI (without such a side each in turn).",
- "limits": "The game named for a win is the first seed with the best verdict, not a typical one; the share of wins says how likely it is. Scenarios without objectives cannot be won and are not here. Computer play changes after this commit, so a newer version of the engine gives other games for the same seeds. In the Fall of Rome (all its versions), the Bronze Age, Constantine and Hannibal the scenario's author also asks for rules of the community patch ToTPP (`@COSMIC2`: no stack kills, citizens lost by attacks, movement multipliers and others). These games were played by the original's rules, before ToTEngine followed any of these.",
+ "limits": "The game named for a win is the first seed with the best verdict, not a typical one; the share of wins says how likely it is. Scenarios without objectives cannot be won and are not here. In the Fall of Rome (all its versions), the Bronze Age, Constantine and Hannibal the scenario's author also asks for rules of the community patch ToTPP (`@COSMIC2`: no stack kills, citizens lost by attacks, movement multipliers and others), and these games follow them. In Hannibal an event of the author ends the game as lost when Hannibal falls: 9 of 24 games with the original's AI for all and 1 of 24 where it plays Carthage alone. Such a game has no verdict of its own and counts as a decisive defeat.",
  "scenario": "The scenarios searched that set objectives: those installed with the two editions, and of the Scenario League",
- "engine": "The games were played on several commits between engine pull requests 902 and 909, and some seeds of each line-up again after every change of play. Every game that [the victories](../../VICTORIES.md) name was played again on `32284e61` and is the same there; another game of a line-up may not be.",
- "engine_short": "`32284e61`",
+ "engine": "Counted on engine commit `4d5b8244`. Hannibal, the Bronze Age, the Crusades and Roman Civil Wars were counted on `a3dc3a50`, because a later correction changes their games; of each line-up of the other 26 scenarios three seeds were played on both commits, 270 games, and all are the same. Every game that [the victories](../../VICTORIES.md) name was played again on `ed19ae1f` and is the same there. The games kept here before were played on `32284e61`, on older rules; they are in this repository's history",
+ "engine_short": "`ed19ae1f`",
  "civs": {},
  "arms": [
   {
@@ -36,8 +36,8 @@
     "6": "Greeks",
     "7": "Minor Powers"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "Bronze Age, Ancient Empires 1200 BC: ToTEngine's own for all",
@@ -65,8 +65,8 @@
     "6": "Greeks",
     "7": "Minor Powers"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Sea Peoples, ToTEngine's own for the others",
@@ -76,144 +76,12 @@
    "seeds": "1-24",
    "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_1=original-units-1.jsonl",
    "civs": [
-    1
-   ],
-   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
-   "names": {
-    "1": "Sea Peoples",
-    "2": "Babylonians",
-    "3": "Hittites",
-    "4": "Assyrians",
-    "5": "Egyptians",
-    "6": "Greeks",
-    "7": "Minor Powers"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
-  },
-  {
-   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Babylonians, ToTEngine's own for the others",
-   "scenario": "Bronze Age, Ancient Empires 1200 BC",
-   "age": "Ancient",
-   "lineup": "builtin-1,2=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_2=original-units-1.jsonl",
-   "civs": [
-    2
-   ],
-   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
-   "names": {
-    "1": "Sea Peoples",
-    "2": "Babylonians",
-    "3": "Hittites",
-    "4": "Assyrians",
-    "5": "Egyptians",
-    "6": "Greeks",
-    "7": "Minor Powers"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
-  },
-  {
-   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Hittites, ToTEngine's own for the others",
-   "scenario": "Bronze Age, Ancient Empires 1200 BC",
-   "age": "Ancient",
-   "lineup": "builtin-1,3=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_3=original-units-1.jsonl",
-   "civs": [
-    3
-   ],
-   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
-   "names": {
-    "1": "Sea Peoples",
-    "2": "Babylonians",
-    "3": "Hittites",
-    "4": "Assyrians",
-    "5": "Egyptians",
-    "6": "Greeks",
-    "7": "Minor Powers"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
-  },
-  {
-   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Assyrians, ToTEngine's own for the others",
-   "scenario": "Bronze Age, Ancient Empires 1200 BC",
-   "age": "Ancient",
-   "lineup": "builtin-1,4=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_4=original-units-1.jsonl",
-   "civs": [
-    4
-   ],
-   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
-   "names": {
-    "1": "Sea Peoples",
-    "2": "Babylonians",
-    "3": "Hittites",
-    "4": "Assyrians",
-    "5": "Egyptians",
-    "6": "Greeks",
-    "7": "Minor Powers"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
-  },
-  {
-   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Egyptians, ToTEngine's own for the others",
-   "scenario": "Bronze Age, Ancient Empires 1200 BC",
-   "age": "Ancient",
-   "lineup": "builtin-1,5=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_5=original-units-1.jsonl",
-   "civs": [
-    5
-   ],
-   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
-   "names": {
-    "1": "Sea Peoples",
-    "2": "Babylonians",
-    "3": "Hittites",
-    "4": "Assyrians",
-    "5": "Egyptians",
-    "6": "Greeks",
-    "7": "Minor Powers"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
-  },
-  {
-   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Greeks, ToTEngine's own for the others",
-   "scenario": "Bronze Age, Ancient Empires 1200 BC",
-   "age": "Ancient",
-   "lineup": "builtin-1,6=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_6=original-units-1.jsonl",
-   "civs": [
-    6
-   ],
-   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
-   "names": {
-    "1": "Sea Peoples",
-    "2": "Babylonians",
-    "3": "Hittites",
-    "4": "Assyrians",
-    "5": "Egyptians",
-    "6": "Greeks",
-    "7": "Minor Powers"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
-  },
-  {
-   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Minor Powers, ToTEngine's own for the others",
-   "scenario": "Bronze Age, Ancient Empires 1200 BC",
-   "age": "Ancient",
-   "lineup": "builtin-1,7=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_7=original-units-1.jsonl",
-   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
     7
    ],
    "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
@@ -226,8 +94,182 @@
     "6": "Greeks",
     "7": "Minor Powers"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Babylonians, ToTEngine's own for the others",
+   "scenario": "Bronze Age, Ancient Empires 1200 BC",
+   "age": "Ancient",
+   "lineup": "builtin-1,2=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_2=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Hittites, ToTEngine's own for the others",
+   "scenario": "Bronze Age, Ancient Empires 1200 BC",
+   "age": "Ancient",
+   "lineup": "builtin-1,3=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_3=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Assyrians, ToTEngine's own for the others",
+   "scenario": "Bronze Age, Ancient Empires 1200 BC",
+   "age": "Ancient",
+   "lineup": "builtin-1,4=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_4=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Egyptians, ToTEngine's own for the others",
+   "scenario": "Bronze Age, Ancient Empires 1200 BC",
+   "age": "Ancient",
+   "lineup": "builtin-1,5=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_5=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Greeks, ToTEngine's own for the others",
+   "scenario": "Bronze Age, Ancient Empires 1200 BC",
+   "age": "Ancient",
+   "lineup": "builtin-1,6=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_6=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC: the original's for the Minor Powers, ToTEngine's own for the others",
+   "scenario": "Bronze Age, Ancient Empires 1200 BC",
+   "age": "Ancient",
+   "lineup": "builtin-1,7=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_tot_ae-1200bc_ae-1200b.builtin-1_7=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "names": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "Alexander the Great: the original's AI for all",
@@ -249,7 +291,7 @@
     "6": "Phoenicians",
     "7": "Thracians and Allies"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Alexander the Great: ToTEngine's own for all",
@@ -271,7 +313,7 @@
     "6": "Phoenicians",
     "7": "Thracians and Allies"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Alexander the Great: the original's for the Macedonian Greeks, ToTEngine's own for the others",
@@ -293,7 +335,259 @@
     "6": "Phoenicians",
     "7": "Thracians and Allies"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Rise of Rome: the original's AI for all",
+   "scenario": "The Rise of Rome",
+   "age": "Ancient",
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_rome_rome.original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ROME/ROME.SCN",
+   "names": {
+    "1": "Romans",
+    "2": "Carthaginians",
+    "3": "Macedonian Greeks",
+    "4": "Ptolemaic Greeks",
+    "5": "Seleucid Greeks",
+    "6": "Ind. Greeks and Allies",
+    "7": "Celts"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Rise of Rome: ToTEngine's own for all",
+   "scenario": "The Rise of Rome",
+   "age": "Ancient",
+   "lineup": "builtin-1",
+   "seeds": "1-24",
+   "games": "scenario_rome_rome.builtin-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ROME/ROME.SCN",
+   "names": {
+    "1": "Romans",
+    "2": "Carthaginians",
+    "3": "Macedonian Greeks",
+    "4": "Ptolemaic Greeks",
+    "5": "Seleucid Greeks",
+    "6": "Ind. Greeks and Allies",
+    "7": "Celts"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Rise of Rome: the original's for the Romans, ToTEngine's own for the others",
+   "scenario": "The Rise of Rome",
+   "age": "Ancient",
+   "lineup": "builtin-1,1=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_rome_rome.builtin-1_1=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ROME/ROME.SCN",
+   "names": {
+    "1": "Romans",
+    "2": "Carthaginians",
+    "3": "Macedonian Greeks",
+    "4": "Ptolemaic Greeks",
+    "5": "Seleucid Greeks",
+    "6": "Ind. Greeks and Allies",
+    "7": "Celts"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Rise of Rome: the original's for the Carthaginians, ToTEngine's own for the others",
+   "scenario": "The Rise of Rome",
+   "age": "Ancient",
+   "lineup": "builtin-1,2=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_rome_rome.builtin-1_2=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ROME/ROME.SCN",
+   "names": {
+    "1": "Romans",
+    "2": "Carthaginians",
+    "3": "Macedonian Greeks",
+    "4": "Ptolemaic Greeks",
+    "5": "Seleucid Greeks",
+    "6": "Ind. Greeks and Allies",
+    "7": "Celts"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Rise of Rome: the original's for the Macedonian Greeks, ToTEngine's own for the others",
+   "scenario": "The Rise of Rome",
+   "age": "Ancient",
+   "lineup": "builtin-1,3=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_rome_rome.builtin-1_3=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ROME/ROME.SCN",
+   "names": {
+    "1": "Romans",
+    "2": "Carthaginians",
+    "3": "Macedonian Greeks",
+    "4": "Ptolemaic Greeks",
+    "5": "Seleucid Greeks",
+    "6": "Ind. Greeks and Allies",
+    "7": "Celts"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Rise of Rome: the original's for the Ptolemaic Greeks, ToTEngine's own for the others",
+   "scenario": "The Rise of Rome",
+   "age": "Ancient",
+   "lineup": "builtin-1,4=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_rome_rome.builtin-1_4=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ROME/ROME.SCN",
+   "names": {
+    "1": "Romans",
+    "2": "Carthaginians",
+    "3": "Macedonian Greeks",
+    "4": "Ptolemaic Greeks",
+    "5": "Seleucid Greeks",
+    "6": "Ind. Greeks and Allies",
+    "7": "Celts"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Rise of Rome: the original's for the Seleucid Greeks, ToTEngine's own for the others",
+   "scenario": "The Rise of Rome",
+   "age": "Ancient",
+   "lineup": "builtin-1,5=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_rome_rome.builtin-1_5=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ROME/ROME.SCN",
+   "names": {
+    "1": "Romans",
+    "2": "Carthaginians",
+    "3": "Macedonian Greeks",
+    "4": "Ptolemaic Greeks",
+    "5": "Seleucid Greeks",
+    "6": "Ind. Greeks and Allies",
+    "7": "Celts"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Rise of Rome: the original's for the Ind. Greeks and Allies, ToTEngine's own for the others",
+   "scenario": "The Rise of Rome",
+   "age": "Ancient",
+   "lineup": "builtin-1,6=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_rome_rome.builtin-1_6=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ROME/ROME.SCN",
+   "names": {
+    "1": "Romans",
+    "2": "Carthaginians",
+    "3": "Macedonian Greeks",
+    "4": "Ptolemaic Greeks",
+    "5": "Seleucid Greeks",
+    "6": "Ind. Greeks and Allies",
+    "7": "Celts"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Rise of Rome: the original's for the Celts, ToTEngine's own for the others",
+   "scenario": "The Rise of Rome",
+   "age": "Ancient",
+   "lineup": "builtin-1,7=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_rome_rome.builtin-1_7=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/ROME/ROME.SCN",
+   "names": {
+    "1": "Romans",
+    "2": "Carthaginians",
+    "3": "Macedonian Greeks",
+    "4": "Ptolemaic Greeks",
+    "5": "Seleucid Greeks",
+    "6": "Ind. Greeks and Allies",
+    "7": "Celts"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Hannibal: the original's AI for all",
@@ -312,8 +606,9 @@
     "5": "Macedonians",
     "6": "Carthaginians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed",
+   "early": "lost"
   },
   {
    "name": "Hannibal: ToTEngine's own for all",
@@ -332,8 +627,9 @@
     "5": "Macedonians",
     "6": "Carthaginians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed",
+   "early": "lost"
   },
   {
    "name": "Hannibal: the original's for the Carthaginians, ToTEngine's own for the others",
@@ -352,8 +648,9 @@
     "5": "Macedonians",
     "6": "Carthaginians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed",
+   "early": "lost"
   },
   {
    "name": "Roman Civil Wars: the original's AI for all",
@@ -381,7 +678,7 @@
     "6": "Spanish Legions",
     "7": "Cisalpine Legions"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Roman Civil Wars: ToTEngine's own for all",
@@ -409,7 +706,7 @@
     "6": "Spanish Legions",
     "7": "Cisalpine Legions"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Roman Civil Wars: the original's for the Roman Senate, ToTEngine's own for the others",
@@ -419,138 +716,12 @@
    "seeds": "1-24",
    "games": "scenario_roman-civil-wars_romcivwars.builtin-1_1=original-units-1.jsonl",
    "civs": [
-    1
-   ],
-   "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
-   "names": {
-    "1": "Roman Senate",
-    "2": "Syrian Legions",
-    "3": "Gauls",
-    "4": "Egyptians",
-    "5": "Parthians",
-    "6": "Spanish Legions",
-    "7": "Cisalpine Legions"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
-  },
-  {
-   "name": "Roman Civil Wars: the original's for the Syrian Legions, ToTEngine's own for the others",
-   "scenario": "Roman Civil Wars",
-   "age": "Ancient",
-   "lineup": "builtin-1,2=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_roman-civil-wars_romcivwars.builtin-1_2=original-units-1.jsonl",
-   "civs": [
-    2
-   ],
-   "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
-   "names": {
-    "1": "Roman Senate",
-    "2": "Syrian Legions",
-    "3": "Gauls",
-    "4": "Egyptians",
-    "5": "Parthians",
-    "6": "Spanish Legions",
-    "7": "Cisalpine Legions"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
-  },
-  {
-   "name": "Roman Civil Wars: the original's for the Gauls, ToTEngine's own for the others",
-   "scenario": "Roman Civil Wars",
-   "age": "Ancient",
-   "lineup": "builtin-1,3=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_roman-civil-wars_romcivwars.builtin-1_3=original-units-1.jsonl",
-   "civs": [
-    3
-   ],
-   "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
-   "names": {
-    "1": "Roman Senate",
-    "2": "Syrian Legions",
-    "3": "Gauls",
-    "4": "Egyptians",
-    "5": "Parthians",
-    "6": "Spanish Legions",
-    "7": "Cisalpine Legions"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
-  },
-  {
-   "name": "Roman Civil Wars: the original's for the Egyptians, ToTEngine's own for the others",
-   "scenario": "Roman Civil Wars",
-   "age": "Ancient",
-   "lineup": "builtin-1,4=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_roman-civil-wars_romcivwars.builtin-1_4=original-units-1.jsonl",
-   "civs": [
-    4
-   ],
-   "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
-   "names": {
-    "1": "Roman Senate",
-    "2": "Syrian Legions",
-    "3": "Gauls",
-    "4": "Egyptians",
-    "5": "Parthians",
-    "6": "Spanish Legions",
-    "7": "Cisalpine Legions"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
-  },
-  {
-   "name": "Roman Civil Wars: the original's for the Parthians, ToTEngine's own for the others",
-   "scenario": "Roman Civil Wars",
-   "age": "Ancient",
-   "lineup": "builtin-1,5=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_roman-civil-wars_romcivwars.builtin-1_5=original-units-1.jsonl",
-   "civs": [
-    5
-   ],
-   "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
-   "names": {
-    "1": "Roman Senate",
-    "2": "Syrian Legions",
-    "3": "Gauls",
-    "4": "Egyptians",
-    "5": "Parthians",
-    "6": "Spanish Legions",
-    "7": "Cisalpine Legions"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
-  },
-  {
-   "name": "Roman Civil Wars: the original's for the Spanish Legions, ToTEngine's own for the others",
-   "scenario": "Roman Civil Wars",
-   "age": "Ancient",
-   "lineup": "builtin-1,6=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_roman-civil-wars_romcivwars.builtin-1_6=original-units-1.jsonl",
-   "civs": [
-    6
-   ],
-   "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
-   "names": {
-    "1": "Roman Senate",
-    "2": "Syrian Legions",
-    "3": "Gauls",
-    "4": "Egyptians",
-    "5": "Parthians",
-    "6": "Spanish Legions",
-    "7": "Cisalpine Legions"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
-  },
-  {
-   "name": "Roman Civil Wars: the original's for the Cisalpine Legions, ToTEngine's own for the others",
-   "scenario": "Roman Civil Wars",
-   "age": "Ancient",
-   "lineup": "builtin-1,7=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_roman-civil-wars_romcivwars.builtin-1_7=original-units-1.jsonl",
-   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
     7
    ],
    "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
@@ -563,7 +734,175 @@
     "6": "Spanish Legions",
     "7": "Cisalpine Legions"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "Roman Civil Wars: the original's for the Syrian Legions, ToTEngine's own for the others",
+   "scenario": "Roman Civil Wars",
+   "age": "Ancient",
+   "lineup": "builtin-1,2=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_roman-civil-wars_romcivwars.builtin-1_2=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
+   "names": {
+    "1": "Roman Senate",
+    "2": "Syrian Legions",
+    "3": "Gauls",
+    "4": "Egyptians",
+    "5": "Parthians",
+    "6": "Spanish Legions",
+    "7": "Cisalpine Legions"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "Roman Civil Wars: the original's for the Gauls, ToTEngine's own for the others",
+   "scenario": "Roman Civil Wars",
+   "age": "Ancient",
+   "lineup": "builtin-1,3=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_roman-civil-wars_romcivwars.builtin-1_3=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
+   "names": {
+    "1": "Roman Senate",
+    "2": "Syrian Legions",
+    "3": "Gauls",
+    "4": "Egyptians",
+    "5": "Parthians",
+    "6": "Spanish Legions",
+    "7": "Cisalpine Legions"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "Roman Civil Wars: the original's for the Egyptians, ToTEngine's own for the others",
+   "scenario": "Roman Civil Wars",
+   "age": "Ancient",
+   "lineup": "builtin-1,4=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_roman-civil-wars_romcivwars.builtin-1_4=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
+   "names": {
+    "1": "Roman Senate",
+    "2": "Syrian Legions",
+    "3": "Gauls",
+    "4": "Egyptians",
+    "5": "Parthians",
+    "6": "Spanish Legions",
+    "7": "Cisalpine Legions"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "Roman Civil Wars: the original's for the Parthians, ToTEngine's own for the others",
+   "scenario": "Roman Civil Wars",
+   "age": "Ancient",
+   "lineup": "builtin-1,5=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_roman-civil-wars_romcivwars.builtin-1_5=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
+   "names": {
+    "1": "Roman Senate",
+    "2": "Syrian Legions",
+    "3": "Gauls",
+    "4": "Egyptians",
+    "5": "Parthians",
+    "6": "Spanish Legions",
+    "7": "Cisalpine Legions"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "Roman Civil Wars: the original's for the Spanish Legions, ToTEngine's own for the others",
+   "scenario": "Roman Civil Wars",
+   "age": "Ancient",
+   "lineup": "builtin-1,6=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_roman-civil-wars_romcivwars.builtin-1_6=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
+   "names": {
+    "1": "Roman Senate",
+    "2": "Syrian Legions",
+    "3": "Gauls",
+    "4": "Egyptians",
+    "5": "Parthians",
+    "6": "Spanish Legions",
+    "7": "Cisalpine Legions"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "Roman Civil Wars: the original's for the Cisalpine Legions, ToTEngine's own for the others",
+   "scenario": "Roman Civil Wars",
+   "age": "Ancient",
+   "lineup": "builtin-1,7=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_roman-civil-wars_romcivwars.builtin-1_7=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
+   "names": {
+    "1": "Roman Senate",
+    "2": "Syrian Legions",
+    "3": "Gauls",
+    "4": "Egyptians",
+    "5": "Parthians",
+    "6": "Spanish Legions",
+    "7": "Cisalpine Legions"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Constantine: the original's AI for all",
@@ -585,8 +924,8 @@
     "6": "Armenians",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "Constantine: ToTEngine's own for all",
@@ -608,8 +947,8 @@
     "6": "Armenians",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "Constantine: the original's for the Western Dyarchy, ToTEngine's own for the others",
@@ -631,8 +970,8 @@
     "6": "Armenians",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome: the original's AI for all",
@@ -654,8 +993,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome: ToTEngine's own for all",
@@ -677,8 +1016,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome: the original's for the West Romans, ToTEngine's own for the others",
@@ -700,8 +1039,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the West Romans' version: the original's AI for all",
@@ -723,8 +1062,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the West Romans' version: ToTEngine's own for all",
@@ -746,8 +1085,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the West Romans' version: the original's for the West Romans, ToTEngine's own for the others",
@@ -769,8 +1108,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Byzantines' version: the original's AI for all",
@@ -792,8 +1131,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Byzantines' version: ToTEngine's own for all",
@@ -815,8 +1154,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Byzantines' version: the original's for the Byzantines, ToTEngine's own for the others",
@@ -838,8 +1177,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Huns' version: the original's AI for all",
@@ -861,8 +1200,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Huns' version: ToTEngine's own for all",
@@ -884,8 +1223,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Huns' version: the original's for the Huns, ToTEngine's own for the others",
@@ -907,8 +1246,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Vandals' version: the original's AI for all",
@@ -930,8 +1269,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Vandals' version: ToTEngine's own for all",
@@ -953,8 +1292,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Vandals' version: the original's for the Vandals, ToTEngine's own for the others",
@@ -976,8 +1315,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Visigoths' version: the original's AI for all",
@@ -999,8 +1338,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Visigoths' version: ToTEngine's own for all",
@@ -1022,8 +1361,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Visigoths' version: the original's for the Visigoths, ToTEngine's own for the others",
@@ -1045,8 +1384,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Francs' version: the original's AI for all",
@@ -1068,8 +1407,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Francs' version: ToTEngine's own for all",
@@ -1091,8 +1430,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Francs' version: the original's for the Francs, ToTEngine's own for the others",
@@ -1114,8 +1453,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Anglo-Saxons' version: the original's AI for all",
@@ -1137,8 +1476,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Anglo-Saxons' version: ToTEngine's own for all",
@@ -1160,8 +1499,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "The Fall of Rome, the Anglo-Saxons' version: the original's for the Anglo-Saxons, ToTEngine's own for the others",
@@ -1183,8 +1522,8 @@
     "6": "Byzantines",
     "7": "Huns"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e",
-   "totpp": true
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd",
+   "totpp": "followed"
   },
   {
    "name": "Jihad, the Rise of Islam: the original's AI for all",
@@ -1205,7 +1544,7 @@
     "6": "Byzantines",
     "7": "Indians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Jihad, the Rise of Islam: ToTEngine's own for all",
@@ -1226,7 +1565,7 @@
     "6": "Byzantines",
     "7": "Indians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Jihad, the Rise of Islam: the original's for the Byzantines, ToTEngine's own for the others",
@@ -1247,7 +1586,7 @@
     "6": "Byzantines",
     "7": "Indians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Crusades: the original's AI for all",
@@ -1269,7 +1608,7 @@
     "6": "Byzantine Greeks",
     "7": "Fatimid Egyptians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Crusades: ToTEngine's own for all",
@@ -1291,7 +1630,7 @@
     "6": "Byzantine Greeks",
     "7": "Fatimid Egyptians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Crusades: the original's for the Seljuk Turks, ToTEngine's own for the others",
@@ -1313,7 +1652,7 @@
     "6": "Byzantine Greeks",
     "7": "Fatimid Egyptians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Spanish Armada: the original's AI for all",
@@ -1335,7 +1674,7 @@
     "6": "Spanish",
     "7": "Scots"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Spanish Armada: ToTEngine's own for all",
@@ -1357,7 +1696,7 @@
     "6": "Spanish",
     "7": "Scots"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Spanish Armada: the original's for the Spanish, ToTEngine's own for the others",
@@ -1379,7 +1718,7 @@
     "6": "Spanish",
     "7": "Scots"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Thirty Years' War: the original's AI for all",
@@ -1407,7 +1746,7 @@
     "6": "Polish",
     "7": "Protestants"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Thirty Years' War: ToTEngine's own for all",
@@ -1435,7 +1774,7 @@
     "6": "Polish",
     "7": "Protestants"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Thirty Years' War: the original's for the Imperials, ToTEngine's own for the others",
@@ -1445,138 +1784,12 @@
    "seeds": "1-24",
    "games": "scenario_30yearswar_30years.builtin-1_1=original-units-1.jsonl",
    "civs": [
-    1
-   ],
-   "file": "Scenario/30YearsWar/30years.SCN",
-   "names": {
-    "1": "Imperials",
-    "2": "Danish",
-    "3": "French",
-    "4": "Spanish",
-    "5": "Swedish",
-    "6": "Polish",
-    "7": "Protestants"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
-  },
-  {
-   "name": "The Thirty Years' War: the original's for the Danish, ToTEngine's own for the others",
-   "scenario": "The Thirty Years' War",
-   "age": "Renaissance and discovery",
-   "lineup": "builtin-1,2=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_30yearswar_30years.builtin-1_2=original-units-1.jsonl",
-   "civs": [
-    2
-   ],
-   "file": "Scenario/30YearsWar/30years.SCN",
-   "names": {
-    "1": "Imperials",
-    "2": "Danish",
-    "3": "French",
-    "4": "Spanish",
-    "5": "Swedish",
-    "6": "Polish",
-    "7": "Protestants"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
-  },
-  {
-   "name": "The Thirty Years' War: the original's for the French, ToTEngine's own for the others",
-   "scenario": "The Thirty Years' War",
-   "age": "Renaissance and discovery",
-   "lineup": "builtin-1,3=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_30yearswar_30years.builtin-1_3=original-units-1.jsonl",
-   "civs": [
-    3
-   ],
-   "file": "Scenario/30YearsWar/30years.SCN",
-   "names": {
-    "1": "Imperials",
-    "2": "Danish",
-    "3": "French",
-    "4": "Spanish",
-    "5": "Swedish",
-    "6": "Polish",
-    "7": "Protestants"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
-  },
-  {
-   "name": "The Thirty Years' War: the original's for the Spanish, ToTEngine's own for the others",
-   "scenario": "The Thirty Years' War",
-   "age": "Renaissance and discovery",
-   "lineup": "builtin-1,4=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_30yearswar_30years.builtin-1_4=original-units-1.jsonl",
-   "civs": [
-    4
-   ],
-   "file": "Scenario/30YearsWar/30years.SCN",
-   "names": {
-    "1": "Imperials",
-    "2": "Danish",
-    "3": "French",
-    "4": "Spanish",
-    "5": "Swedish",
-    "6": "Polish",
-    "7": "Protestants"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
-  },
-  {
-   "name": "The Thirty Years' War: the original's for the Swedish, ToTEngine's own for the others",
-   "scenario": "The Thirty Years' War",
-   "age": "Renaissance and discovery",
-   "lineup": "builtin-1,5=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_30yearswar_30years.builtin-1_5=original-units-1.jsonl",
-   "civs": [
-    5
-   ],
-   "file": "Scenario/30YearsWar/30years.SCN",
-   "names": {
-    "1": "Imperials",
-    "2": "Danish",
-    "3": "French",
-    "4": "Spanish",
-    "5": "Swedish",
-    "6": "Polish",
-    "7": "Protestants"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
-  },
-  {
-   "name": "The Thirty Years' War: the original's for the Polish, ToTEngine's own for the others",
-   "scenario": "The Thirty Years' War",
-   "age": "Renaissance and discovery",
-   "lineup": "builtin-1,6=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_30yearswar_30years.builtin-1_6=original-units-1.jsonl",
-   "civs": [
-    6
-   ],
-   "file": "Scenario/30YearsWar/30years.SCN",
-   "names": {
-    "1": "Imperials",
-    "2": "Danish",
-    "3": "French",
-    "4": "Spanish",
-    "5": "Swedish",
-    "6": "Polish",
-    "7": "Protestants"
-   },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
-  },
-  {
-   "name": "The Thirty Years' War: the original's for the Protestants, ToTEngine's own for the others",
-   "scenario": "The Thirty Years' War",
-   "age": "Renaissance and discovery",
-   "lineup": "builtin-1,7=original-units-1",
-   "seeds": "1-24",
-   "games": "scenario_30yearswar_30years.builtin-1_7=original-units-1.jsonl",
-   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
     7
    ],
    "file": "Scenario/30YearsWar/30years.SCN",
@@ -1589,7 +1802,175 @@
     "6": "Polish",
     "7": "Protestants"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Thirty Years' War: the original's for the Danish, ToTEngine's own for the others",
+   "scenario": "The Thirty Years' War",
+   "age": "Renaissance and discovery",
+   "lineup": "builtin-1,2=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_30yearswar_30years.builtin-1_2=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/30YearsWar/30years.SCN",
+   "names": {
+    "1": "Imperials",
+    "2": "Danish",
+    "3": "French",
+    "4": "Spanish",
+    "5": "Swedish",
+    "6": "Polish",
+    "7": "Protestants"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Thirty Years' War: the original's for the French, ToTEngine's own for the others",
+   "scenario": "The Thirty Years' War",
+   "age": "Renaissance and discovery",
+   "lineup": "builtin-1,3=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_30yearswar_30years.builtin-1_3=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/30YearsWar/30years.SCN",
+   "names": {
+    "1": "Imperials",
+    "2": "Danish",
+    "3": "French",
+    "4": "Spanish",
+    "5": "Swedish",
+    "6": "Polish",
+    "7": "Protestants"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Thirty Years' War: the original's for the Spanish, ToTEngine's own for the others",
+   "scenario": "The Thirty Years' War",
+   "age": "Renaissance and discovery",
+   "lineup": "builtin-1,4=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_30yearswar_30years.builtin-1_4=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/30YearsWar/30years.SCN",
+   "names": {
+    "1": "Imperials",
+    "2": "Danish",
+    "3": "French",
+    "4": "Spanish",
+    "5": "Swedish",
+    "6": "Polish",
+    "7": "Protestants"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Thirty Years' War: the original's for the Swedish, ToTEngine's own for the others",
+   "scenario": "The Thirty Years' War",
+   "age": "Renaissance and discovery",
+   "lineup": "builtin-1,5=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_30yearswar_30years.builtin-1_5=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/30YearsWar/30years.SCN",
+   "names": {
+    "1": "Imperials",
+    "2": "Danish",
+    "3": "French",
+    "4": "Spanish",
+    "5": "Swedish",
+    "6": "Polish",
+    "7": "Protestants"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Thirty Years' War: the original's for the Polish, ToTEngine's own for the others",
+   "scenario": "The Thirty Years' War",
+   "age": "Renaissance and discovery",
+   "lineup": "builtin-1,6=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_30yearswar_30years.builtin-1_6=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/30YearsWar/30years.SCN",
+   "names": {
+    "1": "Imperials",
+    "2": "Danish",
+    "3": "French",
+    "4": "Spanish",
+    "5": "Swedish",
+    "6": "Polish",
+    "7": "Protestants"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "The Thirty Years' War: the original's for the Protestants, ToTEngine's own for the others",
+   "scenario": "The Thirty Years' War",
+   "age": "Renaissance and discovery",
+   "lineup": "builtin-1,7=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_30yearswar_30years.builtin-1_7=original-units-1.jsonl",
+   "civs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "file": "Scenario/30YearsWar/30years.SCN",
+   "names": {
+    "1": "Imperials",
+    "2": "Danish",
+    "3": "French",
+    "4": "Spanish",
+    "5": "Swedish",
+    "6": "Polish",
+    "7": "Protestants"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The American Revolution: the original's AI for all",
@@ -1608,7 +1989,7 @@
     "6": "British",
     "7": "Iroquois and Allies"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The American Revolution: ToTEngine's own for all",
@@ -1627,7 +2008,7 @@
     "6": "British",
     "7": "Iroquois and Allies"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The American Revolution: the original's for the British, ToTEngine's own for the others",
@@ -1646,7 +2027,7 @@
     "6": "British",
     "7": "Iroquois and Allies"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Age of Napoleon: the original's AI for all",
@@ -1668,7 +2049,7 @@
     "6": "British",
     "7": "Ottoman Turks"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Age of Napoleon: ToTEngine's own for all",
@@ -1690,7 +2071,7 @@
     "6": "British",
     "7": "Ottoman Turks"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Age of Napoleon: the original's for the French, ToTEngine's own for the others",
@@ -1712,7 +2093,7 @@
     "6": "British",
     "7": "Ottoman Turks"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Bonaparte II: the original's AI for all",
@@ -1734,7 +2115,7 @@
     "6": "British",
     "7": "Prussians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Bonaparte II: ToTEngine's own for all",
@@ -1756,7 +2137,7 @@
     "6": "British",
     "7": "Prussians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Bonaparte II: the original's for the French, ToTEngine's own for the others",
@@ -1778,7 +2159,7 @@
     "6": "British",
     "7": "Prussians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "War of 1812: the original's AI for all",
@@ -1796,7 +2177,7 @@
     "5": "Americans",
     "6": "British"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "War of 1812: ToTEngine's own for all",
@@ -1814,7 +2195,7 @@
     "5": "Americans",
     "6": "British"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "War of 1812: the original's for the Americans, ToTEngine's own for the others",
@@ -1832,7 +2213,7 @@
     "5": "Americans",
     "6": "British"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The American Civil War: the original's AI for all",
@@ -1852,7 +2233,7 @@
     "6": "Confederates",
     "7": "Indians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The American Civil War: ToTEngine's own for all",
@@ -1872,7 +2253,7 @@
     "6": "Confederates",
     "7": "Indians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The American Civil War: the original's for the Federals, ToTEngine's own for the others",
@@ -1892,7 +2273,7 @@
     "6": "Confederates",
     "7": "Indians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Boer War: the original's AI for all",
@@ -1913,7 +2294,7 @@
     "6": "British Empire",
     "7": "Neutral Africans"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Boer War: ToTEngine's own for all",
@@ -1934,7 +2315,7 @@
     "6": "British Empire",
     "7": "Neutral Africans"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Boer War: the original's for the Boers, ToTEngine's own for the others",
@@ -1955,7 +2336,7 @@
     "6": "British Empire",
     "7": "Neutral Africans"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Great War: the original's AI for all",
@@ -1977,7 +2358,7 @@
     "6": "British",
     "7": "Italians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Great War: ToTEngine's own for all",
@@ -1999,7 +2380,7 @@
     "6": "British",
     "7": "Italians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Great War: the original's for the Central Powers, ToTEngine's own for the others",
@@ -2021,7 +2402,7 @@
     "6": "British",
     "7": "Italians"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "World War II, Europe: the original's AI for all",
@@ -2043,7 +2424,7 @@
     "6": "Allies",
     "7": "French"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "World War II, Europe: ToTEngine's own for all",
@@ -2065,7 +2446,7 @@
     "6": "Allies",
     "7": "French"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "World War II, Europe: the original's for the Axis, ToTEngine's own for the others",
@@ -2087,7 +2468,7 @@
     "6": "Allies",
     "7": "French"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The First World War: the original's AI for all",
@@ -2109,7 +2490,7 @@
     "6": "English",
     "7": "French"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The First World War: ToTEngine's own for all",
@@ -2131,7 +2512,7 @@
     "6": "English",
     "7": "French"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The First World War: the original's for the Germans, ToTEngine's own for the others",
@@ -2153,7 +2534,73 @@
     "6": "English",
     "7": "French"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "World War One: the original's AI for all",
+   "scenario": "World War One",
+   "age": "World wars",
+   "lineup": "original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_worldwarone_worldwarone.original-units-1.jsonl",
+   "civs": [
+    3
+   ],
+   "file": "Scenario/WorldWarOne/worldwarone.scn",
+   "names": {
+    "1": "Russian Empire",
+    "2": "Austria-Hungary",
+    "3": "German Empire",
+    "4": "Ottoman Empire",
+    "5": "United States",
+    "6": "Entente cordiale",
+    "7": "Italy"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "World War One: ToTEngine's own for all",
+   "scenario": "World War One",
+   "age": "World wars",
+   "lineup": "builtin-1",
+   "seeds": "1-24",
+   "games": "scenario_worldwarone_worldwarone.builtin-1.jsonl",
+   "civs": [
+    3
+   ],
+   "file": "Scenario/WorldWarOne/worldwarone.scn",
+   "names": {
+    "1": "Russian Empire",
+    "2": "Austria-Hungary",
+    "3": "German Empire",
+    "4": "Ottoman Empire",
+    "5": "United States",
+    "6": "Entente cordiale",
+    "7": "Italy"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
+  },
+  {
+   "name": "World War One: the original's for the German Empire, ToTEngine's own for the others",
+   "scenario": "World War One",
+   "age": "World wars",
+   "lineup": "builtin-1,3=original-units-1",
+   "seeds": "1-24",
+   "games": "scenario_worldwarone_worldwarone.builtin-1_3=original-units-1.jsonl",
+   "civs": [
+    3
+   ],
+   "file": "Scenario/WorldWarOne/worldwarone.scn",
+   "names": {
+    "1": "Russian Empire",
+    "2": "Austria-Hungary",
+    "3": "German Empire",
+    "4": "Ottoman Empire",
+    "5": "United States",
+    "6": "Entente cordiale",
+    "7": "Italy"
+   },
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Falklands War: the original's AI for all",
@@ -2170,7 +2617,7 @@
     "5": "Argentinians",
     "6": "British"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Falklands War: ToTEngine's own for all",
@@ -2187,7 +2634,7 @@
     "5": "Argentinians",
     "6": "British"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "The Falklands War: the original's for the Argentinians, ToTEngine's own for the others",
@@ -2204,7 +2651,7 @@
     "5": "Argentinians",
     "6": "British"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Yom Kipur, Day of Treason: the original's AI for all",
@@ -2226,7 +2673,7 @@
     "6": "Americans",
     "7": "Lebanese"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Yom Kipur, Day of Treason: ToTEngine's own for all",
@@ -2248,7 +2695,7 @@
     "6": "Americans",
     "7": "Lebanese"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   },
   {
    "name": "Yom Kipur, Day of Treason: the original's for the Israelis, ToTEngine's own for the others",
@@ -2270,7 +2717,7 @@
     "6": "Americans",
     "7": "Lebanese"
    },
-   "commit": "32284e6160feadc3f195ac26b1355e3d767f166e"
+   "commit": "ed19ae1f699b9d37a9098caab1dd11941cfd9fcd"
   }
  ],
  "notes": [
@@ -2280,7 +2727,7 @@
   "",
   "## Not played enough to say",
   "",
-  "The Rise of Rome; The Fall of Great Kesh; The Conquest of Britain; The Mongol Horde; The Habsburg Bid for Mastery; Blood and Iron; The Great Game, Russia and England in Central Asia; East Wind, Rain; World War One; Total War; The Alien Invasion; Iron Curtain; Atolon; Zeus; Hidden."
+  "The Fall of Great Kesh; The Conquest of Britain; The Mongol Horde; The Habsburg Bid for Mastery; Blood and Iron; The Great Game, Russia and England in Central Asia; East Wind, Rain; Total War; The Alien Invasion; Iron Curtain; Atolon; Zeus; Hidden."
  ],
- "superseded": "32284e6160feadc3f195ac26b1355e3d767f166e"
+ "superseded": null
 }

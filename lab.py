@@ -114,6 +114,10 @@ def games_of(name, arm):
         raise SystemExit(f"{path}: another line-up than the experiment's")
     # A game in which the original's AI came to something the engine lacks (`gaps`) is faulty and counts for nothing.
     arm["faulty"] = sum(g["gaps"] > 0 for g in games.values())
+    # Where the author's own event ends a game as lost, its line says only that it ended early, with several left.
+    for g in games.values():
+        if arm.get("early") == "lost" and g["verdict"][g["protagonist"]] is None and sum(map(bool, g["end_cities"][1:])) > 1:
+            g["verdict"] = [4] * 8
     return {seed: g for seed, g in games.items() if not g["gaps"]}
 
 
@@ -390,7 +394,7 @@ def shown(row):
 
 
 def asks(arm):
-    """The mark of a scenario that asks for rules its application does not follow."""
+    """The mark of a scenario that asks for the rules of the patch."""
     return " †" if arm.get("totpp") else ""
 
 
@@ -406,7 +410,7 @@ def victory_page(exps):
            "- **Two rows a kind of player**: the *likeliest* win is the line-up in which that player wins most often; the *closest* the one whose share of wins is nearest to one half. *Only* means there is no second.",
            "- **Won** counts all games of the line-up. The verdict and the points are those of the one game that the seed and the command show: a decisive victory if there is one, else a marginal one, the first seed of that kind.",
            *([f"- **Played on commit `{old[0][:8]}`.** Computer play changes after it: on a newer version of ToTEngine the same seed plays another game. To see the games of this table, `git checkout {old[0][:8]}` first."] if old else []),
-           *(["- **†** Played by the original's rules, before ToTEngine followed those the scenario's author asks for from the community patch ToTPP (`@COSMIC2`: no stack kills and others). A new game follows most of them by now; `--totpp=off` leaves them out."]
+           *(["- **†** The scenario's author also asks for rules of the community patch ToTPP (`@COSMIC2`: no stack kills and others), and ToTEngine's games follow them; with `--totpp=off` the same seed plays another game."]
              if any(arm.get("totpp") for exp in exps.values() for arm in exp.get("arms", [])) else []),
            "- **A seed belongs to its application.** The same number starts another game elsewhere, so two applications can be compared by how often a side wins, never game by game.",
            "- **Points** are the scenario's objectives, a major one three. Verdicts go by the scenario's own thresholds; who alone is left before the last turn has won decisively.",
