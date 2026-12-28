@@ -23,6 +23,7 @@ Most games are ToTEngine's. Five scenarios were played in a second application t
 | [Do the same sides come out ahead when a scenario is played by the original's AI ported to ToTEngine and by Multiplayer Gold's own AI in the OpenCiv2 lab?](results/09-two-applications/README.md) | Mostly yes: 12 of 17 sides show no difference; four of the five that do are in the Roman Civil Wars. | 336 | `998ce621` and `4fa35f70` |
 | [Can a program that follows a written plan win the Falklands War as the British against the original's AI?](results/10-falklands-british/README.md) | Yes: 94 of 96 games, against the original's AI before and after it was corrected; a seat that only ends its turns loses all 96. | 240 | `8841f767` |
 | [Can a program that follows a written plan win the Fall of Rome as the West Romans against the original's AI?](results/11-rome-west/README.md) | Yes: 21 of 24 by the rules the scenario asks for; the original's AI in the seat wins 4 of the same 24. | 120 | `8dc327c7` |
+| [Which parts of the plan that wins the Fall of Rome as the West Romans carry the wins?](results/12-rome-parts/README.md) | Selling buildings, buying back lost cities and paying in steps; the early purchases from the Huns show no difference. | 96 | `8dc327c7` |
 
 <!-- /index -->
 

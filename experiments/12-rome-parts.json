@@ -1,0 +1,47 @@
+{
+ "title": "Which parts of West Rome's plan carry its wins?",
+ "question": "Which parts of the plan that wins the Fall of Rome as the West Romans carry the wins?",
+ "answer": "Money, and buying back lost cities with it. Without selling buildings the program wins none of 12 games, without buying back one, without paying in steps four, against nine with the whole plan. The last days and peace bring less. Buying the Huns' cities early, which the plan calls the most important thing after the money, shows no difference here.",
+ "short": "Selling buildings, buying back lost cities and paying in steps; the early purchases from the Huns show no difference.",
+ "success": "None was fixed: this is a look, to decide what to build into a character, and no judgement.",
+ "limits": "Twelve games a line, so a part worth less than about five points could go unseen. The parts lean on each other: without the sales there is nothing to buy with, and gold not spent on the Huns is spent elsewhere. Without the part of the Huns, what they had taken from West Rome was still bought back. What a part is worth to this program is not what it would be worth to another player.",
+ "scenario": "The Fall of Rome, `FallRome/ROMFALL.scn`, West Rome's seat, ToTPP's rules on, seeds 5001 to 5012, never used before",
+ "engine": "Commit `8dc327c7`, whose engine is that of main `998ce621`; the parts were left out by overriding the functions of `tools/player/rome.py` that hold them",
+ "engine_short": "`8dc327c7`",
+ "civs": {},
+ "parts": {
+  "seeds": "5001-5012",
+  "whole": {
+   "name": "nothing",
+   "games": "whole.jsonl"
+  },
+  "without": [
+   {
+    "name": "selling buildings",
+    "games": "no-selling.jsonl"
+   },
+   {
+    "name": "buying back what is lost",
+    "games": "no-buying-back.jsonl"
+   },
+   {
+    "name": "paying for a dear unit in steps",
+    "games": "no-steps.jsonl"
+   },
+   {
+    "name": "the last days: the fleet, the envoys who wait near friends, the closing sale",
+    "games": "no-last-days.jsonl"
+   },
+   {
+    "name": "peace whenever it is offered",
+    "games": "no-peace.jsonl"
+   },
+   {
+    "name": "buying the Huns' own cities in the first turns",
+    "games": "no-huns.jsonl"
+   }
+  ],
+  "computer": "original-ai.jsonl",
+  "civ": 1
+ }
+}
