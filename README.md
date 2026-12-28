@@ -24,6 +24,7 @@ Most games are ToTEngine's. Five scenarios were played in a second application t
 | [Can a program that follows a written plan win the Falklands War as the British against the original's AI?](results/10-falklands-british/README.md) | Yes: 94 of 96 games, against the original's AI before and after it was corrected; a seat that only ends its turns loses all 96. | 240 | `8841f767` |
 | [Can a program that follows a written plan win the Fall of Rome as the West Romans against the original's AI?](results/11-rome-west/README.md) | Yes: 21 of 24 by the rules the scenario asks for; the original's AI in the seat wins 4 of the same 24. | 120 | `8dc327c7` |
 | [Which parts of the plan that wins the Fall of Rome as the West Romans carry the wins?](results/12-rome-parts/README.md) | Selling buildings, buying back lost cities and paying in steps; the early purchases from the Huns show no difference. | 96 | `8dc327c7` |
+| [Does the original's AI do better as the West Romans when it sells idle buildings and buys cities with Diplomats, as the plan that wins does?](results/13-character-west-rome/README.md) | Yes: 54 of 60 won against 9, +16.6 objectives on unseen seeds. | 1320 | `a950cc04` |
 
 <!-- /index -->
 
