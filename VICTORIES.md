@@ -11,11 +11,12 @@ None of this says how the original game would end a scenario.
 
 ## Won by a plan
 
-A **player program with a strategy** plays one side, straight through and with nothing taken back; the computer plays the others. The strategy is written down, and was found by playing. *Seat that only ends its turns*: how often the side wins when nobody plays it.
+A **player program with a strategy** plays one side, straight through and with nothing taken back; the computer plays the others. The strategy is written down, and was found by playing. *The original's AI in the seat*: how often the side wins when the computer plays it too. *Only ends its turns*: when nobody does.
 
-| Age | Scenario | Side played | Strategy | Application | Against | Won | Seat that only ends its turns | Verdict | Seed | Commit | Watch it | Games |
-| --- | --- | --- | --- | --- | --- | --- | ---: | --- | ---: | --- | --- | --- |
-| Modern | The Falklands War | British | [Take the three towns at once](strategies/falklands-british.md) | ToTEngine | the original's AI, ported | the corrected AI: 24 of 24 (seeds 1001-1024), 23 of 24 (seeds 8001-8024); the AI before its correction: 24 of 24 (seeds 1001-1024), 23 of 24 (seeds 7001-7024) | 0 of 96 | decisive victory | 1001 | [`8841f767`](https://github.com/diegoami/totengine/commit/8841f767c6fbb0837c1c35b3660df2fbeb0b72ec) | `cargo run --release -p totui --bin totplay -- --replay=docs/play/falklands/program-seed1001.orders` | [experiment](results/10-falklands-british/README.md) |
+| Age | Scenario | Side played | Strategy | Application | Against | Won | The original's AI in the seat | Only ends its turns | Verdict | Seed | Commit | Watch it | Games |
+| --- | --- | --- | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- | --- | --- |
+| Ancient | The Fall of Rome | West Romans | [Gold and diplomats are the army](strategies/rome-west.md) | ToTEngine | the original's AI, ported | by ToTPP's rules, as the scenario asks: 21 of 24 (seeds 4001-4024); by the original's rules, against the AI before its correction: 23 of 24 (seeds 2001-2024) | 4 of 24 | 0 of 48 | decisive victory | 4017 | [`8dc327c7`](https://github.com/diegoami/totengine/commit/8dc327c70c006b00d61620a0a92fbd4696c2bf73) | `cargo run --release -p totui --bin totplay -- --replay=docs/play/rome/program-seed4017.orders` | [experiment](results/11-rome-west/README.md) |
+| Modern | The Falklands War | British | [Take the three towns at once](strategies/falklands-british.md) | ToTEngine | the original's AI, ported | the corrected AI: 24 of 24 (seeds 1001-1024), 23 of 24 (seeds 8001-8024); the AI before its correction: 24 of 24 (seeds 1001-1024), 23 of 24 (seeds 7001-7024) | 21 of 48 | 0 of 96 | decisive victory | 1001 | [`8841f767`](https://github.com/diegoami/totengine/commit/8841f767c6fbb0837c1c35b3660df2fbeb0b72ec) | `cargo run --release -p totui --bin totplay -- --replay=docs/play/falklands/program-seed1001.orders` | [experiment](results/10-falklands-british/README.md) |
 
 **Watch it** opens the recorded game of that seed in the browser, on the map; for a window of its own put `--features desktop --bin totdesktop` in place of `--bin totplay`. The keys 1 to 4 set the speed, and 1 shows the most. At the end it says whether the board is the recorded one. It needs a checkout of the commit, your own Test of Time with the scenario in its folder, and:
 

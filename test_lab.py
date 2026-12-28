@@ -57,15 +57,15 @@ class LabTests(unittest.TestCase):
             return {"seed": seed, "won": won, "verdict": "Decisive Victory" if won else "Marginal Defeat", "deciding": 0 if won else 6}
         kept = {"p": {1: line(1, True), 2: line(2, False)}, "i": {1: line(1, False), 2: line(2, False)}}
         part = lambda name: {"play": "now", "name": name, "seeds": "1-2", "games": name}
-        exp = {"player": {"judged": [part("p")], "idle": [part("i")], "show": 1, "side": "Ones", "deciding": "Twos", "against": "somebody", "age": "Modern", "scenario": "A Tale",
+        exp = {"player": {"judged": [part("p")], "idle": [part("i")], "show": 1, "side": "Ones", "deciding": "Twos", "better": "fewer", "against": "somebody", "age": "Modern", "scenario": "A Tale",
                           "strategy": "strategies/a.md", "strategy_name": "First", "application": "ToTEngine", "commit": "c" * 40, "command": "again", "current": "now"}}
         was, lab.load = lab.load, lambda path: kept[path.name]
         try:
             lines, total = lab.program("x", exp)
             self.assertEqual(total, 4)
-            self.assertIn("| p | now | 1-2 | 2 | 1 | 1 | 1 | 3 | 2 |", lines)
+            self.assertIn("| p | now | 1-2 | 2 | 1 | 1 | 0 | 1 | 3 | 0 to 6 | 2 |", lines)
             row = next(l for l in lab.programs({"x": exp}) if "A Tale" in l)
-            self.assertIn("| [First](strategies/a.md) | ToTEngine | somebody | now: 1 of 2 (seeds 1-2) | 0 of 2 | decisive victory | 1 |", row)
+            self.assertIn("| [First](strategies/a.md) | ToTEngine | somebody | now: 1 of 2 (seeds 1-2) |  | 0 of 2 | decisive victory | 1 |", row)
         finally:
             lab.load = was
 
@@ -86,9 +86,10 @@ class LabTests(unittest.TestCase):
         known = {"lineup", "seed", "protagonist", "rounds", "deadline", "start", "start_cities", "end", "end_cities", "verdict", "last_living", "way", "gaps", "seconds"}
         openciv2 = known - {"last_living", "way"} | {"application", "commit", "ai", "scenario", "names", "limits", "difficulty", "rules_left_out"}
         player = {"seed", "verdict", "won", "own", "deciding", "total", "turn", "reason", "board", "seconds"}
+        with_cities = player | {"cities"}
         for path in (lab.ROOT / "results").rglob("*.jsonl"):
             for g in lab.load(path).values():
-                self.assertIn(set(g), (known, player, openciv2), path)
+                self.assertIn(set(g), (known, player, with_cities, openciv2), path)
 
 
 if __name__ == "__main__":
