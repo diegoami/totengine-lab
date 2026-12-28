@@ -1,0 +1,220 @@
+{
+ "title": "A strike from the air, given to a computer player: the British of the Falklands",
+ "question": "Does the original's AI do better as the British when their aircraft strike what they can beat and fly home, as in the plan that wins?",
+ "answer": "Yes. On 60 unseen seeds the character won 56 games and the original's AI in the same seat 33; in a final test on 24 more it won 23 and that AI 8. One skill does it; landings, which the plan has too, are left to the original's AI.",
+ "short": "Yes: 56 of 60 won against 33 on unseen seeds, and 23 of 24 against 8 in a final test.",
+ "success": "Fixed before the judged games: Argentina holds at least one point fewer on average, of nine, with chance alone under 0.01; and in the final test, played once, at least 18 of 24 won and fewer points with chance alone under 0.05.",
+ "limits": "One scenario and one civ, against the original's AI, ported. The original's AI itself wins from a third to two thirds of its games here, by the seeds. A first judgement, on seeds 8201 to 8260, is kept and does not count: the skill went through its targets in no fixed order, so that a seed did not repeat its game. The tuning was played before that was mended too. Games that ended before the deadline with only the British left count as their conquest.",
+ "scenario": "The Falklands War, the British seat",
+ "engine": "Final test: commit `e9d89296`. Judged: commit `2a924647`. The other tables name theirs.",
+ "engine_short": "`e9d89296`",
+ "file": "Scenario/Falklands/falkland.scn",
+ "civs": {
+  "5": "Argentines",
+  "6": "British"
+ },
+ "counts": 5,
+ "arms": [
+  {
+   "name": "original's AI, final",
+   "lineup": "original-units-1",
+   "seeds": "8901-8924",
+   "games": "final/original.jsonl",
+   "civs": [
+    6
+   ]
+  },
+  {
+   "name": "the character, final",
+   "lineup": "original-units-1,6=character-1",
+   "seeds": "8901-8924",
+   "games": "final/character.jsonl",
+   "civs": [
+    6
+   ],
+   "sheet": "sheets/falklands-strikes-30.txt"
+  },
+  {
+   "name": "original's AI, judged",
+   "lineup": "original-units-1",
+   "seeds": "8301-8360",
+   "games": "judged/original.jsonl",
+   "civs": [
+    6
+   ]
+  },
+  {
+   "name": "the character, judged",
+   "lineup": "original-units-1,6=character-1",
+   "seeds": "8301-8360",
+   "games": "judged/character.jsonl",
+   "civs": [
+    6
+   ],
+   "sheet": "sheets/falklands-strikes-30.txt"
+  },
+  {
+   "name": "original's AI, thrown away",
+   "lineup": "original-units-1",
+   "seeds": "8201-8260",
+   "games": "thrown-away/original.jsonl",
+   "civs": [
+    6
+   ]
+  },
+  {
+   "name": "the character, thrown away",
+   "lineup": "original-units-1,6=character-1",
+   "seeds": "8201-8260",
+   "games": "thrown-away/character.jsonl",
+   "civs": [
+    6
+   ],
+   "sheet": "sheets/falklands-strikes-30.txt"
+  },
+  {
+   "name": "original's AI, tuning",
+   "lineup": "original-units-1",
+   "seeds": "8101-8160",
+   "games": "tuning/original.jsonl",
+   "civs": [
+    6
+   ]
+  },
+  {
+   "name": "attacks at 10 in a hundred",
+   "lineup": "original-units-1,6=character-1",
+   "seeds": "8101-8160",
+   "games": "tuning/strikes-10.jsonl",
+   "civs": [
+    6
+   ],
+   "sheet": "sheets/falklands-strikes-10.txt"
+  },
+  {
+   "name": "attacks at 20 in a hundred",
+   "lineup": "original-units-1,6=character-1",
+   "seeds": "8101-8160",
+   "games": "tuning/strikes-20.jsonl",
+   "civs": [
+    6
+   ],
+   "sheet": "sheets/falklands-strikes-20.txt"
+  },
+  {
+   "name": "attacks at 30 in a hundred",
+   "lineup": "original-units-1,6=character-1",
+   "seeds": "8101-8160",
+   "games": "tuning/strikes-30.jsonl",
+   "civs": [
+    6
+   ],
+   "sheet": "sheets/falklands-strikes-30.txt"
+  },
+  {
+   "name": "attacks at 40 in a hundred",
+   "lineup": "original-units-1,6=character-1",
+   "seeds": "8101-8160",
+   "games": "tuning/strikes-40.jsonl",
+   "civs": [
+    6
+   ],
+   "sheet": "sheets/falklands-strikes-40.txt"
+  },
+  {
+   "name": "attacks at 50 in a hundred",
+   "lineup": "original-units-1,6=character-1",
+   "seeds": "8101-8160",
+   "games": "tuning/strikes-50.jsonl",
+   "civs": [
+    6
+   ],
+   "sheet": "sheets/falklands-strikes-50.txt"
+  },
+  {
+   "name": "attacks at 60 in a hundred",
+   "lineup": "original-units-1,6=character-1",
+   "seeds": "8101-8160",
+   "games": "tuning/strikes-60.jsonl",
+   "civs": [
+    6
+   ],
+   "sheet": "sheets/falklands-strikes-60.txt"
+  },
+  {
+   "name": "attacks at 70 in a hundred",
+   "lineup": "original-units-1,6=character-1",
+   "seeds": "8101-8160",
+   "games": "tuning/strikes-70.jsonl",
+   "civs": [
+    6
+   ],
+   "sheet": "sheets/falklands-strikes-70.txt"
+  }
+ ],
+ "comparisons": [
+  {
+   "part": "The final test, `e9d89296`",
+   "arm": "the character, final",
+   "against": "original's AI, final",
+   "civ": 6
+  },
+  {
+   "part": "Judged, `2a924647`",
+   "arm": "the character, judged",
+   "against": "original's AI, judged",
+   "civ": 6
+  },
+  {
+   "part": "A judgement that does not count, `e49247e5`: the same seed did not play the same game twice",
+   "arm": "the character, thrown away",
+   "against": "original's AI, thrown away",
+   "civ": 6
+  },
+  {
+   "part": "Tuning, `e49247e5`",
+   "arm": "attacks at 10 in a hundred",
+   "against": "original's AI, tuning",
+   "civ": 6
+  },
+  {
+   "part": "Tuning, `e49247e5`",
+   "arm": "attacks at 20 in a hundred",
+   "against": "original's AI, tuning",
+   "civ": 6
+  },
+  {
+   "part": "Tuning, `e49247e5`",
+   "arm": "attacks at 30 in a hundred",
+   "against": "original's AI, tuning",
+   "civ": 6
+  },
+  {
+   "part": "Tuning, `e49247e5`",
+   "arm": "attacks at 40 in a hundred",
+   "against": "original's AI, tuning",
+   "civ": 6
+  },
+  {
+   "part": "Tuning, `e49247e5`",
+   "arm": "attacks at 50 in a hundred",
+   "against": "original's AI, tuning",
+   "civ": 6
+  },
+  {
+   "part": "Tuning, `e49247e5`",
+   "arm": "attacks at 60 in a hundred",
+   "against": "original's AI, tuning",
+   "civ": 6
+  },
+  {
+   "part": "Tuning, `e49247e5`",
+   "arm": "attacks at 70 in a hundred",
+   "against": "original's AI, tuning",
+   "civ": 6
+  }
+ ],
+ "notes": [
+  "The plan was found by a program that plays through a person's interface ([experiment 10](../10-falklands-british/README.md)); which parts of it matter was looked at before the character was built ([experiment 14](../14-falklands-parts/README.md))."
+ ]
+}

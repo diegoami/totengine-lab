@@ -26,6 +26,7 @@ Most games are ToTEngine's. Five scenarios were played in a second application t
 | [Which parts of the plan that wins the Fall of Rome as the West Romans carry the wins?](results/12-rome-parts/README.md) | Selling buildings, buying back lost cities and paying in steps; the early purchases from the Huns show no difference. | 96 | `8dc327c7` |
 | [Does the original's AI do better as the West Romans when it sells idle buildings and buys cities with Diplomats, as the plan that wins does?](results/13-character-west-rome/README.md) | Yes: 54 of 60 won against 9 on unseen seeds, and 23 of 24 against 2 in a final test. | 1488 | `202235a2` |
 | [Which parts of the plan that wins the Falklands War as the British carry the wins?](results/14-falklands-parts/README.md) | The aircraft and the landings; of the rest nothing shows. | 108 | `c6528871` |
+| [Does the original's AI do better as the British when their aircraft strike what they can beat and fly home, as in the plan that wins?](results/15-character-falklands/README.md) | Yes: 56 of 60 won against 33 on unseen seeds, and 23 of 24 against 8 in a final test. | 768 | `e9d89296` |
 
 <!-- /index -->
 
