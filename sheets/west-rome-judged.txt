@@ -1,0 +1,6 @@
+character-1
+scenario a2b27539c016dd77
+1 purse 300
+1 envoys 24
+1 pays 600
+1 sells 2 3 4 5 6 9 11 14 15 23 24 25 28 34

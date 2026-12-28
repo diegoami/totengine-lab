@@ -210,18 +210,22 @@ def pieces(name, exp):
     p = exp["parts"]
     read = lambda file: load(ROOT / "results" / name / file)
     whole, wanted = read(p["whole"]["games"]), seeds_of(p["seeds"])
-    out = ["## One part left out at a time", "", "| Left out | Won | Median points | Lowest to highest | Mean difference | Better, worse | Chance alone |", "| --- | ---: | ---: | --- | ---: | :---: | ---: |"]
+    # Where another civ's objectives decide the verdict, theirs are counted, and fewer are better.
+    others = p.get("others")
+    key, sign = ("deciding", -1) if others else ("own", 1)
+    out = ["## One part left out at a time", "", *([f"The points are those of the {others['name']}, which decide: the fewer the better.", ""] if others else []),
+           "| Left out | Won | Median points | Lowest to highest | Mean difference | Better, worse | Chance alone |", "| --- | ---: | ---: | --- | ---: | :---: | ---: |"]
     total = 0
     for part in [p["whole"], *p["without"]]:
         games = read(part["games"])
         if sorted(games) != wanted:
             raise SystemExit(f"{name}/{part['games']}: the seeds are not those of the experiment")
         total += len(games)
-        points, d = [g["own"] for g in games.values()], [g["own"] - whole[s]["own"] for s, g in games.items()]
-        against = f"{statistics.fmean(d):+.1f} | {sum(x > 0 for x in d)}, {sum(x < 0 for x in d)} | {flips(d):.4f}" if part is not p["whole"] else " | | "
+        points, d = [g[key] for g in games.values()], [sign * (g[key] - whole[s][key]) for s, g in games.items()]
+        against = f"{sign * statistics.fmean(d):+.1f} | {sum(x > 0 for x in d)}, {sum(x < 0 for x in d)} | {flips(d):.4f}" if part is not p["whole"] else " | | "
         out.append(f"| {part['name']} | {sum(g['won'] for g in games.values())} of {len(games)} | {number(statistics.median(points))} | {min(points)} to {max(points)} | {against} |")
     games = read(p["computer"])
-    points = [g["end"][p["civ"]] for g in games.values()]
+    points = [g["end"][others["civ"] if others else p["civ"]] for g in games.values()]
     out.append(f"| *the original's AI in the seat instead* | {sum(rank(g, p['civ']) < 2 for g in games.values())} of {len(games)} | {number(statistics.median(points))} | {min(points)} to {max(points)} | | | |")
     return [*out, ""], total + len(games)
 
