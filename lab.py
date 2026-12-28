@@ -134,9 +134,9 @@ def rank(game, civ):
     return game["verdict"][civ]
 
 
-def fate(games, civ):
+def fate(games, civ, mirror=False):
     """Won, stalemate, lost by the scenario's own thresholds; nothing where the civ has no verdict of its own."""
-    ranks = [r for r in (rank(g, civ) for g in games.values() if g["protagonist"] in (0, civ)) if r is not None]
+    ranks = [r for r in (rank(g, civ) for g in games.values() if mirror or g["protagonist"] in (0, civ)) if r is not None]
     return f"{sum(r < 2 for r in ranks)}, {ranks.count(2)}, {sum(r > 2 for r in ranks)}" if ranks else ""
 
 
@@ -279,15 +279,18 @@ def tables(name, exp):
         out += [f"**Limits.** {exp['limits']}", ""]
     out += [f"**Scenario.** {exp['scenario']}. **Engine.** {exp['engine']}", ""]
     if exp.get("comparisons"):
-        out += ["## Comparisons", "", "The same seeds on both sides; objectives at the deadline.", ""]
+        other = f" The objectives counted are those of the {exp['civs'][str(exp['counts'])]}, which decide: the difference is how many fewer they hold." if exp.get("counts") else ""
+        out += ["## Comparisons", "", f"The same seeds on both sides; objectives at the deadline.{other}", ""]
         for part in dict.fromkeys(c["part"] for c in exp["comparisons"]):
             out += [f"### {part}", "", "| Arm | Against | Civ | Games | Median | Mean difference | 95 in 100 | Better, worse | Chance alone | Won, stalemate, lost |",
                     "| --- | --- | --- | ---: | --- | ---: | :---: | :---: | ---: | --- |"]
             for c in (c for c in exp["comparisons"] if c["part"] == part):
                 (_, before), (_, after), civ = arms[c["against"]], arms[c["arm"]], c["civ"]
-                r = compared(before, after, civ)
-                medians = [statistics.median(g["end"][civ] for g in side.values()) for side in (before, after)]
-                was, now = fate(before, civ), fate(after, civ)
+                # Where another civ's objectives decide, theirs are counted, and the difference is how many fewer they are.
+                counts = exp.get("counts", civ)
+                r = compared(before, after, civ) if counts == civ else compared(after, before, counts)
+                medians = [statistics.median(g["end"][counts] for g in side.values()) for side in (before, after)]
+                was, now = (fate(side, civ, bool(exp.get("counts"))) for side in (before, after))
                 out.append(f"| {c['arm']} | {c['against']} | {named(exp, arms[c['arm']][0], civ)} | {r['n']} | {number(medians[0])} to {number(medians[1])} | {r['mean']:+.1f} | "
                            f"{r['interval'][0]:+.1f} to {r['interval'][1]:+.1f} | {r['better']}, {r['worse']} | {chance(r['p'])} | {now}{f' (before: {was})' if was else ''} |")
             out.append("")
@@ -305,7 +308,7 @@ def tables(name, exp):
                 end = [g["end"][civ] for g in games.values()]
                 start = statistics.median(g["start"][civ] for g in games.values())
                 out.append(f"| {arm['name']} | `{arm['lineup']}` | {'`' + arm['sheet'] + '`' if arm.get('sheet') else ''} | {arm['seeds']} | {arm['faulty']} | {named(exp, arm, civ)} | {number(start)} | "
-                           f"{number(statistics.median(end))} | {number(min(end))} to {number(max(end))} | {fate(games, civ)} |")
+                           f"{number(statistics.median(end))} | {number(min(end))} to {number(max(end))} | {fate(games, civ, bool(exp.get('counts')))} |")
         out.append("")
     more = 0
     if "player" in exp:
