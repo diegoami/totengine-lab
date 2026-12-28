@@ -1,0 +1,55 @@
+{
+ "title": "Which parts of the plan for the Falklands carry its wins?",
+ "question": "Which parts of the plan that wins the Falklands War as the British carry the wins?",
+ "answer": "The aircraft and the landings. Without the one the program wins 5 of 12 games, without the other 7, with the whole plan all 12. Without any other part it still wins 11 or 12.",
+ "short": "The aircraft and the landings; of the rest nothing shows.",
+ "success": "None was fixed: this is a look, to decide what a computer player would have to be taught, and no judgement.",
+ "limits": "Twelve games a line, and the whole plan wins them all, so a part that is worth little could go unseen. One game of the original's AI (seed 5008) ended before the deadline with only the British left and counts as their conquest.",
+ "scenario": "The Falklands War, the British seat, seeds 5001 to 5012, never used before",
+ "engine": "Commit `c6528871`; the parts were left out by overriding the functions of `tools/player/falklands.py` that hold them, the aircraft by refusing their orders",
+ "engine_short": "`c6528871`",
+ "civs": {},
+ "parts": {
+  "seeds": "5001-5012",
+  "whole": {
+   "name": "nothing",
+   "games": "whole.jsonl"
+  },
+  "without": [
+   {
+    "name": "the aircraft: they stay where they are",
+    "games": "no-aircraft.jsonl"
+   },
+   {
+    "name": "the transports: nobody is landed",
+    "games": "no-landing.jsonl"
+   },
+   {
+    "name": "hunting what stands beside a taken city",
+    "games": "no-hunting.jsonl"
+   },
+   {
+    "name": "sailing on turn 0",
+    "games": "no-sailing.jsonl"
+   },
+   {
+    "name": "guards sent from city to city",
+    "games": "no-guards.jsonl"
+   },
+   {
+    "name": "buying, and the fleet in port",
+    "games": "no-buying.jsonl"
+   },
+   {
+    "name": "luxuries against riots",
+    "games": "no-luxuries.jsonl"
+   }
+  ],
+  "computer": "original-ai.jsonl",
+  "civ": 6,
+  "others": {
+   "civ": 5,
+   "name": "Argentines"
+  }
+ }
+}
