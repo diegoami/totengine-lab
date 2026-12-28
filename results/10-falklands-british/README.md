@@ -16,20 +16,22 @@
 
 The British against the original's AI, ported. Points are those of the Argentinians, whose objectives decide: the fewer the better.
 
-| Who plays | Against | Seeds | Games | Won | Decisive | Lost | Points of the Argentinians, median | Seeds lost |
-| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| the program, the judged seeds again | the corrected AI | 1001-1024 | 24 | 24 | 23 | 0 | 0 |  |
-| the program, a third set nobody had looked at | the corrected AI | 8001-8024 | 24 | 23 | 21 | 1 | 0 | 8014 |
-| the program, judged | the AI before its correction | 1001-1024 | 24 | 24 | 24 | 0 | 0 |  |
-| the program, a second set nobody had looked at | the AI before its correction | 7001-7024 | 24 | 23 | 23 | 1 | 0 | 7003 |
-| a seat that only ends its turns | the corrected AI | 1001-1024 | 24 | 0 | 0 | 24 | 9 | all |
-| a seat that only ends its turns | the corrected AI | 8001-8024 | 24 | 0 | 0 | 24 | 9 | all |
-| a seat that only ends its turns | the AI before its correction | 1001-1024 | 24 | 0 | 0 | 24 | 9 | all |
-| a seat that only ends its turns | the AI before its correction | 7001-7024 | 24 | 0 | 0 | 24 | 9 | all |
+| Who plays | Rules and opponent | Seeds | Games | Won | Decisive | Stalemate | Lost | Points of the Argentinians, median | Lowest to highest | Seeds not won |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| the program, the judged seeds again | the corrected AI | 1001-1024 | 24 | 24 | 23 | 0 | 0 | 0 | 0 to 3 |  |
+| the program, a third set nobody had looked at | the corrected AI | 8001-8024 | 24 | 23 | 21 | 0 | 1 | 0 | 0 to 9 | 8014 |
+| the program, judged | the AI before its correction | 1001-1024 | 24 | 24 | 24 | 0 | 0 | 0 | 0 to 0 |  |
+| the program, a second set nobody had looked at | the AI before its correction | 7001-7024 | 24 | 23 | 23 | 0 | 1 | 0 | 0 to 6 | 7003 |
+| the original's AI | the corrected AI | 1001-1024 | 24 | 11 | 11 | 0 | 13 | 6 | 0 to 9 | the others |
+| the original's AI | the corrected AI | 8001-8024 | 24 | 10 | 8 | 0 | 14 | 6 | 0 to 9 | the others |
+| a seat that only ends its turns | the corrected AI | 1001-1024 | 24 | 0 | 0 | 0 | 24 | 9 | 9 to 9 | all |
+| a seat that only ends its turns | the corrected AI | 8001-8024 | 24 | 0 | 0 | 0 | 24 | 9 | 9 to 9 | all |
+| a seat that only ends its turns | the AI before its correction | 1001-1024 | 24 | 0 | 0 | 0 | 24 | 9 | 9 to 9 | all |
+| a seat that only ends its turns | the AI before its correction | 7001-7024 | 24 | 0 | 0 | 0 | 24 | 9 | 9 to 9 | all |
 
-All 192 games were played by the lab session from the committed program; the 24 judged ones came out line for line as the player session had committed them. The recorded game of the program (seed 1001) ends on its board on the commit above, and the one won by hand (seed 1) on `4e8d53db`, a build with the earlier AI that can show it too.
+All games were played by the lab session from the committed program; the 24 judged ones came out line for line as the player session had committed them. The recorded game of the program (seed 1001) ends on its board on the commit above, and the one won by hand (seed 1) on `4e8d53db`, a build with the earlier AI that can show it too.
 
-For comparison, the earlier AI in both seats, seeds 1 to 24 of [the wins](../07-wins/README.md): there the Argentinians win 13 of 24 and lose 11.
+The original's AI in the British seat wins 21 of 48 games on the same seeds; in six of them it took Buenos Aires, and an event of the scenario then removed the Argentinians before the last turn.
 
 - [The plan](../../strategies/falklands-british.md)
 - [The diary of the game by hand](../../strategies/falklands-british-diary.md)

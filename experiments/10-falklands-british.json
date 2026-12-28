@@ -73,12 +73,28 @@
   "show": 1001,
   "commit": "8841f767c6fbb0837c1c35b3660df2fbeb0b72ec",
   "command": "cargo run --release -p totui --bin totplay -- --replay=docs/play/falklands/program-seed1001.orders",
-  "current": "the corrected AI"
+  "current": "the corrected AI",
+  "civ": 6,
+  "better": "fewer",
+  "computer": [
+   {
+    "name": "the original's AI",
+    "seeds": "1001-1024",
+    "games": "original-ai-1001-1024.new-ai.jsonl",
+    "play": "the corrected AI"
+   },
+   {
+    "name": "the original's AI",
+    "seeds": "8001-8024",
+    "games": "original-ai-8001-8024.new-ai.jsonl",
+    "play": "the corrected AI"
+   }
+  ]
  },
  "notes": [
-  "All 192 games were played by the lab session from the committed program; the 24 judged ones came out line for line as the player session had committed them. The recorded game of the program (seed 1001) ends on its board on the commit above, and the one won by hand (seed 1) on `4e8d53db`, a build with the earlier AI that can show it too.",
+  "All games were played by the lab session from the committed program; the 24 judged ones came out line for line as the player session had committed them. The recorded game of the program (seed 1001) ends on its board on the commit above, and the one won by hand (seed 1) on `4e8d53db`, a build with the earlier AI that can show it too.",
   "",
-  "For comparison, the earlier AI in both seats, seeds 1 to 24 of [the wins](../07-wins/README.md): there the Argentinians win 13 of 24 and lose 11.",
+  "The original's AI in the British seat wins 21 of 48 games on the same seeds; in six of them it took Buenos Aires, and an event of the scenario then removed the Argentinians before the last turn.",
   "",
   "- [The plan](../../strategies/falklands-british.md)",
   "- [The diary of the game by hand](../../strategies/falklands-british-diary.md)",

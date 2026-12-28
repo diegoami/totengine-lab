@@ -173,10 +173,14 @@ def scripted(name, exp):
 
 def played(name, exp, sets):
     """The games of a player program, a set after the other. Each is a line of its own judge, not of the arena: the
-    verdict is the one of the side played, `deciding` the points of the side whose objectives decide."""
-    out = []
-    for part in exp["player"][sets]:
+    verdict is the one of the side played, `deciding` the points of the side whose objectives decide. The original's AI in
+    the same seat (`computer`) comes from the arena, and its lines are put into that form."""
+    out, civ = [], exp["player"].get("civ")
+    for part in exp["player"].get(sets, []):
         games = load(ROOT / "results" / name / part["games"])
+        if sets == "computer":
+            ranks = {s: rank(g, civ) for s, g in games.items()}
+            games = {s: {"seed": s, "won": ranks[s] < 2, "verdict": VERDICTS[ranks[s]].title(), "deciding": g["end"][g["protagonist"]]} for s, g in games.items()}
         if sorted(games) != seeds_of(part["seeds"]):
             raise SystemExit(f"{name}/{part['games']}: the seeds are not those of the experiment")
         out.append((part, games))
@@ -184,40 +188,42 @@ def played(name, exp, sets):
 
 
 def program(name, exp):
-    """The page's tables of a player program: its games beside those of a seat that only ends its turns."""
+    """The page's table of a player program: its games beside those of the original's AI in the seat and of a seat that only ends its turns."""
     p = exp["player"]
-    out = ["## Games", "", f"The {p['side']} against {p['against']}. Points are those of the {p['deciding']}, whose objectives decide: the fewer the better.", "",
-           "| Who plays | Against | Seeds | Games | Won | Decisive | Lost | Points of the " + p["deciding"] + ", median | Seeds lost |", "| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |"]
+    out = ["## Games", "", f"The {p['side']} against {p['against']}. Points are those of the {p['deciding']}, whose objectives decide: the {p['better']} the better.", "",
+           "| Who plays | Rules and opponent | Seeds | Games | Won | Decisive | Stalemate | Lost | Points of the " + p["deciding"] + ", median | Lowest to highest | Seeds not won |", "| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |"]
     total = 0
-    for sets in ("judged", "idle"):
+    for sets in ("judged", "computer", "idle"):
         for part, games in played(name, exp, sets):
             total += len(games)
             won = [g for g in games.values() if g["won"]]
-            lost = [str(s) for s, g in games.items() if not g["won"]]
-            out.append(f"| {part['name']} | {part['play']} | {part['seeds']} | {len(games)} | {len(won)} | {sum(g['verdict'] == 'Decisive Victory' for g in won)} | {len(lost)} | "
-                       f"{number(statistics.median(g['deciding'] for g in games.values()))} | {'all' if len(lost) == len(games) else ', '.join(lost)} |")
+            missed = [str(s) for s, g in games.items() if not g["won"]]
+            even = sum(g["verdict"] == "Stalemate" for g in games.values())
+            points = [g["deciding"] for g in games.values()]
+            out.append(f"| {part['name']} | {part['play']} | {part['seeds']} | {len(games)} | {len(won)} | {sum(g['verdict'] == 'Decisive Victory' for g in won)} | {even} | {len(missed) - even} | "
+                       f"{number(statistics.median(points))} | {min(points)} to {max(points)} | {'all' if len(missed) == len(games) else ', '.join(missed) if len(missed) < 9 else 'the others'} |")
     return [*out, ""], total
 
 
 def programs(exps):
     """The table of the player programs for the victories."""
     out = []
-    for name, exp in exps.items():
-        if "player" not in exp:
-            continue
+    plans = [(name, exp) for name, exp in exps.items() if "player" in exp]
+    for name, exp in sorted(plans, key=lambda plan: AGES.index(plan[1]["player"]["age"])):
         p = exp["player"]
         sets = {}
         for part, games in played(name, exp, "judged"):
             sets.setdefault(part["play"], []).append(f"{sum(g['won'] for g in games.values())} of {len(games)} (seeds {part['seeds']})")
         won = "; ".join(f"{play}: {', '.join(won)}" for play, won in sets.items())
-        idle = [g for _, games in played(name, exp, "idle") for g in games.values()]
+        control = {sets: [g for _, games in played(name, exp, sets) for g in games.values()] for sets in ("computer", "idle")}
+        share = lambda games: f"{sum(g['won'] for g in games)} of {len(games)}" if games else ""
         game = {s: g for part, games in played(name, exp, "judged") if part["play"] == p["current"] for s, g in games.items()}[p["show"]]
-        out.append(f"| {p['age']} | {p['scenario']} | {p['side']} | [{p['strategy_name']}]({p['strategy']}) | {p['application']} | {p['against']} | {won} | {sum(g['won'] for g in idle)} of {len(idle)} | "
+        out.append(f"| {p['age']} | {p['scenario']} | {p['side']} | [{p['strategy_name']}]({p['strategy']}) | {p['application']} | {p['against']} | {won} | {share(control['computer'])} | {share(control['idle'])} | "
                    f"{game['verdict'].lower()} | {p['show']} | [`{p['commit'][:8]}`]({SOURCES[p['application']]}/commit/{p['commit']}) | `{p['command']}` | [experiment](results/{name}/README.md) |")
     return ["## Won by a plan", "", "A **player program with a strategy** plays one side, straight through and with nothing taken back; the computer plays the others. The strategy is written down, and was found by playing. "
-            "*Seat that only ends its turns*: how often the side wins when nobody plays it.", "",
-            "| Age | Scenario | Side played | Strategy | Application | Against | Won | Seat that only ends its turns | Verdict | Seed | Commit | Watch it | Games |",
-            "| --- | --- | --- | --- | --- | --- | --- | ---: | --- | ---: | --- | --- | --- |", *out, "",
+            "*The original's AI in the seat*: how often the side wins when the computer plays it too. *Only ends its turns*: when nobody does.", "",
+            "| Age | Scenario | Side played | Strategy | Application | Against | Won | The original's AI in the seat | Only ends its turns | Verdict | Seed | Commit | Watch it | Games |",
+            "| --- | --- | --- | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- | --- | --- |", *out, "",
             "**Watch it** opens the recorded game of that seed in the browser, on the map; for a window of its own put `--features desktop --bin totdesktop` in place of `--bin totplay`. The keys 1 to 4 set the speed, and 1 shows the most. "
             "At the end it says whether the board is the recorded one. It needs a checkout of the commit, your own Test of Time with the scenario in its folder, and:", "",
             "```bash", "export CIVTOT_HOME=/path/to/CIVTOT", "```", ""]
