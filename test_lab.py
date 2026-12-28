@@ -74,6 +74,9 @@ class LabTests(unittest.TestCase):
         self.assertLess(lab.apart(low, high, 1)["p"], 0.001)
         self.assertEqual(lab.apart(low, high, 1)["mean"], 20)
         self.assertGreater(lab.apart(low, low, 1)["p"], 0.9)
+        # All twenty ways of dealing six games out, two of them as far apart as 1, 2, 3 against 4, 5, 6.
+        self.assertEqual(lab.splits([1, 2, 3], [4, 5, 6]), 2 / 20)
+        self.assertEqual(lab.splits([1], [2, 5]), 2 / 3)
 
     def test_every_page_is_what_the_games_give(self):
         for path, text in lab.pages().items():

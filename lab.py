@@ -16,6 +16,7 @@ import argparse
 import csv
 import itertools
 import json
+import math
 import os
 import random
 import re
@@ -76,17 +77,28 @@ def compared(before, after, civ):
     return {"n": len(seeds), "mean": statistics.fmean(d), "interval": interval(d), "better": sum(x > 0 for x in d), "worse": sum(x < 0 for x in d), "p": flips(d)}
 
 
-def apart(one, other, civ, rounds=10000):
+def splits(a, b):
+    """How often dealing the same games out by chance gives a difference of the means as large, by counting every way."""
+    # For each number of games taken: how many ways lead to each sum.
+    ways = [{} for _ in range(len(a) + 1)]
+    ways[0][0] = 1
+    for value in a + b:
+        for taken in range(len(a), 0, -1):
+            for total, n in ways[taken - 1].items():
+                ways[taken][total + value] = ways[taken].get(total + value, 0) + n
+    # The means' difference times both numbers of games, in whole numbers.
+    apart = lambda total: abs((sum(a + b) - total) * len(a) - total * len(b))
+    seen = apart(sum(a))
+    return sum(n for total, n in ways[-1].items() if apart(total) >= seen) / math.comb(len(a + b), len(a))
+
+
+def apart(one, other, civ):
     """Two groups of games that have no seeds in common: the difference of the mean objectives, between what it lies (95 in
-    100), and how often dealing the same games out by chance gives one as large."""
+    100), and how often chance alone gives one as large."""
     a, b = ([g["end"][civ] for g in games.values()] for games in (one, other))
-    rng, seen = random.Random(1), statistics.fmean(b) - statistics.fmean(a)
+    rng = random.Random(1)
     means = sorted(statistics.fmean(rng.choices(b, k=len(b))) - statistics.fmean(rng.choices(a, k=len(a))) for _ in range(4000))
-    both, far = a + b, 0
-    for _ in range(rounds):
-        rng.shuffle(both)
-        far += abs(statistics.fmean(both[len(a):]) - statistics.fmean(both[:len(a)])) >= abs(seen) - 1e-9
-    return {"mean": seen, "interval": (means[100], means[3899]), "p": (far + 1) / (rounds + 1)}
+    return {"mean": statistics.fmean(b) - statistics.fmean(a), "interval": (means[100], means[3899]), "p": splits(a, b)}
 
 
 def experiments():
@@ -211,6 +223,21 @@ def programs(exps):
             "```bash", "export CIVTOT_HOME=/path/to/CIVTOT", "```", ""]
 
 
+def beside(exp, arms, pairs, left, right):
+    out = [f"| Scenario | Civ | Median: {left}, {right} | Mean difference | 95 in 100 | Chance alone | Won, stalemate, lost: {left} | {right} |", "| --- | --- | --- | ---: | :---: | ---: | --- | --- |"]
+    for pair in pairs:
+        (arm, one), (_, other) = arms[pair["one"]], arms[pair["other"]]
+        if not (one and other):
+            out.append(f"| {arm['title']} | not played in both yet | | | | | | |")
+            continue
+        for civ in pair["civs"]:
+            r = apart(one, other, civ)
+            p = f"{r['p']:.4f}" if r["p"] >= 0.0001 else "under 0.0001"
+            out.append(f"| {arm['title']} | {named(exp, arm, civ)} | {', '.join(number(statistics.median(g['end'][civ] for g in side.values())) for side in (one, other))} | {r['mean']:+.1f} | "
+                       f"{r['interval'][0]:+.1f} to {r['interval'][1]:+.1f} | {p} | {fate(one, civ)} | {fate(other, civ)} |")
+    return out
+
+
 def tables(name, exp):
     arms = {arm["name"]: (arm, {} if arm.get("pending") else games_of(name, arm)) for arm in exp.get("arms", [])}
     out = [f"# {exp['title']}", "", "*Made by `lab.py tables` from the raw games beside it.*" if arms or "player" in exp else "*Kept as it was reported.*", "", f"**Question.** {exp['question']}", "",
@@ -234,17 +261,10 @@ def tables(name, exp):
                            f"{r['interval'][0]:+.1f} to {r['interval'][1]:+.1f} | {r['better']}, {r['worse']} | {chance(r['p'])} | {now}{f' (before: {was})' if was else ''} |")
             out.append("")
     if exp.get("apart"):
-        out += ["## Side by side", "", "The two applications deal other games from the same seed, so nothing is paired: the distributions are compared.", "",
-                "| Scenario | Civ | Median: ToTEngine, OpenCiv2 lab | Mean difference | 95 in 100 | Chance alone | Won, stalemate, lost: ToTEngine | OpenCiv2 lab |", "| --- | --- | --- | ---: | :---: | ---: | --- | --- |"]
-        for pair in exp["apart"]:
-            (arm, one), (_, other) = arms[pair["one"]], arms[pair["other"]]
-            for civ in pair["civs"] if one and other else []:
-                r = apart(one, other, civ)
-                out.append(f"| {arm['title']} | {named(exp, arm, civ)} | {', '.join(number(statistics.median(g['end'][civ] for g in side.values())) for side in (one, other))} | {r['mean']:+.1f} | "
-                           f"{r['interval'][0]:+.1f} to {r['interval'][1]:+.1f} | {chance(r['p'])} | {fate(one, civ)} | {fate(other, civ)} |")
-            if not (one and other):
-                out.append(f"| {arm['title']} | not played in both yet | | | | | | |")
-        out.append("")
+        out += ["## Side by side", "", "The two applications deal other games from the same seed, so nothing is paired: the distributions are compared. *Chance alone* counts every way of dealing the games out.", "",
+                *beside(exp, arms, exp["apart"], "ToTEngine", "OpenCiv2 lab"), ""]
+    if exp.get("rules"):
+        out += ["## What the patch's rules change in ToTEngine", "", exp["rules_note"], "", *beside(exp, arms, exp["rules"], "without", "with the rules"), ""]
     if arms and not exp.get("scripted"):
         out += ["## Arms", "", "| Arm | Line-up | Sheet | Seeds | Faulty | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |", "| --- | --- | --- | --- | ---: | --- | ---: | ---: | --- | --- |"]
         for arm, games in arms.values():
@@ -349,7 +369,7 @@ def victory_page(exps):
            "- **Two rows a kind of player**: the *likeliest* win is the line-up in which that player wins most often; the *closest* the one whose share of wins is nearest to one half. *Only* means there is no second.",
            "- **Won** counts all games of the line-up. The verdict and the points are those of the one game that the seed and the command show: a decisive victory if there is one, else a marginal one, the first seed of that kind.",
            *([f"- **Played on commit `{old[0][:8]}`.** Computer play changes after it: on a newer version of ToTEngine the same seed plays another game. To see the games of this table, `git checkout {old[0][:8]}` first."] if old else []),
-           *(["- **†** Played by the original's rules. The scenario's author also asks for rules of the community patch ToTPP (`@COSMIC2`: no stack kills and others), which ToTEngine does not follow yet."]
+           *(["- **†** Played by the original's rules, before ToTEngine followed those the scenario's author asks for from the community patch ToTPP (`@COSMIC2`: no stack kills and others). A new game follows most of them by now; `--totpp=off` leaves them out."]
              if any(arm.get("totpp") for exp in exps.values() for arm in exp.get("arms", [])) else []),
            "- **A seed belongs to its application.** The same number starts another game elsewhere, so two applications can be compared by how often a side wins, never game by game.",
            "- **Points** are the scenario's objectives, a major one three. Verdicts go by the scenario's own thresholds; who alone is left before the last turn has won decisively.",
