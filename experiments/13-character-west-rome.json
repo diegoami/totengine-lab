@@ -1,13 +1,13 @@
 {
  "title": "A plan that wins, given to a computer player: West Rome",
  "question": "Does the original's AI do better as the West Romans when it sells idle buildings and buys cities with Diplomats, as the plan that wins does?",
- "answer": "Yes, by far. On 60 unseen seeds the character won 54 games and the original's AI in the same seat 9, with 16.6 objectives more on average. Payment in steps showed no gain, the last turns less than one point: both were taken out.",
- "short": "Yes: 54 of 60 won against 9, +16.6 objectives on unseen seeds.",
- "success": "Fixed before the judged games: at least 3 objectives more on average than the original's AI on the same 60 seeds, with chance alone under 0.01, else the part is taken out. The sheet was fixed too, on seeds 6001 to 6060. A final test on seeds 6901 to 6924 is still to be played.",
+ "answer": "Yes, by far. On 60 unseen seeds the character won 54 games and the original's AI in the same seat 9, with 16.6 objectives more on average. In a final test on 24 more it won 23, the original's AI 2. Payment in steps showed no gain, the last turns less than one point: both were taken out.",
+ "short": "Yes: 54 of 60 won against 9 on unseen seeds, and 23 of 24 against 2 in a final test.",
+ "success": "Fixed before the judged games: at least 3 objectives more on average than the original's AI on the same 60 seeds, with chance alone under 0.01, else the part is taken out. The sheet was fixed too, on seeds 6001 to 6060. The final test, on seeds 6901 to 6924 and played once, asked for 12 wins of 24 and more points than the original's AI with chance alone under 0.01.",
  "limits": "One scenario and one civ, against the original's AI, ported, in the other seats. It plays by a computer's rules: its cities finish units and buildings more cheaply than a person's, as in the original, in both arms alike; and it may buy a city only with twice the price in its treasury and without a treaty with the owner. The three tuning tables were played on three states of the engine; compare within a table.",
  "scenario": "The Fall of Rome, `FallRome/ROMFALL.scn`, by ToTPP's rules, as the scenario asks",
- "engine": "Judged: commit `a950cc04`. The tuning tables name theirs.",
- "engine_short": "`a950cc04`",
+ "engine": "Final test: commit `202235a2`. Judged: commit `a950cc04`. The tuning tables name theirs.",
+ "engine_short": "`202235a2`",
  "file": "FallRome/ROMFALL.scn",
  "civs": {
   "1": "West Romans",
@@ -19,6 +19,25 @@
   "7": "Huns"
  },
  "arms": [
+  {
+   "name": "original's AI, final",
+   "lineup": "original-units-1",
+   "seeds": "6901-6924",
+   "games": "final/original.jsonl",
+   "civs": [
+    1
+   ]
+  },
+  {
+   "name": "the character, final",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "6901-6924",
+   "games": "final/character.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/west-rome-judged.txt"
+  },
   {
    "name": "original's AI, judged",
    "lineup": "original-units-1",
@@ -33,6 +52,25 @@
    "lineup": "original-units-1,1=character-1",
    "seeds": "6101-6160",
    "games": "judged/character.jsonl",
+   "civs": [
+    1
+   ],
+   "sheet": "sheets/west-rome-judged.txt"
+  },
+  {
+   "name": "original's AI, check",
+   "lineup": "original-units-1",
+   "seeds": "6101-6160",
+   "games": "check/original.jsonl",
+   "civs": [
+    1
+   ]
+  },
+  {
+   "name": "the character, check",
+   "lineup": "original-units-1,1=character-1",
+   "seeds": "6101-6160",
+   "games": "check/character.jsonl",
    "civs": [
     1
    ],
@@ -240,9 +278,21 @@
  ],
  "comparisons": [
   {
+   "part": "The final test, `202235a2`",
+   "arm": "the character, final",
+   "against": "original's AI, final",
+   "civ": 1
+  },
+  {
    "part": "Judged, `a950cc04`",
    "arm": "the character, judged",
    "against": "original's AI, judged",
+   "civ": 1
+  },
+  {
+   "part": "The judged seeds again, `202235a2`: a check, no new judgement",
+   "arm": "the character, check",
+   "against": "original's AI, check",
    "civ": 1
   },
   {

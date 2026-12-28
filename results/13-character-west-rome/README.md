@@ -4,23 +4,35 @@
 
 **Question.** Does the original's AI do better as the West Romans when it sells idle buildings and buys cities with Diplomats, as the plan that wins does?
 
-**Answer.** Yes, by far. On 60 unseen seeds the character won 54 games and the original's AI in the same seat 9, with 16.6 objectives more on average. Payment in steps showed no gain, the last turns less than one point: both were taken out.
+**Answer.** Yes, by far. On 60 unseen seeds the character won 54 games and the original's AI in the same seat 9, with 16.6 objectives more on average. In a final test on 24 more it won 23, the original's AI 2. Payment in steps showed no gain, the last turns less than one point: both were taken out.
 
-**What counts as success.** Fixed before the judged games: at least 3 objectives more on average than the original's AI on the same 60 seeds, with chance alone under 0.01, else the part is taken out. The sheet was fixed too, on seeds 6001 to 6060. A final test on seeds 6901 to 6924 is still to be played.
+**What counts as success.** Fixed before the judged games: at least 3 objectives more on average than the original's AI on the same 60 seeds, with chance alone under 0.01, else the part is taken out. The sheet was fixed too, on seeds 6001 to 6060. The final test, on seeds 6901 to 6924 and played once, asked for 12 wins of 24 and more points than the original's AI with chance alone under 0.01.
 
 **Limits.** One scenario and one civ, against the original's AI, ported, in the other seats. It plays by a computer's rules: its cities finish units and buildings more cheaply than a person's, as in the original, in both arms alike; and it may buy a city only with twice the price in its treasury and without a treaty with the owner. The three tuning tables were played on three states of the engine; compare within a table.
 
-**Scenario.** The Fall of Rome, `FallRome/ROMFALL.scn`, by ToTPP's rules, as the scenario asks. **Engine.** Judged: commit `a950cc04`. The tuning tables name theirs.
+**Scenario.** The Fall of Rome, `FallRome/ROMFALL.scn`, by ToTPP's rules, as the scenario asks. **Engine.** Final test: commit `202235a2`. Judged: commit `a950cc04`. The tuning tables name theirs.
 
 ## Comparisons
 
 The same seeds on both sides; objectives at the deadline.
+
+### The final test, `202235a2`
+
+| Arm | Against | Civ | Games | Median | Mean difference | 95 in 100 | Better, worse | Chance alone | Won, stalemate, lost |
+| --- | --- | --- | ---: | --- | ---: | :---: | :---: | ---: | --- |
+| the character, final | original's AI, final | West Romans | 24 | 31 to 46.5 | +17.7 | +13.4 to +21.8 | 23, 1 | under 0.001 | 23, 0, 1 (before: 2, 7, 15) |
 
 ### Judged, `a950cc04`
 
 | Arm | Against | Civ | Games | Median | Mean difference | 95 in 100 | Better, worse | Chance alone | Won, stalemate, lost |
 | --- | --- | --- | ---: | --- | ---: | :---: | :---: | ---: | --- |
 | the character, judged | original's AI, judged | West Romans | 60 | 32 to 49 | +16.6 | +14.0 to +19.4 | 55, 5 | under 0.001 | 54, 2, 4 (before: 9, 24, 27) |
+
+### The judged seeds again, `202235a2`: a check, no new judgement
+
+| Arm | Against | Civ | Games | Median | Mean difference | 95 in 100 | Better, worse | Chance alone | Won, stalemate, lost |
+| --- | --- | --- | ---: | --- | ---: | :---: | :---: | ---: | --- |
+| the character, check | original's AI, check | West Romans | 60 | 32 to 48 | +17.2 | +14.4 to +20.1 | 57, 2 | under 0.001 | 55, 2, 3 (before: 8, 24, 28) |
 
 ### Tuning of the plan, `b20ff304`
 
@@ -59,8 +71,12 @@ The same seeds on both sides; objectives at the deadline.
 
 | Arm | Line-up | Sheet | Seeds | Faulty | Civ | Start | Median | Lowest to highest | Won, stalemate, lost |
 | --- | --- | --- | --- | ---: | --- | ---: | ---: | --- | --- |
+| original's AI, final | `original-units-1` |  | 6901-6924 | 0 | West Romans | 35 | 31 | 6 to 44 | 2, 7, 15 |
+| the character, final | `original-units-1,1=character-1` | `sheets/west-rome-judged.txt` | 6901-6924 | 0 | West Romans | 35 | 46.5 | 20 to 53 | 23, 0, 1 |
 | original's AI, judged | `original-units-1` |  | 6101-6160 | 0 | West Romans | 35 | 32 | 11 to 45 | 9, 24, 27 |
 | the character, judged | `original-units-1,1=character-1` | `sheets/west-rome-judged.txt` | 6101-6160 | 0 | West Romans | 35 | 49 | 26 to 53 | 54, 2, 4 |
+| original's AI, check | `original-units-1` |  | 6101-6160 | 0 | West Romans | 35 | 32 | 11 to 43 | 8, 24, 28 |
+| the character, check | `original-units-1,1=character-1` | `sheets/west-rome-judged.txt` | 6101-6160 | 0 | West Romans | 35 | 48 | 20 to 54 | 55, 2, 3 |
 | original's AI, tuning | `original-units-1` |  | 6001-6060 | 0 | West Romans | 35 | 32 | 12 to 41 | 7, 24, 29 |
 | 14 envoys, reserve 300, 600 a point | `original-units-1,1=character-1` | `sheets/west-rome-e14.txt` | 6001-6060 | 0 | West Romans | 35 | 47 | 14 to 54 | 52, 1, 7 |
 | 14 envoys, reserve 0, 600 a point | `original-units-1,1=character-1` | `sheets/west-rome-r0.txt` | 6001-6060 | 0 | West Romans | 35 | 46 | 11 to 54 | 49, 3, 8 |
