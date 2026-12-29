@@ -28,6 +28,7 @@ For a scenario, a seat and the engine commit named there:
 
 | Question | Answer | Games | Engine |
 | --- | --- | ---: | --- |
+| [For each scenario, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?](results/01-one-seat-wins/README.md) | Not played yet. | 336 | `caf8dbe1` |
 
 <!-- /index -->
 
