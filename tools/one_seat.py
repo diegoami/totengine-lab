@@ -81,9 +81,8 @@ def summarize(exp_name, exp, seeds):
     lines = [f"# {exp['title']}", "", "*Made by `tools/one_seat.py` from the raw games in this folder.*", "",
              f"**Question.** {exp['question']}", "", f"**Answer.** {exp['answer']}", "",
              f"**What counts as success.** {exp['success']}", "", f"**Limits.** {exp['limits']}", "",
-             f"**Engine.** {exp['engine']}", "", "## Results", "",
-             "| Scenario | Age | Civ | Seats | Won | Decisive | Marginal | Stalemate | Lost | Faulty | Mean points | Seeds won |",
-             "| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |"]
+             f"**Engine.** {exp['engine']}", "", "## Can win by scenario", "",
+             "A win is decisive or marginal victory. Where a scenario has a protagonist, others win when the protagonist fails its own thresholds; the detailed table keeps that verdict. `none` means a game ended without a verdict for that civ.", ""]
     for scenario in exp["batch"]:
         entry = {"name": scenario["name"], "age": scenario["age"], "file": scenario["file"], "civs": []}
         for civ_s, name in sorted(scenario["civs"].items(), key=lambda kv: int(kv[0])):
@@ -96,6 +95,7 @@ def summarize(exp_name, exp, seeds):
             for seed, g in games.items():
                 v = g["verdict"][civ] if civ < len(g["verdict"]) else None
                 rows.append((seed, g, v))
+            protagonist = next((g["protagonist"] for _, g, _ in rows if g.get("protagonist")), 0)
             good = [(s, g, v) for s, g, v in rows if g.get("gaps", 0) == 0]
             wins = [(s, g, v) for s, g, v in good if v is not None and v < 2]
             dec = sum(v == 0 for _, _, v in wins)
@@ -106,13 +106,19 @@ def summarize(exp_name, exp, seeds):
             faulty = len(rows) - len(good)
             points = [g["end"][civ] for _, g, _ in good]
             mean = statistics.fmean(points) if points else 0
-            entry["civs"].append({"civ": civ, "name": name, "seeds": len(games), "won": len(wins), "decisive": dec, "marginal": mar,
-                                  "stalemate": stale, "lost": lost, "no_verdict": none, "faulty": faulty, "mean_points": mean,
-                                  "seeds_won": [s for s, _, _ in wins]})
-            seeds_won = ", ".join(str(s) for s in [s for s, _, _ in wins][:12]) or "-"
-            verdicts = "yes" if wins else "no"
-            lines.append(f"| {scenario['name']} | {scenario['age']} | {name} | {len(games)} | {len(wins)} | {dec} | {mar} | {stale} | {lost} | {faulty} | {mean:.1f} | {seeds_won} |")
+            entry["civs"].append({"civ": civ, "name": name, "protagonist": protagonist == civ or protagonist == 0, "seeds": len(games),
+                                  "won": len(wins), "decisive": dec, "marginal": mar, "stalemate": stale, "lost": lost,
+                                  "no_verdict": none, "faulty": faulty, "mean_points": mean, "seeds_won": [s for s, _, _ in wins]})
         summary["scenarios"].append(entry)
+        winners = [f"{c['name']} ({c['won']}/{c['seeds']})" for c in entry["civs"] if c["won"]]
+        lines.append(f"- **{scenario['name']}** — {', '.join(winners) if winners else 'no civ won'}")
+    lines += ["", "## Detail", "",
+              "| Scenario | Age | Civ | Own objectives? | Seats | Won | Decisive | Marginal | Stalemate | Lost | No verdict | Faulty | Mean points | Seeds won |",
+              "| --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |"]
+    for scenario, entry in zip(exp["batch"], summary["scenarios"]):
+        for c in entry["civs"]:
+            seeds_won = ", ".join(str(s) for s in c["seeds_won"][:12]) or "-"
+            lines.append(f"| {scenario['name']} | {scenario['age']} | {c['name']} | {'yes' if c['protagonist'] else 'no (opponent)'} | {c['seeds']} | {c['won']} | {c['decisive']} | {c['marginal']} | {c['stalemate']} | {c['lost']} | {c['no_verdict']} | {c['faulty']} | {c['mean_points']:.1f} | {seeds_won} |")
     outdir = ROOT / "results" / exp_name
     outdir.mkdir(parents=True, exist_ok=True)
     (outdir / "README.md").write_text("\n".join(lines).rstrip() + "\n")

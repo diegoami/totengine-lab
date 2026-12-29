@@ -1,8 +1,8 @@
 {
  "title": "One strong-player seat against the original AI: batch 1",
  "question": "For each scenario, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?",
- "answer": "Not played yet.",
- "short": "Not played yet.",
+ "answer": "First batch, 12 seeds (1-12), builtin-2 in one seat and original-units-1 elsewhere: wins exist in all five scenarios. Spanish Armada: all seven civs won, Dutch 12/12 and French 10/12; American Civil War: four non-Federal civs 12/12 while Federals won 0/12; Alexander: six non-Macedonian civs won 10-12/12 while Macedonian Greeks won 0/12; Falklands: Argentinians 6/12, British 0/12; World War II Europe: Allies 1/12, every other civ 0/12. A non-protagonist win means the protagonist failed its thresholds.",
+ "short": "Wins in all five scenarios; Dutch 12/12, four Civil War non-Federals 12/12, six non-Macedonians 10-12/12, Falklands Argentina 6/12, WWII Allies 1/12.",
  "success": "One seat builtin-2, every other seat original-units-1 (never builtin-1). Seeds 1 to 12. A win is the scenario's own threshold at the deadline: decisive or marginal victory; stalemate and defeat are not wins. Report every civ that won and its count.",
  "limits": "builtin-2 is our current stand-in for a strong player; a loss does not prove a human cannot win. This is the first batch of scenarios, not all of them. One engine commit only.",
  "scenario": "The Falklands War; The American Civil War; The Spanish Armada; World War II, Europe; Alexander the Great",
@@ -11,15 +11,68 @@
  "games": "336",
  "page_by_hand": true,
  "batch": [
-  {"name": "The Falklands War", "age": "Modern", "file": "Scenario/Falklands/falkland.scn",
-   "civs": {"5": "Argentinians", "6": "British"}},
-  {"name": "The American Civil War", "age": "Industrial", "file": "Scenario/CIVILWAR/civilwar.SCN",
-   "civs": {"3": "Europeans", "4": "Kentuckians", "5": "Federals", "6": "Confederates", "7": "Indians"}},
-  {"name": "The Spanish Armada", "age": "Renaissance and discovery", "file": "Scenario/Armada/armada.scn",
-   "civs": {"1": "Dutch", "2": "Holy League", "3": "Huguenots", "4": "English", "5": "French", "6": "Spanish", "7": "Scots"}},
-  {"name": "World War II, Europe", "age": "World wars", "file": "Scenario/WWII/WWII.SCN",
-   "civs": {"1": "Russians", "2": "Turks", "3": "Axis", "4": "Spanish", "5": "Neutrals", "6": "Allies", "7": "French"}},
-  {"name": "Alexander the Great", "age": "Ancient", "file": "Scenario/ALEXANDR/Alexandr.scn",
-   "civs": {"1": "Macedonian Greeks", "2": "Independent Greeks", "3": "Persians", "4": "Indians", "5": "Egyptians", "6": "Phoenicians", "7": "Thracians and Allies"}}
+  {
+   "name": "The Falklands War",
+   "age": "Modern",
+   "file": "Scenario/Falklands/falkland.scn",
+   "civs": {
+    "5": "Argentinians",
+    "6": "British"
+   }
+  },
+  {
+   "name": "The American Civil War",
+   "age": "Industrial",
+   "file": "Scenario/CIVILWAR/civilwar.SCN",
+   "civs": {
+    "3": "Europeans",
+    "4": "Kentuckians",
+    "5": "Federals",
+    "6": "Confederates",
+    "7": "Indians"
+   }
+  },
+  {
+   "name": "The Spanish Armada",
+   "age": "Renaissance and discovery",
+   "file": "Scenario/Armada/armada.scn",
+   "civs": {
+    "1": "Dutch",
+    "2": "Holy League",
+    "3": "Huguenots",
+    "4": "English",
+    "5": "French",
+    "6": "Spanish",
+    "7": "Scots"
+   }
+  },
+  {
+   "name": "World War II, Europe",
+   "age": "World wars",
+   "file": "Scenario/WWII/WWII.SCN",
+   "civs": {
+    "1": "Russians",
+    "2": "Turks",
+    "3": "Axis",
+    "4": "Spanish",
+    "5": "Neutrals",
+    "6": "Allies",
+    "7": "French"
+   }
+  },
+  {
+   "name": "Alexander the Great",
+   "age": "Ancient",
+   "file": "Scenario/ALEXANDR/Alexandr.scn",
+   "civs": {
+    "1": "Macedonian Greeks",
+    "2": "Independent Greeks",
+    "3": "Persians",
+    "4": "Indians",
+    "5": "Egyptians",
+    "6": "Phoenicians",
+    "7": "Thracians and Allies"
+   }
+  }
  ]
 }
