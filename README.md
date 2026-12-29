@@ -17,6 +17,11 @@ For a scenario, a seat and the engine commit named there:
 - **A result belongs to its engine commit.** When computer play changes, the commit is named; a new count uses new seeds on the new commit.
 - **No proof of impossibility:** a loss with `builtin-2` shows that this stand-in did not win; a person or a stronger program may still win. It does show what our current strong-player attempt can do.
 
+## Baseline and specialized AIs
+
+- **Baseline:** one general strong-player AI, frozen for all scenarios, tested without per-scenario tuning. Currently `builtin-2` is the baseline. Experiments 01, 02, ... measure it in one seat against `original-units-1` everywhere else. The baseline tells us which scenario/seat a general AI can already win and which need something else.
+- **Specialized AI:** only after the baseline fails a seat, a separate policy for that scenario and seat may be built: a `character-1` sheet, a stronger plan/program, or later a stronger AI. It is judged with the same standard AI in the other seats, on seeds not used for tuning, and reported beside the baseline. It never silently replaces the baseline.
+
 ## Layout
 
 - `experiments/` — a question, line-ups, seeds and result definition, committed before its games.
@@ -29,7 +34,7 @@ For a scenario, a seat and the engine commit named there:
 | Question | Answer | Games | Engine |
 | --- | --- | ---: | --- |
 | [For each scenario, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?](results/01-one-seat-wins/README.md) | Wins in all five scenarios; Dutch 12/12, four Civil War non-Federals 12/12, six non-Macedonians 10-12/12, Falklands Argentina 6/12, WWII Allies 1/12. | 336 | `caf8dbe1` |
-| [For each scenario, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?](results/02-one-seat-wins/README.md) | Not played yet. | 336 | `caf8dbe1` |
+| [For each scenario, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?](results/02-one-seat-wins/README.md) | Americans 11/12 and Boers 11/12; Seljuk Turks 1/12; German Empire 0/12; War of 1812 Americans 7/12. | 336 | `caf8dbe1` |
 
 <!-- /index -->
 
