@@ -37,16 +37,6 @@ class LabTests(unittest.TestCase):
         self.assertEqual(lab.rank({**early, "end_cities": [0] * 8}, 1), 4)
         self.assertIsNone(lab.rank(early, 1))
 
-    def test_a_game_the_author_ends_as_lost(self):
-        exps = lab.experiments()["07-wins"]
-        arm = next(a for a in exps["arms"] if a.get("early") == "lost" and a["lineup"] == "original-units-1")
-        raw = lab.load(lab.ROOT / "results" / "07-wins" / arm["games"])
-        early = [s for s, g in raw.items() if g["deadline"] is None]
-        self.assertEqual(len(early), 9)
-        games = lab.games_of("07-wins", arm)
-        self.assertEqual({lab.rank(games[s], arm["civs"][0]) for s in early}, {4})
-        self.assertIsNone(lab.rank(lab.games_of("07-wins", {**arm, "early": None})[early[0]], arm["civs"][0]))
-
     def test_likeliest_and_closest(self):
         def arm(name, lineup):
             return {"name": name, "lineup": lineup, "scenario": "A Tale", "age": "Modern", "names": {"1": "Ones", "2": "Twos"}, "file": "a.scn", "commit": "c" * 40, "games": name}

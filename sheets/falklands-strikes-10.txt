@@ -1,3 +1,0 @@
-character-1
-scenario f7d462d118c85783
-6 strikes 10

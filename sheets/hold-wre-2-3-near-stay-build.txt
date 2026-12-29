@@ -1,4 +1,0 @@
-character-1
-# The Fall of Rome, all its versions, by a fingerprint of its cities.
-scenario a2b27539c016dd77
-1 hold 2 3 near stay build
