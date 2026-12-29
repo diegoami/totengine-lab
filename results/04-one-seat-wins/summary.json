@@ -1,0 +1,121 @@
+{
+ "experiment": "04-one-seat-wins",
+ "title": "One strong-player seat against the original AI: Ancient Empires 3500 BC (Seeds of Greatness)",
+ "question": "For Ancient Empires 3500 BC, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?",
+ "engine": "`caf8dbe1`",
+ "seeds": "1-12",
+ "scenarios": [
+  {
+   "name": "Ancient Empires 3500 BC",
+   "age": "Ancient",
+   "file": "Scenario/Ancient Empires 3500 BC/AE-3500B.SCN",
+   "civs": [
+    {
+     "civ": 1,
+     "name": "Hittites",
+     "protagonist": true,
+     "seeds": 12,
+     "won": 0,
+     "decisive": 0,
+     "marginal": 0,
+     "stalemate": 0,
+     "lost": 12,
+     "no_verdict": 0,
+     "faulty": 0,
+     "mean_points": 0.5,
+     "seeds_won": []
+    },
+    {
+     "civ": 2,
+     "name": "Babylonians",
+     "protagonist": true,
+     "seeds": 12,
+     "won": 0,
+     "decisive": 0,
+     "marginal": 0,
+     "stalemate": 0,
+     "lost": 12,
+     "no_verdict": 0,
+     "faulty": 0,
+     "mean_points": 0.25,
+     "seeds_won": []
+    },
+    {
+     "civ": 3,
+     "name": "Assyrians",
+     "protagonist": true,
+     "seeds": 12,
+     "won": 0,
+     "decisive": 0,
+     "marginal": 0,
+     "stalemate": 0,
+     "lost": 12,
+     "no_verdict": 0,
+     "faulty": 0,
+     "mean_points": 0.5,
+     "seeds_won": []
+    },
+    {
+     "civ": 4,
+     "name": "Egyptians",
+     "protagonist": true,
+     "seeds": 12,
+     "won": 0,
+     "decisive": 0,
+     "marginal": 0,
+     "stalemate": 0,
+     "lost": 12,
+     "no_verdict": 0,
+     "faulty": 0,
+     "mean_points": 0.5833333333333334,
+     "seeds_won": []
+    },
+    {
+     "civ": 5,
+     "name": "Persians",
+     "protagonist": true,
+     "seeds": 12,
+     "won": 0,
+     "decisive": 0,
+     "marginal": 0,
+     "stalemate": 0,
+     "lost": 12,
+     "no_verdict": 0,
+     "faulty": 0,
+     "mean_points": 0.6666666666666666,
+     "seeds_won": []
+    },
+    {
+     "civ": 6,
+     "name": "Greeks",
+     "protagonist": true,
+     "seeds": 12,
+     "won": 0,
+     "decisive": 0,
+     "marginal": 0,
+     "stalemate": 0,
+     "lost": 12,
+     "no_verdict": 0,
+     "faulty": 0,
+     "mean_points": 1.0,
+     "seeds_won": []
+    },
+    {
+     "civ": 7,
+     "name": "Minoans",
+     "protagonist": true,
+     "seeds": 12,
+     "won": 0,
+     "decisive": 0,
+     "marginal": 0,
+     "stalemate": 0,
+     "lost": 12,
+     "no_verdict": 0,
+     "faulty": 0,
+     "mean_points": 0.5,
+     "seeds_won": []
+    }
+   ]
+  }
+ ]
+}

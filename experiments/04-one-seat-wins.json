@@ -1,8 +1,8 @@
 {
  "title": "One strong-player seat against the original AI: Ancient Empires 3500 BC (Seeds of Greatness)",
  "question": "For Ancient Empires 3500 BC, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?",
- "answer": "Not played yet.",
- "short": "Not played yet.",
+ "answer": "Built-in baseline on seeds 1-12: no civilization won Ancient Empires 3500 BC (0/12 for each of Hittites, Babylonians, Assyrians, Egyptians, Persians, Greeks and Minoans). The scenario needs 5 of the 7 capital objectives for a marginal victory and all 7 for a decisive one; mean objectives ended between 0.2 and 1.0, the best being Persians with 2 (a marginal defeat). All 84 games finished at the deadline with no missing engine reads.",
+ "short": "No civ won (all seven 0/12; best Persians with 2 of 7 objectives).",
  "success": "One seat builtin-2, every other seat original-units-1 (never builtin-1). Seeds 1 to 12. A win is the scenario's own threshold at the deadline: decisive or marginal victory; stalemate and defeat are not wins. Report every civ that won and its count.",
  "limits": "builtin-2 is our current stand-in for a strong player; a loss does not prove a human cannot win. The scenario's author gives one events file per playable civilization, chosen before the game by the AE-3500B.BAT batch file; each arm plays a staged folder that holds the events file of the strong player's seat (the same file the original selects for that player). One engine commit only.",
  "scenario": "Ancient Empires 3500 BC (Seeds of Greatness)",
