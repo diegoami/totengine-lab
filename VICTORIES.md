@@ -30,6 +30,7 @@ Which side comes out ahead, with which AI, in which application. Nobody plays to
 
 - **Two rows a kind of player**: the *likeliest* win is the line-up in which that player wins most often; the *closest* the one whose share of wins is nearest to one half. *Only* means there is no second.
 - **Won** counts all games of the line-up. The verdict and the points are those of the one game that the seed and the command show: a decisive victory if there is one, else a marginal one, the first seed of that kind.
+- **Played on commit `ed19ae1f`.** Computer play changes after it: on a newer version of ToTEngine the same seed plays another game. To see the games of this table, `git checkout ed19ae1f` first.
 - **†** The scenario's author also asks for rules of the community patch ToTPP (`@COSMIC2`: no stack kills and others), and ToTEngine's games follow them; with `--totpp=off` the same seed plays another game.
 - **A seed belongs to its application.** The same number starts another game elsewhere, so two applications can be compared by how often a side wins, never game by game.
 - **Points** are the scenario's objectives, a major one three. Verdicts go by the scenario's own thresholds; who alone is left before the last turn has won decisively.
