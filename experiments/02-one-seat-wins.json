@@ -1,0 +1,25 @@
+{
+ "title": "One strong-player seat against the original AI: batch 2",
+ "question": "For each scenario, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?",
+ "answer": "Not played yet.",
+ "short": "Not played yet.",
+ "success": "One seat builtin-2, every other seat original-units-1 (never builtin-1). Seeds 1 to 12. A win is the scenario's own threshold at the deadline: decisive or marginal victory; stalemate and defeat are not wins. Report every civ that won and its count.",
+ "limits": "builtin-2 is our current stand-in for a strong player; a loss does not prove a human cannot win. This is the second batch of scenarios, not all of them. One engine commit only.",
+ "scenario": "The American Revolution; The Crusades; The Boer War; World War One; War of 1812",
+ "engine": "Commit `caf8dbe1`; seeds 1 to 12 for each civilization.",
+ "engine_short": "`caf8dbe1`",
+ "games": "336",
+ "page_by_hand": true,
+ "batch": [
+  {"name": "The American Revolution", "age": "18th century and Napoleonic", "file": "Scenario/INDEPEND/independ.scn",
+   "civs": {"3": "French", "5": "Americans", "6": "British", "7": "Iroquois and Allies"}},
+  {"name": "The Crusades", "age": "Medieval", "file": "Scenario/CRUSADES/crusades.scn",
+   "civs": {"1": "English Normans", "2": "Italians and Normans", "3": "Germans", "4": "French and Burgundians", "5": "Seljuk Turks", "6": "Byzantine Greeks", "7": "Fatimid Egyptians"}},
+  {"name": "The Boer War", "age": "Industrial", "file": "Scenario/BoerWar/BoerWar.scn",
+   "civs": {"2": "Zulus", "3": "Germans", "4": "Portuguese", "5": "Boers", "6": "British Empire", "7": "Neutral Africans"}},
+  {"name": "World War One", "age": "World wars", "file": "Scenario/WorldWarOne/worldwarone.scn",
+   "civs": {"1": "Russian Empire", "2": "Austria-Hungary", "3": "German Empire", "4": "Ottoman Empire", "5": "United States", "6": "Entente cordiale", "7": "Italy"}},
+  {"name": "War of 1812", "age": "18th century and Napoleonic", "file": "Scenario/War1812/1812.scn",
+   "civs": {"3": "Six Nations", "5": "Americans", "6": "British"}}
+ ]
+}
