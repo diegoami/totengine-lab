@@ -1,8 +1,8 @@
 {
  "title": "One strong-player seat against the original AI: Fall of Rome and Bronze Age",
  "question": "For The Fall of Rome and Bronze Age, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?",
- "answer": "Not played yet.",
- "short": "Not played yet.",
+ "answer": "Built-in baseline on seeds 1-12: The Fall of Rome: protagonist West Romans won 0/12 (mean 17.3 of 100; threshold 37 marginal victory, 42 decisive); the other six civs are marked winners when West Rome fails, led by Byzantines 12/12 and Huns 10/12. Bronze Age (own objectives for all): only Egyptians won, 1/12 (marginal); Sea Peoples 0, Babylonians 0, Hittites 0, Assyrians 0, Greeks 0, Minor Powers 0.",
+ "short": "Fall of Rome: West Romans 0/12 (others win when it fails; Byzantines 12/12); Bronze Age: only Egyptians 1/12.",
  "success": "One seat builtin-2, every other seat original-units-1 (never builtin-1). Seeds 1 to 12. A win is the scenario's own threshold at the deadline: decisive or marginal victory; stalemate and defeat are not wins. Report every civ that won and its count.",
  "limits": "builtin-2 is our current stand-in for a strong player; a loss does not prove a human cannot win. The seven Fall of Rome versions are not in this run. One engine commit only.",
  "scenario": "The Fall of Rome; Bronze Age, Ancient Empires 1200 BC",
