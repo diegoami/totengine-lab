@@ -1,0 +1,38 @@
+{
+ "title": "One strong-player seat against the original AI: Ancient Empires 3500 BC (Seeds of Greatness)",
+ "question": "For Ancient Empires 3500 BC, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?",
+ "answer": "Not played yet.",
+ "short": "Not played yet.",
+ "success": "One seat builtin-2, every other seat original-units-1 (never builtin-1). Seeds 1 to 12. A win is the scenario's own threshold at the deadline: decisive or marginal victory; stalemate and defeat are not wins. Report every civ that won and its count.",
+ "limits": "builtin-2 is our current stand-in for a strong player; a loss does not prove a human cannot win. The scenario's author gives one events file per playable civilization, chosen before the game by the AE-3500B.BAT batch file; each arm plays a staged folder that holds the events file of the strong player's seat (the same file the original selects for that player). One engine commit only.",
+ "scenario": "Ancient Empires 3500 BC (Seeds of Greatness)",
+ "engine": "Commit `caf8dbe1`; seeds 1 to 12 for each civilization.",
+ "engine_short": "`caf8dbe1`",
+ "games": "84",
+ "page_by_hand": true,
+ "batch": [
+  {
+   "name": "Ancient Empires 3500 BC",
+   "age": "Ancient",
+   "file": "Scenario/Ancient Empires 3500 BC/AE-3500B.SCN",
+   "files": {
+    "1": "Scenario/Ancient Empires 3500 BC (Hittites)/AE-3500B.SCN",
+    "2": "Scenario/Ancient Empires 3500 BC (Babylonians)/AE-3500B.SCN",
+    "3": "Scenario/Ancient Empires 3500 BC (Assyrians)/AE-3500B.SCN",
+    "4": "Scenario/Ancient Empires 3500 BC (Egyptians)/AE-3500B.SCN",
+    "5": "Scenario/Ancient Empires 3500 BC (Persians)/AE-3500B.SCN",
+    "6": "Scenario/Ancient Empires 3500 BC (Greeks)/AE-3500B.SCN",
+    "7": "Scenario/Ancient Empires 3500 BC (Minoans)/AE-3500B.SCN"
+   },
+   "civs": {
+    "1": "Hittites",
+    "2": "Babylonians",
+    "3": "Assyrians",
+    "4": "Egyptians",
+    "5": "Persians",
+    "6": "Greeks",
+    "7": "Minoans"
+   }
+  }
+ ]
+}

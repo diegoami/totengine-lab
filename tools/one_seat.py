@@ -52,7 +52,7 @@ def run_arm(job):
         return (scenario["name"], civ, "kept")
     path.parent.mkdir(parents=True, exist_ok=True)
     home = Path(os.environ.get("CIVTOT_HOME", ""))
-    scenario_path = Path(scenario["file"])
+    scenario_path = Path((scenario.get("files") or {}).get(str(civ), scenario["file"]))
     if not scenario_path.is_absolute():
         scenario_path = home / scenario_path
     engine = Path(args.engine or os.environ.get("TOTENGINE_DIR") or ROOT.parent / "totengine")
