@@ -35,6 +35,7 @@ For a scenario, a seat and the engine commit named there:
 | --- | --- | ---: | --- |
 | [For each scenario, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?](results/01-one-seat-wins/README.md) | Wins in all five scenarios; Dutch 12/12, four Civil War non-Federals 12/12, six non-Macedonians 10-12/12, Falklands Argentina 6/12, WWII Allies 1/12. | 336 | `caf8dbe1` |
 | [For each scenario, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?](results/02-one-seat-wins/README.md) | Americans 11/12 and Boers 11/12; Seljuk Turks 1/12; German Empire 0/12; War of 1812 Americans 7/12. | 336 | `caf8dbe1` |
+| [For each Fall of Rome version and Bronze Age, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?](results/03-one-seat-wins/README.md) | Not played yet. | 756 | `caf8dbe1` |
 
 <!-- /index -->
 

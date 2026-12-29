@@ -1,0 +1,141 @@
+{
+ "title": "One strong-player seat against the original AI: Fall of Rome and Bronze Age",
+ "question": "For each Fall of Rome version and Bronze Age, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?",
+ "answer": "Not played yet.",
+ "short": "Not played yet.",
+ "success": "One seat builtin-2, every other seat original-units-1 (never builtin-1). Seeds 1 to 12. A win is the scenario's own threshold at the deadline: decisive or marginal victory; stalemate and defeat are not wins. Report every civ that won and its count.",
+ "limits": "builtin-2 is our current stand-in for a strong player; a loss does not prove a human cannot win. Fall of Rome has eight files (the main file and seven versions, one for each civilization) and Bronze Age is the ninth file. One engine commit only.",
+ "scenario": "The Fall of Rome (main and seven versions); Bronze Age, Ancient Empires 1200 BC",
+ "engine": "Commit `caf8dbe1`; seeds 1 to 12 for each civilization.",
+ "engine_short": "`caf8dbe1`",
+ "games": "756",
+ "page_by_hand": true,
+ "batch": [
+  {
+   "name": "The Fall of Rome",
+   "age": "Ancient",
+   "file": "FallRome/ROMFALL.scn",
+   "civs": {
+    "1": "West Romans",
+    "2": "Anglo-Saxons",
+    "3": "Francs",
+    "4": "Vandals",
+    "5": "Visigoths",
+    "6": "Byzantines",
+    "7": "Huns"
+   }
+  },
+  {
+   "name": "The Fall of Rome, the West Romans' version",
+   "age": "Ancient",
+   "file": "FallRome/SCN/ROMFALL_WRE.scn",
+   "civs": {
+    "1": "West Romans",
+    "2": "Anglo-Saxons",
+    "3": "Francs",
+    "4": "Vandals",
+    "5": "Visigoths",
+    "6": "Byzantines",
+    "7": "Huns"
+   }
+  },
+  {
+   "name": "The Fall of Rome, the Byzantines' version",
+   "age": "Ancient",
+   "file": "FallRome/SCN/ROMFALL_ERE.scn",
+   "civs": {
+    "1": "West Romans",
+    "2": "Anglo-Saxons",
+    "3": "Francs",
+    "4": "Vandals",
+    "5": "Visigoths",
+    "6": "Byzantines",
+    "7": "Huns"
+   }
+  },
+  {
+   "name": "The Fall of Rome, the Huns' version",
+   "age": "Ancient",
+   "file": "FallRome/SCN/ROMFALL_HUN.scn",
+   "civs": {
+    "1": "West Romans",
+    "2": "Anglo-Saxons",
+    "3": "Francs",
+    "4": "Vandals",
+    "5": "Visigoths",
+    "6": "Byzantines",
+    "7": "Huns"
+   }
+  },
+  {
+   "name": "The Fall of Rome, the Vandals' version",
+   "age": "Ancient",
+   "file": "FallRome/SCN/ROMFALL_VAN.scn",
+   "civs": {
+    "1": "West Romans",
+    "2": "Anglo-Saxons",
+    "3": "Francs",
+    "4": "Vandals",
+    "5": "Visigoths",
+    "6": "Byzantines",
+    "7": "Huns"
+   }
+  },
+  {
+   "name": "The Fall of Rome, the Visigoths' version",
+   "age": "Ancient",
+   "file": "FallRome/SCN/ROMFALL_VIS.scn",
+   "civs": {
+    "1": "West Romans",
+    "2": "Anglo-Saxons",
+    "3": "Francs",
+    "4": "Vandals",
+    "5": "Visigoths",
+    "6": "Byzantines",
+    "7": "Huns"
+   }
+  },
+  {
+   "name": "The Fall of Rome, the Francs' version",
+   "age": "Ancient",
+   "file": "FallRome/SCN/ROMFALL_FRA.scn",
+   "civs": {
+    "1": "West Romans",
+    "2": "Anglo-Saxons",
+    "3": "Francs",
+    "4": "Vandals",
+    "5": "Visigoths",
+    "6": "Byzantines",
+    "7": "Huns"
+   }
+  },
+  {
+   "name": "The Fall of Rome, the Anglo-Saxons' version",
+   "age": "Ancient",
+   "file": "FallRome/SCN/ROMFALL_SAX.scn",
+   "civs": {
+    "1": "West Romans",
+    "2": "Anglo-Saxons",
+    "3": "Francs",
+    "4": "Vandals",
+    "5": "Visigoths",
+    "6": "Byzantines",
+    "7": "Huns"
+   }
+  },
+  {
+   "name": "Bronze Age, Ancient Empires 1200 BC",
+   "age": "Ancient",
+   "file": "Scenario/ToT_AE-1200BC/ae-1200b.scn",
+   "civs": {
+    "1": "Sea Peoples",
+    "2": "Babylonians",
+    "3": "Hittites",
+    "4": "Assyrians",
+    "5": "Egyptians",
+    "6": "Greeks",
+    "7": "Minor Powers"
+   }
+  }
+ ]
+}
