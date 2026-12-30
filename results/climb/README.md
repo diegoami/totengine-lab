@@ -5,3 +5,7 @@ Development only. All full runs here are exploratory. Use seeds 31501–31516 ag
 ## Short Prince intervention, planned after inspecting the paired openings
 
 Keep the second phalanx (slot 53) at Thebes on T1 by removing only its initial trip to Athens. Run the same 16 development seeds at Prince until T11. At the start of T10 compare holding Thebes, Athens and all three original cities with the existing Prince runs. Also count original cities plus Ephesus and Sardis to expose any cost elsewhere. A candidate for further study should improve retention of all three without decreasing Athens retention. These are exploratory tests of a local change. No inference about deadline wins.
+
+## Second Prince intervention
+
+The extra phalanx improved T10 Thebes retention from 10 to 11 but left the five-city count at 1. Instead keep veteran gun 52 in Thebes until T11. Drop its own first six turns of orders, keeping the phalanx trip and all other orders. Compare on the same development seeds at T10, with the same measures. A better home defense that costs Sardis needs a separate acquisition plan.
