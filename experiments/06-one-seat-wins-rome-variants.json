@@ -1,0 +1,192 @@
+{
+  "title": "One strong-player seat against the original AI: Fall of Rome variants",
+  "question": "Which civilizations can win in each of the seven Fall of Rome variants with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Each variant uses its own start and the loader's matching rules and events; every civilization is tested on each fixed variant. The main Fall of Rome file was covered by experiment 03. Engine gaps, failures, and unverifiable early endings are reported separately. Use the same frozen engine for all seats.",
+  "scenario": "The seven Fall of Rome variants",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "588",
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "The Fall of Rome (Byzantines)",
+      "age": "Ancient",
+      "file": "FallRome/SCN/ROMFALL_ERE.scn",
+      "civs": {
+        "1": "West Romans",
+        "2": "Anglo-Saxons",
+        "3": "Francs",
+        "4": "Vandals",
+        "5": "Visigoths",
+        "6": "Byzantines",
+        "7": "Huns"
+      },
+      "thresholds": [
+        55,
+        46,
+        35,
+        26
+      ],
+      "protagonist": 6,
+      "maps": 1,
+      "turn": 0,
+      "limit": 111,
+      "notes": "The scenario file selects civilization 6 and its accompanying rules and events. Every civilization is tested in this fixed variant."
+    },
+    {
+      "name": "The Fall of Rome (Francs)",
+      "age": "Ancient",
+      "file": "FallRome/SCN/ROMFALL_FRA.scn",
+      "civs": {
+        "1": "West Romans",
+        "2": "Anglo-Saxons",
+        "3": "Francs",
+        "4": "Vandals",
+        "5": "Visigoths",
+        "6": "Byzantines",
+        "7": "Huns"
+      },
+      "thresholds": [
+        21,
+        16,
+        11,
+        9
+      ],
+      "protagonist": 3,
+      "maps": 1,
+      "turn": 0,
+      "limit": 111,
+      "notes": "The scenario file selects civilization 3 and its accompanying rules and events. Every civilization is tested in this fixed variant."
+    },
+    {
+      "name": "The Fall of Rome (Huns)",
+      "age": "Ancient",
+      "file": "FallRome/SCN/ROMFALL_HUN.scn",
+      "civs": {
+        "1": "West Romans",
+        "2": "Anglo-Saxons",
+        "3": "Francs",
+        "4": "Vandals",
+        "5": "Visigoths",
+        "6": "Byzantines",
+        "7": "Huns"
+      },
+      "thresholds": [
+        66,
+        49,
+        36,
+        23
+      ],
+      "protagonist": 7,
+      "maps": 1,
+      "turn": 0,
+      "limit": 111,
+      "notes": "The scenario file selects civilization 7 and its accompanying rules and events. Every civilization is tested in this fixed variant."
+    },
+    {
+      "name": "The Fall of Rome (Anglo-Saxons)",
+      "age": "Ancient",
+      "file": "FallRome/SCN/ROMFALL_SAX.scn",
+      "civs": {
+        "1": "West Romans",
+        "2": "Anglo-Saxons",
+        "3": "Francs",
+        "4": "Vandals",
+        "5": "Visigoths",
+        "6": "Byzantines",
+        "7": "Huns"
+      },
+      "thresholds": [
+        19,
+        12,
+        9,
+        6
+      ],
+      "protagonist": 2,
+      "maps": 1,
+      "turn": 0,
+      "limit": 111,
+      "notes": "The scenario file selects civilization 2 and its accompanying rules and events. Every civilization is tested in this fixed variant."
+    },
+    {
+      "name": "The Fall of Rome (Vandals)",
+      "age": "Ancient",
+      "file": "FallRome/SCN/ROMFALL_VAN.scn",
+      "civs": {
+        "1": "West Romans",
+        "2": "Anglo-Saxons",
+        "3": "Francs",
+        "4": "Vandals",
+        "5": "Visigoths",
+        "6": "Byzantines",
+        "7": "Huns"
+      },
+      "thresholds": [
+        21,
+        14,
+        11,
+        8
+      ],
+      "protagonist": 4,
+      "maps": 1,
+      "turn": 0,
+      "limit": 111,
+      "notes": "The scenario file selects civilization 4 and its accompanying rules and events. Every civilization is tested in this fixed variant."
+    },
+    {
+      "name": "The Fall of Rome (Visigoths)",
+      "age": "Ancient",
+      "file": "FallRome/SCN/ROMFALL_VIS.scn",
+      "civs": {
+        "1": "West Romans",
+        "2": "Anglo-Saxons",
+        "3": "Francs",
+        "4": "Vandals",
+        "5": "Visigoths",
+        "6": "Byzantines",
+        "7": "Huns"
+      },
+      "thresholds": [
+        18,
+        13,
+        9,
+        7
+      ],
+      "protagonist": 5,
+      "maps": 1,
+      "turn": 0,
+      "limit": 111,
+      "notes": "The scenario file selects civilization 5 and its accompanying rules and events. Every civilization is tested in this fixed variant."
+    },
+    {
+      "name": "The Fall of Rome (West Romans)",
+      "age": "Ancient",
+      "file": "FallRome/SCN/ROMFALL_WRE.scn",
+      "civs": {
+        "1": "West Romans",
+        "2": "Anglo-Saxons",
+        "3": "Francs",
+        "4": "Vandals",
+        "5": "Visigoths",
+        "6": "Byzantines",
+        "7": "Huns"
+      },
+      "thresholds": [
+        42,
+        37,
+        31,
+        26
+      ],
+      "protagonist": 1,
+      "maps": 1,
+      "turn": 0,
+      "limit": 111,
+      "notes": "The scenario file selects civilization 1 and its accompanying rules and events. Every civilization is tested in this fixed variant."
+    }
+  ]
+}
