@@ -119,7 +119,16 @@ class LabTests(unittest.TestCase):
                         self.assertIn(g[field], range(limit), path)
                 if set(g) == babylon:
                     parts = g["parts"]
-                    self.assertEqual(set(parts), {"towns", "peak", "first", "sent", "samples"}, path)
+                    fields = {"towns", "peak", "first", "sent", "samples"}
+                    if path.parent.name == "campaign-tools-dev":
+                        fields.add("column")
+                        for turn, event, unit, stage in parts["column"]:
+                            self.assertIn(event, {"assigned", "in_radius", "released", "departed",
+                                                  "stalled", "left_roster"}, path)
+                            for number in (turn, unit, stage):
+                                self.assertIs(type(number), int, path)
+                                self.assertGreaterEqual(number, 0, path)
+                    self.assertEqual(set(parts), fields, path)
                     for field in ("towns", "peak"):
                         self.assertIs(type(parts[field]), int, path)
                     for field in ("first", "sent"):
