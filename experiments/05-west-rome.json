@@ -1,16 +1,26 @@
 {
  "title": "West Rome with Diplomats",
  "question": "Can the existing Rome program win at least 18 of 24 games as West Rome?",
- "short": "Declared before play.",
+ "short": "Partial run, 16 wins in 19 completed games. The 24-game criterion remains unresolved.",
  "scenario": "The Fall of Rome",
  "file": "FallRome/ROMFALL.scn",
  "seat": 1,
  "engine": "fbab9f1d493ad5bb97ab1bcfbbeb608524c2b172",
  "engine_short": "`fbab9f1d`",
  "seeds": "20001-20024",
- "policies": ["rome.py", "idle", "original-units-1", "builtin-2"],
+ "policies": [
+  "rome.py",
+  "idle",
+  "original-units-1",
+  "builtin-2"
+ ],
  "opponents": "original-units-1",
  "success": "Unchanged tools/player/rome.py must win at least 18 of 24 fresh games by the scenario verdict at turn 111, marginal from 37 points or decisive from 42. A crash or hang loses. Same seeds for all four policies, default ToTPP rules, no tuning or retries.",
  "limits": "Program play only. Report beside experiment 03 on caf8dbe1. Seed 1 is for practice.",
- "page_by_hand": true
+ "page_by_hand": true,
+ "games": "19",
+ "completed": "20001-20019",
+ "interrupted": "20020-20023",
+ "unplayed": "20024",
+ "controls": "Not run. Retire the entire range."
 }
