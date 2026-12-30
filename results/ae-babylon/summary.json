@@ -1,0 +1,29 @@
+{
+  "program": {
+    "games": 24,
+    "wins": 0,
+    "final_capitals": {
+      "early": 3,
+      "4": 1,
+      "1": 10,
+      "2": 9,
+      "0": 1
+    }
+  },
+  "idle": {
+    "games": 24,
+    "wins": 0,
+    "final_capitals": {
+      "1": 16,
+      "early": 8
+    }
+  },
+  "original": {
+    "games": 24,
+    "wins": 0,
+    "final_capitals": {
+      "1": 15,
+      "0": 9
+    }
+  }
+}
