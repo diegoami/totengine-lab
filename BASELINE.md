@@ -29,6 +29,21 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 | [One strong-player seat against the original AI: Modern and near future](results/22-one-seat-wins-modern/README.md) | 3 | 0 | Registered |
 | [One strong-player seat against the original AI: Long spans of history](results/23-one-seat-wins-long-history/README.md) | 3 | 0 | Registered |
 
+## Results by age
+
+| Age | Registered starts | Reported starts | Starts with wins | Starts with own-objective wins | Scored 0/12 seats |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Ancient | 17 | 0 | 0 | 0 | 0 |
+| Middle Ages | 9 | 0 | 0 | 0 | 0 |
+| Renaissance to 18th century | 9 | 0 | 0 | 0 | 0 |
+| Napoleonic | 4 | 0 | 0 | 0 | 0 |
+| Industrial | 6 | 0 | 0 | 0 | 0 |
+| First World War | 4 | 0 | 0 | 0 | 0 |
+| Second World War | 24 | 0 | 0 | 0 | 0 |
+| Cold War and after | 10 | 0 | 0 | 0 | 0 |
+| Modern and near future | 3 | 0 | 0 | 0 | 0 |
+| Long spans of history | 3 | 0 | 0 | 0 | 0 |
+
 ## Wins
 
 No winning seats reported yet.

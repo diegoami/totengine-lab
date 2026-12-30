@@ -167,6 +167,12 @@ def update_status():
         row["scenario"] for _,row in zeros
         if all(fate(other) == "zero" for _,other in all_rows if other["scenario"] == row["scenario"])
     }
+    ages = {
+        (batch,s["name"]): s["age"]
+        for batch,spec,_ in batches
+        for s in spec["batch"]
+    }
+    own_winners = {(batch,row["scenario"]) for batch,row in winners if seat_rule(row) == "Own objectives"}
     lines = [
         "# Remaining scenario baseline", "",
         f"Frozen ToTEngine commit `{commit}`. Seeds 1–12, one `builtin-2` seat and `original-units-1` everywhere else.", "",
@@ -180,6 +186,14 @@ def update_status():
         progress = sum(r["played"] for r in rows)
         label = "Reported" if rows else "Registered"
         lines.append(f"| [{spec['title']}](results/{batch}/README.md) | {len(spec['batch'])} | {progress} | {label} |")
+    lines += ["", "## Results by age", "",
+              "| Age | Registered starts | Reported starts | Starts with wins | Starts with own-objective wins | Scored 0/12 seats |",
+              "| --- | ---: | ---: | ---: | ---: | ---: |"]
+    for age in dict.fromkeys(ages.values()):
+        starts = {key for key, period in ages.items() if period == age}
+        zero_count = sum((batch,row["scenario"]) in starts for batch,row in zeros)
+        lines.append(f"| {age} | {len(starts)} | {len(starts & checked)} | {len(starts & covered)} | "
+                     f"{len(starts & own_winners)} | {zero_count} |")
     lines += ["", "## Wins", ""]
     for batch,row in winners:
         seed = row["seeds_won"][0]
