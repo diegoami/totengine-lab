@@ -1,6 +1,11 @@
+import os
+from pathlib import Path
+import sys
+import tempfile
 import unittest
 
 import lab
+from tools import one_seat
 
 
 def game(seed, points, verdict=4, protagonist=0):
@@ -81,6 +86,20 @@ class LabTests(unittest.TestCase):
     def test_every_page_is_what_the_games_give(self):
         for path, text in lab.pages().items():
             self.assertEqual(path.read_text(), text, path)
+
+    def test_baseline_resume_keeps_a_seed_completed_before_failure(self):
+        lineup = "original-units-1,1=builtin-2"
+        emit = "import json, sys; print(json.dumps({'seed': int(sys.argv[1]), 'lineup': sys.argv[2]}))"
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "civ1.jsonl"
+            env = dict(os.environ)
+            fail = [sys.executable, "-c", emit.replace("int(sys.argv[1])", "1") + "; sys.exit(1)", "ignored", lineup]
+            with self.assertRaises(RuntimeError):
+                one_seat.checkpoint_arm(out, fail, [1, 2], lineup, env)
+            self.assertEqual(list(one_seat.load(out)), [1])
+            resume = [sys.executable, "-c", emit, "ignored", lineup]
+            one_seat.checkpoint_arm(out, resume, [1, 2], lineup, env)
+            self.assertEqual(list(one_seat.load(out)), [1, 2])
 
     def test_nothing_but_numbers_in_the_raw_games(self):
         known = {"lineup", "seed", "protagonist", "rounds", "deadline", "start", "start_cities", "end", "end_cities", "verdict", "last_living", "way", "gaps", "seconds"}

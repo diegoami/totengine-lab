@@ -12,6 +12,7 @@ import os
 import statistics
 import subprocess
 import sys
+import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -44,11 +45,47 @@ def complete(path, n):
     return sum(1 for l in path.read_text().splitlines() if l.strip()) == n
 
 
+def checkpoint_arm(path, words, expected, lineup, env):
+    """Keep each completed seed even if a later seed in the arm fails."""
+    rows = {}
+    if path.exists():
+        for line in path.read_text().splitlines():
+            game = json.loads(line)
+            seed = game["seed"]
+            if seed not in expected or seed in rows or game["lineup"] != lineup:
+                raise RuntimeError(f"{path}: existing rows do not match the arm")
+            rows[seed] = line
+    missing = sorted(set(expected) - rows.keys())
+    if not missing:
+        return
+    words[3] = ",".join(map(str, missing))
+    checkpoint = path.with_suffix(".tmp")
+    with tempfile.TemporaryFile(mode="w+t", encoding="utf-8") as stderr:
+        with subprocess.Popen(words, stdout=subprocess.PIPE, stderr=stderr, text=True, env=env) as proc:
+            try:
+                for line in proc.stdout:
+                    game = json.loads(line)
+                    seed = game["seed"]
+                    if seed not in missing or seed in rows or game["lineup"] != lineup:
+                        raise RuntimeError(f"{path}: unexpected row from arena")
+                    rows[seed] = line.rstrip("\n")
+                    checkpoint.write_text("".join(rows[seed] + "\n" for seed in sorted(rows)))
+                    checkpoint.replace(path)
+            except BaseException:
+                proc.kill()
+                raise
+            if proc.wait():
+                stderr.seek(0)
+                raise RuntimeError(f"{path}: {stderr.read().strip()[-500:]}")
+    if len(rows) != len(expected):
+        raise RuntimeError(f"{path}: arena omitted seeds")
+
+
 def run_arm(job):
     exp, scenario, civ, seeds, args = job
     path = raw_path(exp, scenario, civ)
     n = len(seeds_of(seeds))
-    if complete(path, n) and not args.force:
+    if complete(path, n) and not args.force and not args.checkpoint_seeds:
         return (scenario["name"], civ, "kept")
     path.parent.mkdir(parents=True, exist_ok=True)
     home = Path(os.environ.get("CIVTOT_HOME", ""))
@@ -60,6 +97,10 @@ def run_arm(job):
     lineup = f"original-units-1,{civ}=builtin-2"
     words = [str(arena), str(scenario_path), lineup, seeds, str(args.jobs_per_arm)]
     env = dict(os.environ)
+    if args.checkpoint_seeds and not args.force:
+        kept = complete(path, n)
+        checkpoint_arm(path, words, seeds_of(seeds), lineup, env)
+        return (scenario["name"], civ, "kept" if kept else "played")
     r = subprocess.run(words, capture_output=True, text=True, env=env)
     if r.returncode:
         raise RuntimeError(f"{scenario['name']} civ {civ}: {r.stderr.strip()[-500:]}")
@@ -138,6 +179,7 @@ def main():
     args = p.parse_args()
     exp_path = ROOT / "experiments" / f"{args.experiment}.json"
     exp = json.loads(exp_path.read_text())
+    args.checkpoint_seeds = bool(exp.get("engine_commit"))
     if not args.summary_only:
         jobs = [(args.experiment, scenario, civ, args.seeds, args) for scenario in exp["batch"] for civ in scenario["civs"]]
         with ThreadPoolExecutor(args.workers) as pool:
