@@ -35,6 +35,8 @@ def verdict(scenario, civ, game):
         return None
     if scenario.get("event_rule") == "protagonist-loss":
         return 4 if civ == scenario["protagonist"] else 0
+    if scenario.get("event_rule") == "protagonist-win":
+        return 0 if civ == scenario["protagonist"] else 4
     if scenario.get("event_rule") == "hannibal" and game.get("owners") == [1]:
         return 4 if civ == 6 else 0
     if scenario.get("event_rule") == "napoleon":

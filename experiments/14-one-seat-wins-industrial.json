@@ -36,7 +36,9 @@
       "maps": 1,
       "turn": 1,
       "limit": 51,
-      "default_seat": 1
+      "default_seat": 1,
+      "event_rule": "protagonist-win",
+      "notes": "Both authored early endings declare Confederate victory. One follows Lincoln’s death and the other follows his election defeat on turn 44. The recorded early endings still have multiple civilizations with cities, so these runs are scored as Confederate victories and as defeats for the protagonist’s opponents."
     },
     {
       "name": "American Civil War",
