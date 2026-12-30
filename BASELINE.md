@@ -2,7 +2,7 @@
 
 Frozen ToTEngine commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12, one `builtin-2` seat and `original-units-1` everywhere else.
 
-**Progress.** 4/18 batches reported, 1,872/6,900 scheduled arena rows, 23/89 starts with a baseline game. 19 starts have a winning baseline seat. 55 seats went 0/12, and 0 reported seats have no win with at least one missing, faulty, or unscored game.
+**Progress.** 5/18 batches reported, 2,364/6,900 scheduled arena rows, 29/89 starts with a baseline game. 24 starts have a winning baseline seat. 63 seats went 0/12, and 11 reported seats have no win with at least one missing, faulty, or unscored game.
 
 The original 13 starts are covered by experiments 01–04. The [preflight exclusions](BASELINE-EXCLUSIONS.md) give the reasons for starts outside this run.
 
@@ -15,7 +15,7 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 | [One strong-player seat against the original AI: Ancient, part 2](results/08-one-seat-wins-ancient-2/README.md) | 4 | 336 | Reported |
 | [One strong-player seat against the original AI: Middle Ages, part 1](results/09-one-seat-wins-medieval-1/README.md) | 6 | 492 | Reported |
 | [One strong-player seat against the original AI: Middle Ages, part 2](results/10-one-seat-wins-medieval-2/README.md) | 3 | 0 | Registered |
-| [One strong-player seat against the original AI: Renaissance to 18th century, part 1](results/11-one-seat-wins-renaissance-1/README.md) | 6 | 0 | Registered |
+| [One strong-player seat against the original AI: Renaissance to 18th century, part 1](results/11-one-seat-wins-renaissance-1/README.md) | 6 | 492 | Reported |
 | [One strong-player seat against the original AI: Renaissance to 18th century, part 2](results/12-one-seat-wins-renaissance-2/README.md) | 3 | 0 | Registered |
 | [One strong-player seat against the original AI: Napoleonic](results/13-one-seat-wins-napoleonic/README.md) | 4 | 0 | Registered |
 | [One strong-player seat against the original AI: Industrial](results/14-one-seat-wins-industrial/README.md) | 6 | 0 | Registered |
@@ -35,7 +35,7 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Ancient | 17 | 17 | 14 | 4 | 37 |
 | Middle Ages | 9 | 6 | 5 | 3 | 18 |
-| Renaissance to 18th century | 9 | 0 | 0 | 0 | 0 |
+| Renaissance to 18th century | 9 | 6 | 5 | 2 | 8 |
 | Napoleonic | 4 | 0 | 0 | 0 | 0 |
 | Industrial | 6 | 0 | 0 | 0 | 0 |
 | First World War | 4 | 0 | 0 | 0 | 0 |
@@ -147,6 +147,28 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **Mongols ToT v3.1a**, [Khwarizmians](results/09-one-seat-wins-medieval-1/mongols-tot-v3-1a/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **Mongols ToT v3.1a**, [Muslims](results/09-one-seat-wins-medieval-1/mongols-tot-v3-1a/civ6.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **Mongols ToT v3.1a**, [Christians](results/09-one-seat-wins-medieval-1/mongols-tot-v3-1a/civ7.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **American War of Independence**, [Dutch](results/11-one-seat-wins-renaissance-1/american-war-of-independence/civ1.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **American War of Independence**, [Woodland Indians](results/11-one-seat-wins-renaissance-1/american-war-of-independence/civ2.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **American War of Independence**, [French](results/11-one-seat-wins-renaissance-1/american-war-of-independence/civ3.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **American War of Independence**, [Spanish Empire](results/11-one-seat-wins-renaissance-1/american-war-of-independence/civ4.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **American War of Independence**, [Americans](results/11-one-seat-wins-renaissance-1/american-war-of-independence/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **American War of Independence**, [Pirates](results/11-one-seat-wins-renaissance-1/american-war-of-independence/civ7.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Carolus**, [Habsburgs](results/11-one-seat-wins-renaissance-1/carolus/civ4.jsonl). 10/12, seed 2; own objectives.
+- **Casus Belli**, [Russians](results/11-one-seat-wins-renaissance-1/casus-belli/civ1.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Casus Belli**, [Prussians](results/11-one-seat-wins-renaissance-1/casus-belli/civ3.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Casus Belli**, [Danes and Norwegians](results/11-one-seat-wins-renaissance-1/casus-belli/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Casus Belli**, [Poles and Saxons](results/11-one-seat-wins-renaissance-1/casus-belli/civ6.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Casus Belli**, [Holstein-Gottorp](results/11-one-seat-wins-renaissance-1/casus-belli/civ7.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Frederick the Great**, [Imperials](results/11-one-seat-wins-renaissance-1/frederick-the-great/civ2.jsonl). 2/12, seed 1; protagonist’s opponent.
+- **Frederick the Great**, [Austrians](results/11-one-seat-wins-renaissance-1/frederick-the-great/civ4.jsonl). 2/12, seed 6; protagonist’s opponent.
+- **Frederick the Great**, [French](results/11-one-seat-wins-renaissance-1/frederick-the-great/civ5.jsonl). 6/12, seed 3; protagonist’s opponent.
+- **Struggle for Empire**, [Frenchmen](results/11-one-seat-wins-renaissance-1/struggle-for-empire/civ1.jsonl). 6/12, seed 1; own objectives.
+- **Struggle for Empire**, [Algonkians](results/11-one-seat-wins-renaissance-1/struggle-for-empire/civ2.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Struggle for Empire**, [Englishmen](results/11-one-seat-wins-renaissance-1/struggle-for-empire/civ3.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Struggle for Empire**, [Six Nations](results/11-one-seat-wins-renaissance-1/struggle-for-empire/civ4.jsonl). 10/12, seed 1; protagonist’s opponent.
+- **Struggle for Empire**, [Spaniards](results/11-one-seat-wins-renaissance-1/struggle-for-empire/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Struggle for Empire**, [Mission Indians](results/11-one-seat-wins-renaissance-1/struggle-for-empire/civ6.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Struggle for Empire**, [Cherokees](results/11-one-seat-wins-renaissance-1/struggle-for-empire/civ7.jsonl). 12/12, seed 1; protagonist’s opponent.
 
 ## Scored 0/12
 
@@ -155,8 +177,10 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **Roman Civil Wars**. All its tested seats went 0/12.
 - **The Rise of Rome**. All its tested seats went 0/12.
 
+- **American War of Independence**, [British Empire](results/11-one-seat-wins-renaissance-1/american-war-of-independence/civ6.jsonl). 0/12; own objectives.
 - **Britain 53 AD**, [Romans](results/07-one-seat-wins-ancient-1/britain-53-ad/civ1.jsonl). 0/12; own objectives.
 - **Caesar's Gallic Wars**, [Romans](results/07-one-seat-wins-ancient-1/caesar-s-gallic-wars/civ6.jsonl). 0/12; own objectives.
+- **Casus Belli**, [Swedes](results/11-one-seat-wins-renaissance-1/casus-belli/civ4.jsonl). 0/12; own objectives.
 - **Celts and Iberians**, [Romans](results/07-one-seat-wins-ancient-1/celts-and-iberians/civ5.jsonl). 0/12; own objectives.
 - **Cross and Crescent ToT**, [Byzantines](results/09-one-seat-wins-medieval-1/cross-and-crescent-tot/civ1.jsonl). 0/12; own objectives.
 - **Cross and Crescent ToT**, [Almohads](results/09-one-seat-wins-medieval-1/cross-and-crescent-tot/civ2.jsonl). 0/12; own objectives.
@@ -195,6 +219,12 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **The Rise of Rome**, [Seleucid Greeks](results/08-one-seat-wins-ancient-2/the-rise-of-rome/civ5.jsonl). 0/12; own objectives.
 - **The Rise of Rome**, [Ind. Greeks and Allies](results/08-one-seat-wins-ancient-2/the-rise-of-rome/civ6.jsonl). 0/12; own objectives.
 - **The Rise of Rome**, [Celts](results/08-one-seat-wins-ancient-2/the-rise-of-rome/civ7.jsonl). 0/12; own objectives.
+- **Carolus**, [Polish](results/11-one-seat-wins-renaissance-1/carolus/civ1.jsonl). 0/12; protagonist’s opponent.
+- **Carolus**, [Protestants](results/11-one-seat-wins-renaissance-1/carolus/civ2.jsonl). 0/12; protagonist’s opponent.
+- **Carolus**, [French](results/11-one-seat-wins-renaissance-1/carolus/civ3.jsonl). 0/12; protagonist’s opponent.
+- **Carolus**, [Swedish](results/11-one-seat-wins-renaissance-1/carolus/civ5.jsonl). 0/12; protagonist’s opponent.
+- **Carolus**, [English](results/11-one-seat-wins-renaissance-1/carolus/civ6.jsonl). 0/12; protagonist’s opponent.
+- **Carolus**, [Ottomans](results/11-one-seat-wins-renaissance-1/carolus/civ7.jsonl). 0/12; protagonist’s opponent.
 - **Constantine**, [Romans](results/07-one-seat-wins-ancient-1/constantine/civ1.jsonl). 0/12; protagonist’s opponent.
 - **Constantine**, [Persians](results/07-one-seat-wins-ancient-1/constantine/civ2.jsonl). 0/12; protagonist’s opponent.
 - **Constantine**, [Germans](results/07-one-seat-wins-ancient-1/constantine/civ3.jsonl). 0/12; protagonist’s opponent.
@@ -213,4 +243,14 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 
 ## Unclassified seats from reported batches
 
-None reported yet.
+- **Frederick the Great**, [Russians](results/11-one-seat-wins-renaissance-1/frederick-the-great/civ1.jsonl). 12 faulty, 0 unscored, 0 missing.
+- **Frederick the Great**, [Prussians](results/11-one-seat-wins-renaissance-1/frederick-the-great/civ3.jsonl). 10 faulty, 0 unscored, 0 missing.
+- **Frederick the Great**, [British](results/11-one-seat-wins-renaissance-1/frederick-the-great/civ6.jsonl). 12 faulty, 0 unscored, 0 missing.
+- **Frederick the Great**, [Swedes](results/11-one-seat-wins-renaissance-1/frederick-the-great/civ7.jsonl). 12 faulty, 0 unscored, 0 missing.
+- **Sobieski**, [Muscovites](results/11-one-seat-wins-renaissance-1/sobieski/civ1.jsonl). 0 faulty, 7 unscored, 0 missing.
+- **Sobieski**, [Crimean Tartars](results/11-one-seat-wins-renaissance-1/sobieski/civ2.jsonl). 0 faulty, 11 unscored, 0 missing.
+- **Sobieski**, [House of Brandenburg](results/11-one-seat-wins-renaissance-1/sobieski/civ3.jsonl). 0 faulty, 6 unscored, 0 missing.
+- **Sobieski**, [Imperials](results/11-one-seat-wins-renaissance-1/sobieski/civ4.jsonl). 0 faulty, 10 unscored, 0 missing.
+- **Sobieski**, [Swedes](results/11-one-seat-wins-renaissance-1/sobieski/civ5.jsonl). 0 faulty, 4 unscored, 0 missing.
+- **Sobieski**, [Poles and Lithuanians](results/11-one-seat-wins-renaissance-1/sobieski/civ6.jsonl). 0 faulty, 6 unscored, 0 missing.
+- **Sobieski**, [Turks](results/11-one-seat-wins-renaissance-1/sobieski/civ7.jsonl). 0 faulty, 11 unscored, 0 missing.
