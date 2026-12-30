@@ -2,7 +2,7 @@
 
 Frozen ToTEngine commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12, one `builtin-2` seat and `original-units-1` everywhere else.
 
-**Progress.** 2/18 batches reported, 924/6,900 scheduled arena rows, 11/89 starts with a baseline game. 8 starts have a winning baseline seat. 27 seats went 0/12, and 0 reported seats have no win with at least one missing, faulty, or unscored game.
+**Progress.** 3/18 batches reported, 1,380/6,900 scheduled arena rows, 17/89 starts with a baseline game. 14 starts have a winning baseline seat. 37 seats went 0/12, and 0 reported seats have no win with at least one missing, faulty, or unscored game.
 
 The original 13 starts are covered by experiments 01–04. The [preflight exclusions](BASELINE-EXCLUSIONS.md) give the reasons for starts outside this run.
 
@@ -11,7 +11,7 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 | Batch | Starts | Games | Status |
 | --- | ---: | ---: | --- |
 | [One strong-player seat against the original AI: Fall of Rome variants](results/06-one-seat-wins-rome-variants/README.md) | 7 | 588 | Reported |
-| [One strong-player seat against the original AI: Ancient, part 1](results/07-one-seat-wins-ancient-1/README.md) | 6 | 0 | Registered |
+| [One strong-player seat against the original AI: Ancient, part 1](results/07-one-seat-wins-ancient-1/README.md) | 6 | 456 | Reported |
 | [One strong-player seat against the original AI: Ancient, part 2](results/08-one-seat-wins-ancient-2/README.md) | 4 | 336 | Reported |
 | [One strong-player seat against the original AI: Middle Ages, part 1](results/09-one-seat-wins-medieval-1/README.md) | 6 | 0 | Registered |
 | [One strong-player seat against the original AI: Middle Ages, part 2](results/10-one-seat-wins-medieval-2/README.md) | 3 | 0 | Registered |
@@ -33,7 +33,7 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 
 | Age | Registered starts | Reported starts | Starts with wins | Starts with own-objective wins | Scored 0/12 seats |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Ancient | 17 | 11 | 8 | 2 | 27 |
+| Ancient | 17 | 17 | 14 | 4 | 37 |
 | Middle Ages | 9 | 0 | 0 | 0 | 0 |
 | Renaissance to 18th century | 9 | 0 | 0 | 0 | 0 |
 | Napoleonic | 4 | 0 | 0 | 0 | 0 |
@@ -90,6 +90,34 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **The Fall of Rome (West Romans)**, [Visigoths](results/06-one-seat-wins-rome-variants/the-fall-of-rome-west-romans/civ5.jsonl). 10/12, seed 1; protagonist’s opponent.
 - **The Fall of Rome (West Romans)**, [Byzantines](results/06-one-seat-wins-rome-variants/the-fall-of-rome-west-romans/civ6.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **The Fall of Rome (West Romans)**, [Huns](results/06-one-seat-wins-rome-variants/the-fall-of-rome-west-romans/civ7.jsonl). 10/12, seed 1; protagonist’s opponent.
+- **Britain 53 AD**, [Welsh](results/07-one-seat-wins-ancient-1/britain-53-ad/civ2.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Britain 53 AD**, [Scottie](results/07-one-seat-wins-ancient-1/britain-53-ad/civ3.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Britain 53 AD**, [Domonii](results/07-one-seat-wins-ancient-1/britain-53-ad/civ4.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Britain 53 AD**, [Iceny](results/07-one-seat-wins-ancient-1/britain-53-ad/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Britain 53 AD**, [Celts](results/07-one-seat-wins-ancient-1/britain-53-ad/civ6.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Britain 53 AD**, [Picts](results/07-one-seat-wins-ancient-1/britain-53-ad/civ7.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Caesar's Gallic Wars**, [Helvetii](results/07-one-seat-wins-ancient-1/caesar-s-gallic-wars/civ1.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Caesar's Gallic Wars**, [Barbarians](results/07-one-seat-wins-ancient-1/caesar-s-gallic-wars/civ2.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Caesar's Gallic Wars**, [Arverni](results/07-one-seat-wins-ancient-1/caesar-s-gallic-wars/civ3.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Caesar's Gallic Wars**, [Belgae](results/07-one-seat-wins-ancient-1/caesar-s-gallic-wars/civ4.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Caesar's Gallic Wars**, [Aquitani](results/07-one-seat-wins-ancient-1/caesar-s-gallic-wars/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Caesar's Gallic Wars**, [Veneti](results/07-one-seat-wins-ancient-1/caesar-s-gallic-wars/civ7.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Celts and Iberians**, [Celts](results/07-one-seat-wins-ancient-1/celts-and-iberians/civ1.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Celts and Iberians**, [Celtiberians](results/07-one-seat-wins-ancient-1/celts-and-iberians/civ2.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Celts and Iberians**, [Iberians](results/07-one-seat-wins-ancient-1/celts-and-iberians/civ3.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Celts and Iberians**, [Turdetans](results/07-one-seat-wins-ancient-1/celts-and-iberians/civ4.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Celts and Iberians**, [Carthaginians](results/07-one-seat-wins-ancient-1/celts-and-iberians/civ6.jsonl). 10/12, seed 1; protagonist’s opponent.
+- **Celts and Iberians**, [Vaccaei](results/07-one-seat-wins-ancient-1/celts-and-iberians/civ7.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Constantine**, [Western Dyarchy](results/07-one-seat-wins-ancient-1/constantine/civ5.jsonl). 12/12, seed 1; own objectives.
+- **Germanicus on the Rhine**, [Imperial Rome](results/07-one-seat-wins-ancient-1/germanicus-on-the-rhine/civ2.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Germanicus on the Rhine**, [Cherusci](results/07-one-seat-wins-ancient-1/germanicus-on-the-rhine/civ3.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Germanicus on the Rhine**, [Marsi](results/07-one-seat-wins-ancient-1/germanicus-on-the-rhine/civ4.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Germanicus on the Rhine**, [Chatti](results/07-one-seat-wins-ancient-1/germanicus-on-the-rhine/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Germanicus on the Rhine**, [The Gods](results/07-one-seat-wins-ancient-1/germanicus-on-the-rhine/civ6.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Hannibal**, [Romans](results/07-one-seat-wins-ancient-1/hannibal/civ1.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Hannibal**, [The Tribes](results/07-one-seat-wins-ancient-1/hannibal/civ2.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Hannibal**, [Macedonians](results/07-one-seat-wins-ancient-1/hannibal/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Hannibal**, [Carthaginians](results/07-one-seat-wins-ancient-1/hannibal/civ6.jsonl). 11/12, seed 1; own objectives.
 - **Quest for Asia**, [Bactrians](results/08-one-seat-wins-ancient-2/quest-for-asia/civ1.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **Quest for Asia**, [Taxilans](results/08-one-seat-wins-ancient-2/quest-for-asia/civ2.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **Quest for Asia**, [Greeks](results/08-one-seat-wins-ancient-2/quest-for-asia/civ3.jsonl). 12/12, seed 1; protagonist’s opponent.
@@ -103,6 +131,10 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **Roman Civil Wars**. All its tested seats went 0/12.
 - **The Rise of Rome**. All its tested seats went 0/12.
 
+- **Britain 53 AD**, [Romans](results/07-one-seat-wins-ancient-1/britain-53-ad/civ1.jsonl). 0/12; own objectives.
+- **Caesar's Gallic Wars**, [Romans](results/07-one-seat-wins-ancient-1/caesar-s-gallic-wars/civ6.jsonl). 0/12; own objectives.
+- **Celts and Iberians**, [Romans](results/07-one-seat-wins-ancient-1/celts-and-iberians/civ5.jsonl). 0/12; own objectives.
+- **Germanicus on the Rhine**, [Rhine Legions](results/07-one-seat-wins-ancient-1/germanicus-on-the-rhine/civ1.jsonl). 0/12; own objectives.
 - **Hellas**, [Persians and Medes](results/08-one-seat-wins-ancient-2/hellas/civ3.jsonl). 0/12; own objectives.
 - **Quest for Asia**, [Macedonians](results/08-one-seat-wins-ancient-2/quest-for-asia/civ6.jsonl). 0/12; own objectives.
 - **Roman Civil Wars**, [Roman Senate](results/08-one-seat-wins-ancient-2/roman-civil-wars/civ1.jsonl). 0/12; own objectives.
@@ -124,6 +156,12 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **The Rise of Rome**, [Seleucid Greeks](results/08-one-seat-wins-ancient-2/the-rise-of-rome/civ5.jsonl). 0/12; own objectives.
 - **The Rise of Rome**, [Ind. Greeks and Allies](results/08-one-seat-wins-ancient-2/the-rise-of-rome/civ6.jsonl). 0/12; own objectives.
 - **The Rise of Rome**, [Celts](results/08-one-seat-wins-ancient-2/the-rise-of-rome/civ7.jsonl). 0/12; own objectives.
+- **Constantine**, [Romans](results/07-one-seat-wins-ancient-1/constantine/civ1.jsonl). 0/12; protagonist’s opponent.
+- **Constantine**, [Persians](results/07-one-seat-wins-ancient-1/constantine/civ2.jsonl). 0/12; protagonist’s opponent.
+- **Constantine**, [Germans](results/07-one-seat-wins-ancient-1/constantine/civ3.jsonl). 0/12; protagonist’s opponent.
+- **Constantine**, [Eastern Dyarchy](results/07-one-seat-wins-ancient-1/constantine/civ4.jsonl). 0/12; protagonist’s opponent.
+- **Constantine**, [Armenians](results/07-one-seat-wins-ancient-1/constantine/civ6.jsonl). 0/12; protagonist’s opponent.
+- **Constantine**, [Huns](results/07-one-seat-wins-ancient-1/constantine/civ7.jsonl). 0/12; protagonist’s opponent.
 - **Hellas**, [Other Greeks](results/08-one-seat-wins-ancient-2/hellas/civ1.jsonl). 0/12; protagonist’s opponent.
 - **Hellas**, [Spartans](results/08-one-seat-wins-ancient-2/hellas/civ2.jsonl). 0/12; protagonist’s opponent.
 - **Hellas**, [Athenians](results/08-one-seat-wins-ancient-2/hellas/civ4.jsonl). 0/12; protagonist’s opponent.
