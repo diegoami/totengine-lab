@@ -2,7 +2,7 @@
 
 Frozen ToTEngine commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12, one `builtin-2` seat and `original-units-1` everywhere else.
 
-**Progress.** 7/18 batches reported, 2,916/6,900 scheduled arena rows, 36/89 starts with a baseline game. 30 starts have a winning baseline seat. 80 seats went 0/12, and 18 reported seats have no win with at least one missing, faulty, or unscored game.
+**Progress.** 8/18 batches reported, 3,168/6,900 scheduled arena rows, 39/89 starts with a baseline game. 32 starts have a winning baseline seat. 87 seats went 0/12, and 18 reported seats have no win with at least one missing, faulty, or unscored game.
 
 The original 13 starts are covered by experiments 01–04. The [preflight exclusions](BASELINE-EXCLUSIONS.md) give the reasons for starts outside this run.
 
@@ -16,7 +16,7 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 | [One strong-player seat against the original AI: Middle Ages, part 1](results/09-one-seat-wins-medieval-1/README.md) | 6 | 492 | Reported |
 | [One strong-player seat against the original AI: Middle Ages, part 2](results/10-one-seat-wins-medieval-2/README.md) | 3 | 216 | Reported |
 | [One strong-player seat against the original AI: Renaissance to 18th century, part 1](results/11-one-seat-wins-renaissance-1/README.md) | 6 | 492 | Reported |
-| [One strong-player seat against the original AI: Renaissance to 18th century, part 2](results/12-one-seat-wins-renaissance-2/README.md) | 3 | 0 | Registered |
+| [One strong-player seat against the original AI: Renaissance to 18th century, part 2](results/12-one-seat-wins-renaissance-2/README.md) | 3 | 252 | Reported |
 | [One strong-player seat against the original AI: Napoleonic](results/13-one-seat-wins-napoleonic/README.md) | 4 | 336 | Reported |
 | [One strong-player seat against the original AI: Industrial](results/14-one-seat-wins-industrial/README.md) | 6 | 0 | Registered |
 | [One strong-player seat against the original AI: First World War](results/15-one-seat-wins-first-world-war/README.md) | 4 | 0 | Registered |
@@ -35,7 +35,7 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Ancient | 17 | 17 | 14 | 4 | 37 |
 | Middle Ages | 9 | 9 | 8 | 5 | 23 |
-| Renaissance to 18th century | 9 | 6 | 5 | 2 | 8 |
+| Renaissance to 18th century | 9 | 9 | 7 | 4 | 15 |
 | Napoleonic | 4 | 4 | 3 | 2 | 12 |
 | Industrial | 6 | 0 | 0 | 0 | 0 |
 | First World War | 4 | 0 | 0 | 0 | 0 |
@@ -182,6 +182,20 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **Struggle for Empire**, [Spaniards](results/11-one-seat-wins-renaissance-1/struggle-for-empire/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **Struggle for Empire**, [Mission Indians](results/11-one-seat-wins-renaissance-1/struggle-for-empire/civ6.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **Struggle for Empire**, [Cherokees](results/11-one-seat-wins-renaissance-1/struggle-for-empire/civ7.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **The Habsburg Bid for Mastery v2.0**, [Catholic Cities](results/12-one-seat-wins-renaissance-2/the-habsburg-bid-for-mastery-v2-0/civ1.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **The Habsburg Bid for Mastery v2.0**, [Protestant Cities](results/12-one-seat-wins-renaissance-2/the-habsburg-bid-for-mastery-v2-0/civ2.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **The Habsburg Bid for Mastery v2.0**, [French](results/12-one-seat-wins-renaissance-2/the-habsburg-bid-for-mastery-v2-0/civ3.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **The Habsburg Bid for Mastery v2.0**, [Habsburgs](results/12-one-seat-wins-renaissance-2/the-habsburg-bid-for-mastery-v2-0/civ4.jsonl). 11/12, seed 1; own objectives.
+- **The Habsburg Bid for Mastery v2.0**, [Ottoman Turks](results/12-one-seat-wins-renaissance-2/the-habsburg-bid-for-mastery-v2-0/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **The Habsburg Bid for Mastery v2.0**, [English](results/12-one-seat-wins-renaissance-2/the-habsburg-bid-for-mastery-v2-0/civ6.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **The Habsburg Bid for Mastery v2.0**, [Netherlands](results/12-one-seat-wins-renaissance-2/the-habsburg-bid-for-mastery-v2-0/civ7.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **The Thirty Years' War v2.3**, [Imperials](results/12-one-seat-wins-renaissance-2/the-thirty-years-war-v2-3/civ1.jsonl). 12/12, seed 1; own objectives.
+- **The Thirty Years' War v2.3**, [Danish](results/12-one-seat-wins-renaissance-2/the-thirty-years-war-v2-3/civ2.jsonl). 12/12, seed 1; own objectives.
+- **The Thirty Years' War v2.3**, [French](results/12-one-seat-wins-renaissance-2/the-thirty-years-war-v2-3/civ3.jsonl). 11/12, seed 1; own objectives.
+- **The Thirty Years' War v2.3**, [Spanish](results/12-one-seat-wins-renaissance-2/the-thirty-years-war-v2-3/civ4.jsonl). 12/12, seed 1; own objectives.
+- **The Thirty Years' War v2.3**, [Swedish](results/12-one-seat-wins-renaissance-2/the-thirty-years-war-v2-3/civ5.jsonl). 10/12, seed 1; own objectives.
+- **The Thirty Years' War v2.3**, [Polish](results/12-one-seat-wins-renaissance-2/the-thirty-years-war-v2-3/civ6.jsonl). 12/12, seed 1; own objectives.
+- **The Thirty Years' War v2.3**, [Protestants](results/12-one-seat-wins-renaissance-2/the-thirty-years-war-v2-3/civ7.jsonl). 12/12, seed 1; own objectives.
 - **Bonaparte II**, [French](results/13-one-seat-wins-napoleonic/bonaparte-ii/civ3.jsonl). 12/12, seed 1; own objectives.
 - **Bonaparte II**, [Spanish](results/13-one-seat-wins-napoleonic/bonaparte-ii/civ4.jsonl). 1/12, seed 3; protagonist’s opponent.
 - **Bonaparte II (older edition)**, [French](results/13-one-seat-wins-napoleonic/bonaparte-ii-older-edition/civ3.jsonl). 12/12, seed 1; own objectives.
@@ -198,6 +212,7 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **Hellas**. All its tested seats went 0/12.
 - **Roman Civil Wars**. All its tested seats went 0/12.
 - **The Rise of Rome**. All its tested seats went 0/12.
+- **Thirty Years War**. All its tested seats went 0/12.
 
 - **American War of Independence**, [British Empire](results/11-one-seat-wins-renaissance-1/american-war-of-independence/civ6.jsonl). 0/12; own objectives.
 - **Britain 53 AD**, [Romans](results/07-one-seat-wins-ancient-1/britain-53-ad/civ1.jsonl). 0/12; own objectives.
@@ -247,6 +262,13 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **The Rise of Rome**, [Seleucid Greeks](results/08-one-seat-wins-ancient-2/the-rise-of-rome/civ5.jsonl). 0/12; own objectives.
 - **The Rise of Rome**, [Ind. Greeks and Allies](results/08-one-seat-wins-ancient-2/the-rise-of-rome/civ6.jsonl). 0/12; own objectives.
 - **The Rise of Rome**, [Celts](results/08-one-seat-wins-ancient-2/the-rise-of-rome/civ7.jsonl). 0/12; own objectives.
+- **Thirty Years War**, [Polish](results/12-one-seat-wins-renaissance-2/thirty-years-war/civ1.jsonl). 0/12; own objectives.
+- **Thirty Years War**, [Protestants](results/12-one-seat-wins-renaissance-2/thirty-years-war/civ2.jsonl). 0/12; own objectives.
+- **Thirty Years War**, [French](results/12-one-seat-wins-renaissance-2/thirty-years-war/civ3.jsonl). 0/12; own objectives.
+- **Thirty Years War**, [Spanish](results/12-one-seat-wins-renaissance-2/thirty-years-war/civ4.jsonl). 0/12; own objectives.
+- **Thirty Years War**, [Swedish](results/12-one-seat-wins-renaissance-2/thirty-years-war/civ5.jsonl). 0/12; own objectives.
+- **Thirty Years War**, [Imperials](results/12-one-seat-wins-renaissance-2/thirty-years-war/civ6.jsonl). 0/12; own objectives.
+- **Thirty Years War**, [Danish](results/12-one-seat-wins-renaissance-2/thirty-years-war/civ7.jsonl). 0/12; own objectives.
 - **Bonaparte II**, [Austrians](results/13-one-seat-wins-napoleonic/bonaparte-ii/civ1.jsonl). 0/12; protagonist’s opponent.
 - **Bonaparte II**, [Russians](results/13-one-seat-wins-napoleonic/bonaparte-ii/civ2.jsonl). 0/12; protagonist’s opponent.
 - **Bonaparte II**, [Swedes](results/13-one-seat-wins-napoleonic/bonaparte-ii/civ5.jsonl). 0/12; protagonist’s opponent.
