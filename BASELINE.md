@@ -2,7 +2,7 @@
 
 Frozen ToTEngine commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12, one `builtin-2` seat and `original-units-1` everywhere else.
 
-**Progress.** 6/18 batches reported, 2,700/6,900 scheduled arena rows, 33/89 starts with a baseline game. 27 starts have a winning baseline seat. 75 seats went 0/12, and 18 reported seats have no win with at least one missing, faulty, or unscored game.
+**Progress.** 7/18 batches reported, 2,916/6,900 scheduled arena rows, 36/89 starts with a baseline game. 30 starts have a winning baseline seat. 80 seats went 0/12, and 18 reported seats have no win with at least one missing, faulty, or unscored game.
 
 The original 13 starts are covered by experiments 01–04. The [preflight exclusions](BASELINE-EXCLUSIONS.md) give the reasons for starts outside this run.
 
@@ -14,7 +14,7 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 | [One strong-player seat against the original AI: Ancient, part 1](results/07-one-seat-wins-ancient-1/README.md) | 6 | 456 | Reported |
 | [One strong-player seat against the original AI: Ancient, part 2](results/08-one-seat-wins-ancient-2/README.md) | 4 | 336 | Reported |
 | [One strong-player seat against the original AI: Middle Ages, part 1](results/09-one-seat-wins-medieval-1/README.md) | 6 | 492 | Reported |
-| [One strong-player seat against the original AI: Middle Ages, part 2](results/10-one-seat-wins-medieval-2/README.md) | 3 | 0 | Registered |
+| [One strong-player seat against the original AI: Middle Ages, part 2](results/10-one-seat-wins-medieval-2/README.md) | 3 | 216 | Reported |
 | [One strong-player seat against the original AI: Renaissance to 18th century, part 1](results/11-one-seat-wins-renaissance-1/README.md) | 6 | 492 | Reported |
 | [One strong-player seat against the original AI: Renaissance to 18th century, part 2](results/12-one-seat-wins-renaissance-2/README.md) | 3 | 0 | Registered |
 | [One strong-player seat against the original AI: Napoleonic](results/13-one-seat-wins-napoleonic/README.md) | 4 | 336 | Reported |
@@ -34,7 +34,7 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 | Age | Registered starts | Reported starts | Starts with wins | Starts with own-objective wins | Scored 0/12 seats |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Ancient | 17 | 17 | 14 | 4 | 37 |
-| Middle Ages | 9 | 6 | 5 | 3 | 18 |
+| Middle Ages | 9 | 9 | 8 | 5 | 23 |
 | Renaissance to 18th century | 9 | 6 | 5 | 2 | 8 |
 | Napoleonic | 4 | 4 | 3 | 2 | 12 |
 | Industrial | 6 | 0 | 0 | 0 | 0 |
@@ -147,6 +147,19 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **Mongols ToT v3.1a**, [Khwarizmians](results/09-one-seat-wins-medieval-1/mongols-tot-v3-1a/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **Mongols ToT v3.1a**, [Muslims](results/09-one-seat-wins-medieval-1/mongols-tot-v3-1a/civ6.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **Mongols ToT v3.1a**, [Christians](results/09-one-seat-wins-medieval-1/mongols-tot-v3-1a/civ7.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **The Conquest of Britain**, [Saxons](results/10-one-seat-wins-medieval-2/the-conquest-of-britain/civ6.jsonl). 12/12, seed 1; own objectives.
+- **The Fall of Great Kesh**, [Midekemia](results/10-one-seat-wins-medieval-2/the-fall-of-great-kesh/civ1.jsonl). 1/12, seed 7; own objectives.
+- **The Fall of Great Kesh**, [Telis](results/10-one-seat-wins-medieval-2/the-fall-of-great-kesh/civ2.jsonl). 2/12, seed 6; own objectives.
+- **The Fall of Great Kesh**, [Kyhra](results/10-one-seat-wins-medieval-2/the-fall-of-great-kesh/civ3.jsonl). 3/12, seed 1; own objectives.
+- **The Fall of Great Kesh**, [Manikor](results/10-one-seat-wins-medieval-2/the-fall-of-great-kesh/civ4.jsonl). 1/12, seed 5; own objectives.
+- **The Fall of Great Kesh**, [Empire Of Great Kesh](results/10-one-seat-wins-medieval-2/the-fall-of-great-kesh/civ5.jsonl). 2/12, seed 2; own objectives.
+- **The Fall of Great Kesh**, [Empire Of Novindus](results/10-one-seat-wins-medieval-2/the-fall-of-great-kesh/civ6.jsonl). 3/12, seed 1; own objectives.
+- **The Mongol Horde**, [Turks](results/10-one-seat-wins-medieval-2/the-mongol-horde/civ1.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **The Mongol Horde**, [Japanese](results/10-one-seat-wins-medieval-2/the-mongol-horde/civ2.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **The Mongol Horde**, [Franks](results/10-one-seat-wins-medieval-2/the-mongol-horde/civ3.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **The Mongol Horde**, [Egyptians](results/10-one-seat-wins-medieval-2/the-mongol-horde/civ4.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **The Mongol Horde**, [Chinese](results/10-one-seat-wins-medieval-2/the-mongol-horde/civ5.jsonl). 8/12, seed 3; protagonist’s opponent.
+- **The Mongol Horde**, [Byzantine Greeks](results/10-one-seat-wins-medieval-2/the-mongol-horde/civ6.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **American War of Independence**, [Dutch](results/11-one-seat-wins-renaissance-1/american-war-of-independence/civ1.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **American War of Independence**, [Woodland Indians](results/11-one-seat-wins-renaissance-1/american-war-of-independence/civ2.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **American War of Independence**, [French](results/11-one-seat-wins-renaissance-1/american-war-of-independence/civ3.jsonl). 12/12, seed 1; protagonist’s opponent.
@@ -217,11 +230,16 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **Roman Civil Wars**, [Spanish Legions](results/08-one-seat-wins-ancient-2/roman-civil-wars/civ6.jsonl). 0/12; own objectives.
 - **Roman Civil Wars**, [Cisalpine Legions](results/08-one-seat-wins-ancient-2/roman-civil-wars/civ7.jsonl). 0/12; own objectives.
 - **The Age of Napoleon (classic)**, [French](results/13-one-seat-wins-napoleonic/the-age-of-napoleon-classic/civ3.jsonl). 0/12; own objectives.
+- **The Conquest of Britain**, [Scots and Welsh](results/10-one-seat-wins-medieval-2/the-conquest-of-britain/civ1.jsonl). 0/12; own objectives.
+- **The Conquest of Britain**, [Norwegians](results/10-one-seat-wins-medieval-2/the-conquest-of-britain/civ3.jsonl). 0/12; own objectives.
+- **The Conquest of Britain**, [Normans](results/10-one-seat-wins-medieval-2/the-conquest-of-britain/civ4.jsonl). 0/12; own objectives.
+- **The Fall of Great Kesh**, [Ancients](results/10-one-seat-wins-medieval-2/the-fall-of-great-kesh/civ7.jsonl). 0/12; own objectives.
 - **The Fall of Rome (Byzantines)**, [Byzantines](results/06-one-seat-wins-rome-variants/the-fall-of-rome-byzantines/civ6.jsonl). 0/12; own objectives.
 - **The Fall of Rome (Francs)**, [Francs](results/06-one-seat-wins-rome-variants/the-fall-of-rome-francs/civ3.jsonl). 0/12; own objectives.
 - **The Fall of Rome (Huns)**, [Huns](results/06-one-seat-wins-rome-variants/the-fall-of-rome-huns/civ7.jsonl). 0/12; own objectives.
 - **The Fall of Rome (Visigoths)**, [Visigoths](results/06-one-seat-wins-rome-variants/the-fall-of-rome-visigoths/civ5.jsonl). 0/12; own objectives.
 - **The Fall of Rome (West Romans)**, [West Romans](results/06-one-seat-wins-rome-variants/the-fall-of-rome-west-romans/civ1.jsonl). 0/12; own objectives.
+- **The Mongol Horde**, [Mongols](results/10-one-seat-wins-medieval-2/the-mongol-horde/civ7.jsonl). 0/12; own objectives.
 - **The Rise of Rome**, [Romans](results/08-one-seat-wins-ancient-2/the-rise-of-rome/civ1.jsonl). 0/12; own objectives.
 - **The Rise of Rome**, [Carthaginians](results/08-one-seat-wins-ancient-2/the-rise-of-rome/civ2.jsonl). 0/12; own objectives.
 - **The Rise of Rome**, [Macedonian Greeks](results/08-one-seat-wins-ancient-2/the-rise-of-rome/civ3.jsonl). 0/12; own objectives.
