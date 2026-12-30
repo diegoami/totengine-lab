@@ -40,7 +40,9 @@ For a scenario, a seat and the engine commit named there:
 
 <!-- /index -->
 
-## Specialized programs
+## Specialized players and programs
+
+The catalogue of every specialized `character-1` sheet and player program — scenario/seat, judge seeds, controls, frozen baseline beside it, status and evidence — is [SPECIALISTS.md](SPECIALISTS.md). It currently lists the winning Falklands, West Rome and Hannibal players and the failed or unfinished specialists (Ancient Empires 3500 BC Assyria 0/24, Alexander, American Revolution program), plus the deliverable items still to track.
 
 [Ancient Empires 3500 BC, Assyria](results/ae3500-assyria/README.md) — 0/24 for the siege program, idle and the original AI on the same fresh seeds.
 
