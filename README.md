@@ -40,6 +40,10 @@ For a scenario, a seat and the engine commit named there:
 
 <!-- /index -->
 
+## Specialized programs
+
+[Ancient Empires 3500 BC, Assyria](results/ae3500-assyria/README.md) — 0/24 for the siege program, idle and the original AI on the same fresh seeds.
+
 ## What was tested in `docs/lab`
 
 The old reports (`builtin-2`, characters, scenario bench, Fall of Rome pilot, scenarios by age) and their raw data are on the archived branch under `docs-lab/`:
