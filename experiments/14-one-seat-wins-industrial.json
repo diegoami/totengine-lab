@@ -62,7 +62,9 @@
       "maps": 1,
       "turn": 0,
       "limit": 60,
-      "default_seat": 5
+      "default_seat": 5,
+      "event_rule": "protagonist-loss",
+      "notes": "In this start, the single authored terminal event declares defeat for the United States. A verified early event reverses that result for the protagonist's opponents."
     },
     {
       "name": "Blood and Iron v2.01",

@@ -27,6 +27,14 @@ def verdict(scenario, civ, game):
     result = game["verdict"][civ]
     if result is not None or not game.get("event"):
         return result
+    # The arena's terminal flag also covers ordinary conquest. Require an early ending with multiple
+    # civilizations still holding cities before interpreting it as an authored event.
+    if sum(count > 0 for count in game["end_cities"][1:]) < 2:
+        return None
+    if game["rounds"] >= scenario["limit"] - scenario["turn"] - 1:
+        return None
+    if scenario.get("event_rule") == "protagonist-loss":
+        return 4 if civ == scenario["protagonist"] else 0
     if scenario.get("event_rule") == "hannibal" and game.get("owners") == [1]:
         return 4 if civ == 6 else 0
     if scenario.get("event_rule") == "napoleon":
