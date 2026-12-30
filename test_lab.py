@@ -106,10 +106,29 @@ class LabTests(unittest.TestCase):
         openciv2 = known - {"last_living", "way"} | {"application", "commit", "ai", "scenario", "names", "limits", "difficulty", "rules_left_out"}
         player = {"seed", "verdict", "won", "own", "deciding", "total", "turn", "reason", "board", "seconds"}
         with_cities = player | {"cities"}
+        levels = {"difficulty", "barbarian_level"}
+        babylon = with_cities | levels | {"parts"}
         for path in (lab.ROOT / "results").rglob("*.jsonl"):
             for g in lab.load(path).values():
                 arena_with_event = known | {"owners", "event"}
-                self.assertIn(set(g), (known, arena_with_event, player, with_cities, openciv2), path)
+                self.assertIn(set(g), (known, arena_with_event, player, with_cities, openciv2,
+                                       known | levels, with_cities | levels, babylon), path)
+                if levels <= set(g):
+                    for field, limit in (("difficulty", 6), ("barbarian_level", 4)):
+                        self.assertIs(type(g[field]), int, path)
+                        self.assertIn(g[field], range(limit), path)
+                if set(g) == babylon:
+                    parts = g["parts"]
+                    self.assertEqual(set(parts), {"towns", "peak", "first", "sent", "samples"}, path)
+                    for field in ("towns", "peak"):
+                        self.assertIs(type(parts[field]), int, path)
+                    for field in ("first", "sent"):
+                        for location, value in parts[field].items():
+                            self.assertRegex(location, r"^\(\d+, \d+\)$", path)
+                            self.assertIs(type(value), int, path)
+                    for sample in parts["samples"]:
+                        self.assertEqual(len(sample), 4, path)
+                        self.assertTrue(all(type(value) is int for value in sample), path)
                 if set(g) == arena_with_event:
                     self.assertIs(type(g["event"]), bool, path)
                     self.assertIsInstance(g["owners"], list, path)
