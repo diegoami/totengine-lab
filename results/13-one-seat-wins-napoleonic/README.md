@@ -39,4 +39,4 @@ An opponent victory reverses the protagonist’s defeat. A stalemate remains a s
 
 ## Variant and event notes
 
-- **Napoléon I**. The author supplies two early defeat conditions and an early decisive victory at 11 objective cities. A terminal event with at least 11 French objectives is scored as French victory; a terminal event below 11 as French defeat. Opponents receive the inverse verdict.
+- **Napoléon I**. The author supplies two early defeat conditions and an early decisive victory at 11 objective cities. A terminal event with at least 11 French objectives is scored as French victory; a terminal event below 11 as French defeat. Opponents receive the inverse verdict. All 84 runs reached an original-AI gap. [Engine issue](https://github.com/diegoami/totengine/issues/996)
