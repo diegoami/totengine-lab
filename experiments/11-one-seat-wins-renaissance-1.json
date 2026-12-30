@@ -115,7 +115,8 @@
       "maps": 1,
       "turn": 0,
       "limit": 89,
-      "default_seat": 3
+      "default_seat": 3,
+      "notes": "Original AI gaps reproduced in 72 of 84 runs. The Prussian seed 1 reports 91 gaps at turn 89. [Engine issue](https://github.com/diegoami/totengine/issues/994)"
     },
     {
       "name": "Sobieski",

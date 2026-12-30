@@ -52,4 +52,5 @@ An opponent victory reverses the protagonist’s defeat. A stalemate remains a s
 
 ## Variant and event notes
 
+- **Frederick the Great**. Original AI gaps reproduced in 72 of 84 runs. The Prussian seed 1 reports 91 gaps at turn 89. [Engine issue](https://github.com/diegoami/totengine/issues/994)
 - **Sobieski**. The two macro events that end play both require Jan Sobieski's death. The scenario supplies deadline thresholds for independent verdicts.
