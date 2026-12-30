@@ -1,0 +1,96 @@
+{
+  "title": "One strong-player seat against the original AI: Renaissance to 18th century, part 2",
+  "question": "Which civilizations can win in these Renaissance to 18th century starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "The Habsburg Bid for Mastery v2.0; The Thirty Years' War v2.3; Thirty Years War",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 252,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "The Habsburg Bid for Mastery v2.0",
+      "age": "Renaissance to 18th century",
+      "file": "Scenario/Habsburg/habsburg.scn",
+      "civs": {
+        "1": "Catholic Cities",
+        "2": "Protestant Cities",
+        "3": "French",
+        "4": "Habsburgs",
+        "5": "Ottoman Turks",
+        "6": "English",
+        "7": "Netherlands"
+      },
+      "protagonist": 4,
+      "thresholds": [
+        116,
+        87,
+        58,
+        29
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 38,
+      "limit": 406,
+      "default_seat": 1
+    },
+    {
+      "name": "The Thirty Years' War v2.3",
+      "age": "Renaissance to 18th century",
+      "file": "Scenario/30YearsWar/30years.SCN",
+      "civs": {
+        "1": "Imperials",
+        "2": "Danish",
+        "3": "French",
+        "4": "Spanish",
+        "5": "Swedish",
+        "6": "Polish",
+        "7": "Protestants"
+      },
+      "protagonist": null,
+      "thresholds": [
+        60,
+        45,
+        35,
+        25
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 122,
+      "default_seat": 4
+    },
+    {
+      "name": "Thirty Years War",
+      "age": "Renaissance to 18th century",
+      "file": "Scenario/Thirty Years War/30yw.scn",
+      "civs": {
+        "1": "Polish",
+        "2": "Protestants",
+        "3": "French",
+        "4": "Spanish",
+        "5": "Swedish",
+        "6": "Imperials",
+        "7": "Danish"
+      },
+      "protagonist": null,
+      "thresholds": [
+        85,
+        65,
+        25,
+        15
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 0,
+      "limit": 355,
+      "default_seat": 7
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "title": "One strong-player seat against the original AI: First World War",
+  "question": "Which civilizations can win in these First World War starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "Kaiser; Red October - The Russian Civil War; The First World War v2.0; The Great War",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 336,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "Kaiser",
+      "age": "First World War",
+      "file": "Scenario/Kaiser/KAISER.scn",
+      "civs": {
+        "1": "Russian Empire",
+        "2": "Japanese Empire",
+        "3": "Central Powers",
+        "4": "Ottoman Empire",
+        "5": "Free Nations",
+        "6": "Entente Cordiale",
+        "7": "Kingdom of Italy"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        6,
+        4,
+        1,
+        0
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 240,
+      "default_seat": 3
+    },
+    {
+      "name": "Red October - The Russian Civil War",
+      "age": "First World War",
+      "file": "Scenario/Red October/RedOct.SCN",
+      "civs": {
+        "1": "Bolsheviks",
+        "2": "Poles",
+        "3": "Central Powers",
+        "4": "Nationalists",
+        "5": "Whites",
+        "6": "Entente",
+        "7": "Japanese"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        42,
+        30,
+        22,
+        16
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 0,
+      "limit": 48,
+      "default_seat": 1
+    },
+    {
+      "name": "The First World War v2.0",
+      "age": "First World War",
+      "file": "Scenario/WW1v2/WW1V2.SCN",
+      "civs": {
+        "1": "Russians",
+        "2": "Italian",
+        "3": "Germans",
+        "4": "Austrian",
+        "5": "Turkish",
+        "6": "English",
+        "7": "French"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        90,
+        75,
+        60,
+        40
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 53,
+      "default_seat": 3
+    },
+    {
+      "name": "The Great War",
+      "age": "First World War",
+      "file": "Scenario/WW1/WW1.SCN",
+      "civs": {
+        "1": "Russians",
+        "2": "Ottoman Turks",
+        "3": "Central Powers",
+        "4": "French",
+        "5": "Americans and Neutrals",
+        "6": "British",
+        "7": "Italians"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        75,
+        55,
+        38,
+        23
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 66,
+      "default_seat": 1
+    }
+  ]
+}

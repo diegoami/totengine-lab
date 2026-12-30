@@ -1,0 +1,174 @@
+{
+  "title": "One strong-player seat against the original AI: Renaissance to 18th century, part 1",
+  "question": "Which civilizations can win in these Renaissance to 18th century starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "American War of Independence; Carolus; Casus Belli; Frederick the Great; Sobieski; Struggle for Empire",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 492,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "American War of Independence",
+      "age": "Renaissance to 18th century",
+      "file": "Scenario/AWI/AWI.scn",
+      "civs": {
+        "1": "Dutch",
+        "2": "Woodland Indians",
+        "3": "French",
+        "4": "Spanish Empire",
+        "5": "Americans",
+        "6": "British Empire",
+        "7": "Pirates"
+      },
+      "protagonist": 6,
+      "thresholds": [
+        24,
+        13,
+        13,
+        4
+      ],
+      "version": 51,
+      "maps": 1,
+      "turn": 1,
+      "limit": 91,
+      "default_seat": 6
+    },
+    {
+      "name": "Carolus",
+      "age": "Renaissance to 18th century",
+      "file": "Scenario/Carolus/carolus.scn",
+      "civs": {
+        "1": "Polish",
+        "2": "Protestants",
+        "3": "French",
+        "4": "Habsburgs",
+        "5": "Swedish",
+        "6": "English",
+        "7": "Ottomans"
+      },
+      "protagonist": 4,
+      "thresholds": [
+        110,
+        90,
+        40,
+        10
+      ],
+      "version": 51,
+      "maps": 1,
+      "turn": 1,
+      "limit": 146,
+      "default_seat": 4
+    },
+    {
+      "name": "Casus Belli",
+      "age": "Renaissance to 18th century",
+      "file": "Scenario/Casus Belli/cb.scn",
+      "civs": {
+        "1": "Russians",
+        "3": "Prussians",
+        "4": "Swedes",
+        "5": "Danes and Norwegians",
+        "6": "Poles and Saxons",
+        "7": "Holstein-Gottorp"
+      },
+      "protagonist": 4,
+      "thresholds": [
+        50,
+        45,
+        35,
+        21
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 263,
+      "default_seat": 1
+    },
+    {
+      "name": "Frederick the Great",
+      "age": "Renaissance to 18th century",
+      "file": "Scenario/Frederick/Frederick.scn",
+      "civs": {
+        "1": "Russians",
+        "2": "Imperials",
+        "3": "Prussians",
+        "4": "Austrians",
+        "5": "French",
+        "6": "British",
+        "7": "Swedes"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        11,
+        7,
+        5,
+        3
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 0,
+      "limit": 89,
+      "default_seat": 3
+    },
+    {
+      "name": "Sobieski",
+      "age": "Renaissance to 18th century",
+      "file": "Scenario/Sobieski/sobieski.SCN",
+      "civs": {
+        "1": "Muscovites",
+        "2": "Crimean Tartars",
+        "3": "House of Brandenburg",
+        "4": "Imperials",
+        "5": "Swedes",
+        "6": "Poles and Lithuanians",
+        "7": "Turks"
+      },
+      "protagonist": null,
+      "thresholds": [
+        14,
+        12,
+        8,
+        4
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 174,
+      "default_seat": 2,
+      "notes": "The two macro events that end play both require Jan Sobieski's death. The scenario supplies deadline thresholds for independent verdicts."
+    },
+    {
+      "name": "Struggle for Empire",
+      "age": "Renaissance to 18th century",
+      "file": "Scenario/Struggle for Empire/frenchy.scn",
+      "civs": {
+        "1": "Frenchmen",
+        "2": "Algonkians",
+        "3": "Englishmen",
+        "4": "Six Nations",
+        "5": "Spaniards",
+        "6": "Mission Indians",
+        "7": "Cherokees"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        56,
+        42,
+        28,
+        14
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 99,
+      "default_seat": 1
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "title": "One strong-player seat against the original AI: Industrial",
+  "question": "Which civilizations can win in these Industrial starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "A House Divided 1861 -1865; American Civil War; Blood and Iron v2.01; Brown Man's Burden; The Great Game - Russia and England in Central Asia v2; Warlords of China",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 480,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "A House Divided 1861 -1865",
+      "age": "Industrial",
+      "file": "Scenario/A House Divided/AHD1861.scn",
+      "civs": {
+        "1": "Confederates",
+        "3": "French",
+        "4": "Border States",
+        "5": "Union",
+        "6": "English"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        21,
+        19,
+        8,
+        2
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 51,
+      "default_seat": 1
+    },
+    {
+      "name": "American Civil War",
+      "age": "Industrial",
+      "file": "Scenario/American Civil War/American Civil War.scn",
+      "civs": {
+        "1": "Confederate States",
+        "2": "Neutral States",
+        "3": "Plains Indians",
+        "4": "Civilized Tribes",
+        "5": "United States",
+        "6": "British",
+        "7": "Sioux Nation"
+      },
+      "protagonist": 5,
+      "thresholds": [
+        16,
+        12,
+        8,
+        4
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 0,
+      "limit": 60,
+      "default_seat": 5
+    },
+    {
+      "name": "Blood and Iron v2.01",
+      "age": "Industrial",
+      "file": "Scenario/BloodAndIron/blood&iron201.scn",
+      "civs": {
+        "1": "Russians",
+        "2": "Austrians",
+        "3": "Prussians",
+        "4": "French",
+        "5": "Neutro-German Conf.",
+        "6": "English",
+        "7": "Italians"
+      },
+      "protagonist": null,
+      "thresholds": [
+        136,
+        102,
+        68,
+        34
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 296,
+      "default_seat": 3
+    },
+    {
+      "name": "Brown Man's Burden",
+      "age": "Industrial",
+      "file": "Scenario/Brown Man's Burden/1889.scn",
+      "civs": {
+        "1": "Italians",
+        "2": "Germans",
+        "3": "Frenchmen",
+        "4": "Abyssinians",
+        "5": "Ottomans",
+        "6": "Englishmen",
+        "7": "Portuguese"
+      },
+      "protagonist": null,
+      "thresholds": [
+        65,
+        45,
+        30,
+        20
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 155,
+      "default_seat": 1
+    },
+    {
+      "name": "The Great Game - Russia and England in Central Asia v2",
+      "age": "Industrial",
+      "file": "Scenario/GreatGame/grtgame.scn",
+      "civs": {
+        "1": "Russians",
+        "2": "Afghanis",
+        "3": "Turks",
+        "4": "Turcomans",
+        "5": "Persians",
+        "6": "English",
+        "7": "Mountain Peoples"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        98,
+        76,
+        56,
+        26
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 0,
+      "limit": 168,
+      "default_seat": 6
+    },
+    {
+      "name": "Warlords of China",
+      "age": "Industrial",
+      "file": "Scenario/Warlords of China/Warlords.scn",
+      "civs": {
+        "1": "Kuomintang",
+        "2": "Kwantung Army",
+        "3": "Fengtien Faction",
+        "4": "Chihili Clique",
+        "5": "Communists",
+        "6": "League of 5 Provinces",
+        "7": "Kuominchun Clique"
+      },
+      "protagonist": null,
+      "thresholds": [
+        15,
+        12,
+        6,
+        3
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 0,
+      "limit": 126,
+      "default_seat": 1
+    }
+  ]
+}

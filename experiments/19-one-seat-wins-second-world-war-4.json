@@ -1,0 +1,166 @@
+{
+  "title": "One strong-player seat against the original AI: Second World War, part 4",
+  "question": "Which civilizations can win in these Second World War starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "Operation Sea Lion; Red Front; The Spanish Civil War ToTPP; Total War 1941 - 1945 (TotalWar); Total War 1941 - 1945 (TotalWar_BR); Total War 1941 - 1945 (TotalWar_US)",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 408,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "Operation Sea Lion",
+      "age": "Second World War",
+      "file": "Scenario/Sea Lion/SeaLion v2.0.SCN",
+      "civs": {
+        "3": "Germans",
+        "6": "British"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        9,
+        7,
+        5,
+        3
+      ],
+      "version": 51,
+      "maps": 1,
+      "turn": 1,
+      "limit": 68,
+      "default_seat": 3
+    },
+    {
+      "name": "Red Front",
+      "age": "Second World War",
+      "file": "Scenario/Red Front/Redfront.scn",
+      "civs": {
+        "1": "Soviets",
+        "2": "Americans",
+        "3": "Swedes",
+        "4": "Finns",
+        "7": "Germans"
+      },
+      "protagonist": 7,
+      "thresholds": [
+        87,
+        70,
+        52,
+        35
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 55,
+      "default_seat": 7
+    },
+    {
+      "name": "The Spanish Civil War ToTPP",
+      "age": "Second World War",
+      "file": "Scenario/Spanish Civil War/SPANISH CIVIL WAR v2 ToTPP.scn",
+      "civs": {
+        "1": "French",
+        "2": "Republican Spanish",
+        "4": "Nationalist Spanish",
+        "5": "Portuguese",
+        "6": "English",
+        "7": "Tánger"
+      },
+      "protagonist": 2,
+      "thresholds": [
+        82,
+        56,
+        38,
+        24
+      ],
+      "version": 51,
+      "maps": 1,
+      "turn": 0,
+      "limit": 42,
+      "default_seat": 2
+    },
+    {
+      "name": "Total War 1941 - 1945 (TotalWar)",
+      "age": "Second World War",
+      "file": "Scenario/Total War/TotalWar.scn",
+      "civs": {
+        "1": "Russians",
+        "2": "Japanese",
+        "3": "Germans",
+        "4": "Neutrals",
+        "5": "Americans",
+        "6": "British",
+        "7": "Chinese"
+      },
+      "protagonist": 5,
+      "thresholds": [
+        27,
+        22,
+        11,
+        10
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 47,
+      "default_seat": 1
+    },
+    {
+      "name": "Total War 1941 - 1945 (TotalWar_BR)",
+      "age": "Second World War",
+      "file": "Scenario/Total War/Events/TotalWar_BR.scn",
+      "civs": {
+        "1": "Russians",
+        "2": "Japanese",
+        "3": "Germans",
+        "4": "Neutrals",
+        "5": "Americans",
+        "6": "British",
+        "7": "Chinese"
+      },
+      "protagonist": 6,
+      "thresholds": [
+        22,
+        18,
+        12,
+        11
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 47,
+      "default_seat": 1
+    },
+    {
+      "name": "Total War 1941 - 1945 (TotalWar_US)",
+      "age": "Second World War",
+      "file": "Scenario/Total War/Events/TotalWar_US.scn",
+      "civs": {
+        "1": "Russians",
+        "2": "Japanese",
+        "3": "Germans",
+        "4": "Neutrals",
+        "5": "Americans",
+        "6": "British",
+        "7": "Chinese"
+      },
+      "protagonist": 5,
+      "thresholds": [
+        27,
+        22,
+        11,
+        10
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 47,
+      "default_seat": 1
+    }
+  ]
+}

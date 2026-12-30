@@ -1,0 +1,172 @@
+{
+  "title": "One strong-player seat against the original AI: Ancient, part 1",
+  "question": "Which civilizations can win in these Ancient starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "Britain 53 AD; Caesar's Gallic Wars; Celts and Iberians; Constantine; Germanicus on the Rhine; Hannibal",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 456,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "Britain 53 AD",
+      "age": "Ancient",
+      "file": "Scenario/Britain 53 AD/BRIT53.SCN",
+      "civs": {
+        "1": "Romans",
+        "2": "Welsh",
+        "3": "Scottie",
+        "4": "Domonii",
+        "5": "Iceny",
+        "6": "Celts",
+        "7": "Picts"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        40,
+        70,
+        90,
+        125
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 11,
+      "limit": 125,
+      "default_seat": 1
+    },
+    {
+      "name": "Caesar's Gallic Wars",
+      "age": "Ancient",
+      "file": "Scenario/Caesar/Caesar.scn",
+      "civs": {
+        "1": "Helvetii",
+        "2": "Barbarians",
+        "3": "Arverni",
+        "4": "Belgae",
+        "5": "Aquitani",
+        "6": "Romans",
+        "7": "Veneti"
+      },
+      "protagonist": 6,
+      "thresholds": [
+        70,
+        50,
+        30,
+        10
+      ],
+      "version": 51,
+      "maps": 1,
+      "turn": 1,
+      "limit": 106,
+      "default_seat": 6
+    },
+    {
+      "name": "Celts and Iberians",
+      "age": "Ancient",
+      "file": "Scenario/Celts and Iberians/Silverco.scn",
+      "civs": {
+        "1": "Celts",
+        "2": "Celtiberians",
+        "3": "Iberians",
+        "4": "Turdetans",
+        "5": "Romans",
+        "6": "Carthaginians",
+        "7": "Vaccaei"
+      },
+      "protagonist": 5,
+      "thresholds": [
+        89,
+        76,
+        48,
+        30
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 200,
+      "default_seat": 5
+    },
+    {
+      "name": "Constantine",
+      "age": "Ancient",
+      "file": "Scenario/ToT_Constantine/Const.scn",
+      "civs": {
+        "1": "Romans",
+        "2": "Persians",
+        "3": "Germans",
+        "4": "Eastern Dyarchy",
+        "5": "Western Dyarchy",
+        "6": "Armenians",
+        "7": "Huns"
+      },
+      "protagonist": 5,
+      "thresholds": [
+        26,
+        12,
+        7,
+        3
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 4,
+      "limit": 189,
+      "default_seat": 1
+    },
+    {
+      "name": "Germanicus on the Rhine",
+      "age": "Ancient",
+      "file": "Scenario/Germanicus/Germanicus.scn",
+      "civs": {
+        "1": "Rhine Legions",
+        "2": "Imperial Rome",
+        "3": "Cherusci",
+        "4": "Marsi",
+        "5": "Chatti",
+        "6": "The Gods"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        24,
+        22,
+        20,
+        18
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 53,
+      "default_seat": 1
+    },
+    {
+      "name": "Hannibal",
+      "age": "Ancient",
+      "file": "Scenario/Hannibal/Hannibal.scn",
+      "civs": {
+        "1": "Romans",
+        "2": "The Tribes",
+        "5": "Macedonians",
+        "6": "Carthaginians"
+      },
+      "protagonist": 6,
+      "thresholds": [
+        45,
+        40,
+        26,
+        15
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 204,
+      "default_seat": 6,
+      "notes": "Use the top-level start and the loader’s scenario parts. A terminal event with Rome still Roman is the documented Carthaginian loss. Other event endings require a verified winner.",
+      "event_rule": "hannibal"
+    }
+  ]
+}

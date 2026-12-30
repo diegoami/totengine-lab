@@ -1,0 +1,93 @@
+{
+  "title": "One strong-player seat against the original AI: Modern and near future",
+  "question": "Which civilizations can win in these Modern and near future starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "Raging Dragon; The Alien Invasion; Total War",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 216,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "Raging Dragon",
+      "age": "Modern and near future",
+      "file": "Scenario/Raging Dragon/dragon.scn",
+      "civs": {
+        "1": "CIS",
+        "2": "Pakistanis",
+        "3": "NATO",
+        "4": "Arab League",
+        "5": "Chinese",
+        "6": "APEC",
+        "7": "Indians"
+      },
+      "protagonist": 5,
+      "thresholds": [
+        73,
+        54,
+        36,
+        14
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 5,
+      "limit": 60,
+      "default_seat": 5
+    },
+    {
+      "name": "The Alien Invasion",
+      "age": "Modern and near future",
+      "file": "Scenario/ALIEN/ALIEN.SCN",
+      "civs": {
+        "1": "Hodads",
+        "4": "Australo-Asians",
+        "5": "Pan Americans",
+        "6": "Europeans"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        20,
+        13,
+        5,
+        0
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 150,
+      "default_seat": 1
+    },
+    {
+      "name": "Total War",
+      "age": "Modern and near future",
+      "file": "Scenario/WW79/WW79.SCN",
+      "civs": {
+        "1": "Soviet Bloc",
+        "2": "Neutral Alliance",
+        "3": "West European",
+        "4": "Middle East ",
+        "5": "North American ",
+        "6": "Chinese",
+        "7": "Indians"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        70,
+        52,
+        30,
+        15
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 65,
+      "default_seat": 1
+    }
+  ]
+}

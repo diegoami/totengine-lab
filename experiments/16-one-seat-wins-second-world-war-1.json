@@ -1,0 +1,164 @@
+{
+  "title": "One strong-player seat against the original AI: Second World War, part 1",
+  "question": "Which civilizations can win in these Second World War starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "2194 Days; Battle of France 1944; Battle of Italy 1943 - 1945; Battle World War II; Dainichi Sekai Taisen; Dainichi Sekai Taisen (Indochina)",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 384,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "2194 Days",
+      "age": "Second World War",
+      "file": "Scenario/2194 Days/2194days.scn",
+      "civs": {
+        "1": "Soviets",
+        "2": "Japanese",
+        "3": "Germans",
+        "4": "Neutrals",
+        "5": "Americans",
+        "6": "British",
+        "7": "Chinese"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        65,
+        50,
+        25,
+        12
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 49,
+      "default_seat": 2
+    },
+    {
+      "name": "Battle of France 1944",
+      "age": "Second World War",
+      "file": "Scenario/Battle of France/BoF1944.scn",
+      "civs": {
+        "3": "Germans",
+        "5": "Allies"
+      },
+      "protagonist": 5,
+      "thresholds": [
+        19,
+        17,
+        13,
+        11
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 47,
+      "default_seat": 3
+    },
+    {
+      "name": "Battle of Italy 1943 - 1945",
+      "age": "Second World War",
+      "file": "Scenario/Battle of Italy/BoI_1943.scn",
+      "civs": {
+        "1": "Axis",
+        "6": "Allies"
+      },
+      "protagonist": 6,
+      "thresholds": [
+        28,
+        24,
+        19,
+        16
+      ],
+      "version": 51,
+      "maps": 2,
+      "turn": 1,
+      "limit": 91,
+      "default_seat": 6
+    },
+    {
+      "name": "Battle World War II",
+      "age": "Second World War",
+      "file": "Scenario/Battle WWII/battle1.SCN",
+      "civs": {
+        "1": "Soviet Union",
+        "2": "Japanese Empire",
+        "3": "Third Reich",
+        "4": "Allied Nations",
+        "5": "United States",
+        "6": "British Allies",
+        "7": "Asian Allies"
+      },
+      "protagonist": null,
+      "thresholds": [
+        6,
+        4,
+        1,
+        0
+      ],
+      "version": 50,
+      "maps": 2,
+      "turn": 1,
+      "limit": 120,
+      "default_seat": 2
+    },
+    {
+      "name": "Dainichi Sekai Taisen",
+      "age": "Second World War",
+      "file": "Scenario/Dainichi Sekai Taisen/DST.scn",
+      "civs": {
+        "1": "Japanese",
+        "2": "Japanese(P)",
+        "3": "Allies(W)",
+        "4": "Allies(E)",
+        "5": "Nationalists",
+        "6": "Europeans",
+        "7": "Unaligned"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        32,
+        28,
+        24,
+        20
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 104,
+      "default_seat": 1
+    },
+    {
+      "name": "Dainichi Sekai Taisen (Indochina)",
+      "age": "Second World War",
+      "file": "Scenario/Dainichi Sekai Taisen/Indochina.scn",
+      "civs": {
+        "1": "Japanese",
+        "2": "Japanese(P)",
+        "3": "Allies(W)",
+        "4": "Allies(E)",
+        "5": "Nationalists",
+        "6": "Europeans",
+        "7": "Unaligned"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        32,
+        28,
+        24,
+        20
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 38,
+      "limit": 104,
+      "default_seat": 1
+    }
+  ]
+}

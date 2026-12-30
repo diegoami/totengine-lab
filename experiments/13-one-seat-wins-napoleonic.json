@@ -1,0 +1,124 @@
+{
+  "title": "One strong-player seat against the original AI: Napoleonic",
+  "question": "Which civilizations can win in these Napoleonic starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "Bonaparte II; Bonaparte II (older edition); Napoléon I; The Age of Napoleon (classic)",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 336,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "Bonaparte II",
+      "age": "Napoleonic",
+      "file": "Scenario/Bonaparte II/bonapart.scn",
+      "civs": {
+        "1": "Austrians",
+        "2": "Russians",
+        "3": "French",
+        "4": "Spanish",
+        "5": "Swedes",
+        "6": "British",
+        "7": "Prussians"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        120,
+        50,
+        36,
+        30
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 75,
+      "default_seat": 6
+    },
+    {
+      "name": "Bonaparte II (older edition)",
+      "age": "Napoleonic",
+      "file": "Scenario/Bonaparte2/bonapart.scn",
+      "civs": {
+        "1": "Austrians",
+        "2": "Russians",
+        "3": "French",
+        "4": "Spanish",
+        "5": "Swedes",
+        "6": "British",
+        "7": "Prussians"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        120,
+        50,
+        36,
+        30
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 75,
+      "default_seat": 6
+    },
+    {
+      "name": "Napoléon I",
+      "age": "Napoleonic",
+      "file": "Scenario/Napoleon_I/Napoleon.scn",
+      "civs": {
+        "1": "Russia",
+        "2": "Austria",
+        "3": "Prussia",
+        "4": "Spain",
+        "5": "Ottoman",
+        "6": "France",
+        "7": "England"
+      },
+      "protagonist": 6,
+      "thresholds": [
+        11,
+        10,
+        7,
+        6
+      ],
+      "version": 51,
+      "maps": 2,
+      "turn": 1,
+      "limit": 120,
+      "default_seat": 6,
+      "notes": "The author supplies two early defeat conditions and an early decisive victory at 11 objective cities. A terminal event with at least 11 French objectives is scored as French victory; a terminal event below 11 as French defeat. Opponents receive the inverse verdict.",
+      "event_rule": "napoleon"
+    },
+    {
+      "name": "The Age of Napoleon (classic)",
+      "age": "Napoleonic",
+      "file": "Scenario/NAPOLEON/napoleon.SCN",
+      "civs": {
+        "1": "Russians",
+        "2": "Austrians",
+        "3": "French",
+        "4": "Neutral Alliance",
+        "5": "Prussians",
+        "6": "British",
+        "7": "Ottoman Turks"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        42,
+        27,
+        15,
+        9
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 120,
+      "default_seat": 3
+    }
+  ]
+}

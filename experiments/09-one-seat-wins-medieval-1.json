@@ -1,0 +1,173 @@
+{
+  "title": "One strong-player seat against the original AI: Middle Ages, part 1",
+  "question": "Which civilizations can win in these Middle Ages starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "Cross and Crescent ToT; Daroae; Hammer of the North; Hundred Years War; Jihad, the Rise of Islam; Mongols ToT v3.1a",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 492,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "Cross and Crescent ToT",
+      "age": "Middle Ages",
+      "file": "Scenario/Cross and Crescent ToT/cross.scn",
+      "civs": {
+        "1": "Byzantines",
+        "2": "Almohads",
+        "3": "Germans",
+        "4": "Aijubides",
+        "5": "Franks",
+        "6": "English",
+        "7": "Independants"
+      },
+      "protagonist": null,
+      "thresholds": [
+        18,
+        16,
+        12,
+        10
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 0,
+      "limit": 336,
+      "default_seat": 3
+    },
+    {
+      "name": "Daroae",
+      "age": "Middle Ages",
+      "file": "Scenario/Daroae/Daroae.scn",
+      "civs": {
+        "1": "Venetians",
+        "2": "Trapezuntines",
+        "3": "Epirotes",
+        "4": "Latins",
+        "5": "Ottomans",
+        "6": "Byzantines",
+        "7": "Serbs"
+      },
+      "protagonist": 6,
+      "thresholds": [
+        77,
+        61,
+        45,
+        29
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 250,
+      "default_seat": 1
+    },
+    {
+      "name": "Hammer of the North",
+      "age": "Middle Ages",
+      "file": "Scenario/Hammer of the North/hammer.scn",
+      "civs": {
+        "1": "Norsemen",
+        "2": "Danes",
+        "3": "Germans",
+        "4": "Anglo-Saxons",
+        "5": "Franks",
+        "6": "Frisians",
+        "7": "Scots"
+      },
+      "protagonist": null,
+      "thresholds": [
+        24,
+        15,
+        12,
+        4
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 102,
+      "default_seat": 1
+    },
+    {
+      "name": "Hundred Years War",
+      "age": "Middle Ages",
+      "file": "Scenario/Hundred Years War/100years.scn",
+      "civs": {
+        "1": "Scots",
+        "2": "English",
+        "3": "French",
+        "4": "Castillians",
+        "5": "Burgundians",
+        "6": "Navarrese",
+        "7": "Flemish"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        170,
+        135,
+        100,
+        75
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 120,
+      "default_seat": 3
+    },
+    {
+      "name": "Jihad, the Rise of Islam",
+      "age": "Middle Ages",
+      "file": "Scenario/JIHAD/jihad.SCN",
+      "civs": {
+        "1": "Arabs",
+        "2": "Visigoths",
+        "3": "Franks",
+        "5": "Persians",
+        "6": "Byzantines",
+        "7": "Indians"
+      },
+      "protagonist": 6,
+      "thresholds": [
+        30,
+        21,
+        18,
+        12
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 125,
+      "default_seat": 1
+    },
+    {
+      "name": "Mongols ToT v3.1a",
+      "age": "Middle Ages",
+      "file": "Scenario/Mongols/Mongols.scn",
+      "civs": {
+        "1": "Mongols",
+        "2": "Chin / Kara-Khitai",
+        "3": "Sung Chinese",
+        "4": "Indians",
+        "5": "Khwarizmians",
+        "6": "Muslims",
+        "7": "Christians"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        140,
+        98,
+        51,
+        15
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 159,
+      "default_seat": 1
+    }
+  ]
+}

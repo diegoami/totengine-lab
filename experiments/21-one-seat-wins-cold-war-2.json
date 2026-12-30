@@ -1,0 +1,122 @@
+{
+  "title": "One strong-player seat against the original AI: Cold War and after, part 2",
+  "question": "Which civilizations can win in these Cold War and after starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "The Yugoslav Wars v2.0; Yom Kipur (October War start); Yom Kipur (two-player start); Yom Kipur -Day of Treason v2.0 + Mod",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 336,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "The Yugoslav Wars v2.0",
+      "age": "Cold War and after",
+      "file": "Scenario/Yugoslav Wars/yugoslav.scn",
+      "civs": {
+        "1": "Serbs",
+        "2": "Kosovars",
+        "3": "Croatians",
+        "4": "Slovenians",
+        "5": "N.A.T.O.",
+        "6": "Macedonians",
+        "7": "Bosnians"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        85,
+        75,
+        55,
+        45
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 126,
+      "default_seat": 4
+    },
+    {
+      "name": "Yom Kipur (October War start)",
+      "age": "Cold War and after",
+      "file": "Scenario/YomKipur/October War.scn",
+      "civs": {
+        "1": "Soviets",
+        "2": "PLO",
+        "3": "Jordanians",
+        "4": "United Arab Republic",
+        "5": "Israelis",
+        "6": "Americans",
+        "7": "Lebanese"
+      },
+      "protagonist": 4,
+      "thresholds": [
+        20,
+        14,
+        14,
+        5
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 37,
+      "default_seat": 4
+    },
+    {
+      "name": "Yom Kipur (two-player start)",
+      "age": "Cold War and after",
+      "file": "Scenario/YomKipur/2Players.scn",
+      "civs": {
+        "1": "Soviets",
+        "2": "PLO",
+        "3": "Jordanians",
+        "4": "United Arab Republic",
+        "5": "Israelis",
+        "6": "Americans",
+        "7": "Lebanese"
+      },
+      "protagonist": 4,
+      "thresholds": [
+        20,
+        14,
+        14,
+        5
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 37,
+      "default_seat": 4
+    },
+    {
+      "name": "Yom Kipur -Day of Treason v2.0 + Mod",
+      "age": "Cold War and after",
+      "file": "Scenario/YomKipur/Yom Kipur War.scn",
+      "civs": {
+        "1": "Soviets",
+        "2": "PLO",
+        "3": "Jordanians",
+        "4": "United Arab Republic",
+        "5": "Israelis",
+        "6": "Americans",
+        "7": "Lebanese"
+      },
+      "protagonist": 5,
+      "thresholds": [
+        20,
+        14,
+        14,
+        5
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 37,
+      "default_seat": 4
+    }
+  ]
+}

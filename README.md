@@ -38,8 +38,30 @@ For a scenario, a seat and the engine commit named there:
 | [For The Fall of Rome and Bronze Age, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?](results/03-one-seat-wins/README.md) | Fall of Rome: West Romans 0/12 (others win when it fails; Byzantines 12/12); Bronze Age: only Egyptians 1/12. | 168 | `caf8dbe1` |
 | [For Ancient Empires 3500 BC, which civilization can win when builtin-2 takes that seat as the strong player and original-units-1 plays every other seat?](results/04-one-seat-wins/README.md) | No civ won (all seven 0/12; best Persians with 2 of 7 objectives). | 84 | `caf8dbe1` |
 | [Can the existing Rome program win at least 18 of 24 games as West Rome?](results/05-west-rome/README.md) | Partial run, 16 wins in 19 completed games. The 24-game criterion remains unresolved. | 19 | `fbab9f1d` |
+| [Which civilizations can win in each of the seven Fall of Rome variants with builtin-2 in one seat and original-units-1 in all others?](results/06-one-seat-wins-rome-variants/README.md) | Not played yet. | 588 | `51f43cd9` |
+| [Which civilizations can win in these Ancient starts with builtin-2 in one seat and original-units-1 in all others?](results/07-one-seat-wins-ancient-1/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Ancient starts with builtin-2 in one seat and original-units-1 in all others?](results/08-one-seat-wins-ancient-2/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Middle Ages starts with builtin-2 in one seat and original-units-1 in all others?](results/09-one-seat-wins-medieval-1/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Middle Ages starts with builtin-2 in one seat and original-units-1 in all others?](results/10-one-seat-wins-medieval-2/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Renaissance to 18th century starts with builtin-2 in one seat and original-units-1 in all others?](results/11-one-seat-wins-renaissance-1/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Renaissance to 18th century starts with builtin-2 in one seat and original-units-1 in all others?](results/12-one-seat-wins-renaissance-2/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Napoleonic starts with builtin-2 in one seat and original-units-1 in all others?](results/13-one-seat-wins-napoleonic/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Industrial starts with builtin-2 in one seat and original-units-1 in all others?](results/14-one-seat-wins-industrial/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these First World War starts with builtin-2 in one seat and original-units-1 in all others?](results/15-one-seat-wins-first-world-war/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Second World War starts with builtin-2 in one seat and original-units-1 in all others?](results/16-one-seat-wins-second-world-war-1/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Second World War starts with builtin-2 in one seat and original-units-1 in all others?](results/17-one-seat-wins-second-world-war-2/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Second World War starts with builtin-2 in one seat and original-units-1 in all others?](results/18-one-seat-wins-second-world-war-3/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Second World War starts with builtin-2 in one seat and original-units-1 in all others?](results/19-one-seat-wins-second-world-war-4/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Cold War and after starts with builtin-2 in one seat and original-units-1 in all others?](results/20-one-seat-wins-cold-war-1/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Cold War and after starts with builtin-2 in one seat and original-units-1 in all others?](results/21-one-seat-wins-cold-war-2/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Modern and near future starts with builtin-2 in one seat and original-units-1 in all others?](results/22-one-seat-wins-modern/README.md) | Not played yet. | 0 | `51f43cd9` |
+| [Which civilizations can win in these Long spans of history starts with builtin-2 in one seat and original-units-1 in all others?](results/23-one-seat-wins-long-history/README.md) | Not played yet. | 0 | `51f43cd9` |
 
 <!-- /index -->
+
+## Remaining scenario baseline
+
+[Coverage, batch progress, winning seats and scored 0/12 seats](BASELINE.md) on the frozen engine.
 
 ## Specialized players and programs
 

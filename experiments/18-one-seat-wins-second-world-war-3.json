@@ -1,0 +1,164 @@
+{
+  "title": "One strong-player seat against the original AI: Second World War, part 3",
+  "question": "Which civilizations can win in these Second World War starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "Epic Casual WWII Europe (Italian); Epic Casual WWII Europe (Nazi); Epic Casual WWII Europe (Turc); Fortress Europe; Fortress Sevastopol; Operation Market Garden",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 384,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "Epic Casual WWII Europe (Italian)",
+      "age": "Second World War",
+      "file": "Scenario/Epic Casual WWII Europe/EpicCasualWWiiEuropeItalian.SCN",
+      "civs": {
+        "1": "Soviets",
+        "2": "Turcs",
+        "3": "Nazis",
+        "4": "Spanish",
+        "5": "Italians",
+        "6": "English",
+        "7": "Frenchs"
+      },
+      "protagonist": 5,
+      "thresholds": [
+        160,
+        80,
+        60,
+        30
+      ],
+      "version": 51,
+      "maps": 1,
+      "turn": 1,
+      "limit": 184,
+      "default_seat": 1
+    },
+    {
+      "name": "Epic Casual WWII Europe (Nazi)",
+      "age": "Second World War",
+      "file": "Scenario/Epic Casual WWII Europe/EpicCasualWWiiEuropeNazi.SCN",
+      "civs": {
+        "1": "Soviets",
+        "2": "Turcs",
+        "3": "Nazis",
+        "4": "Spanish",
+        "5": "Italians",
+        "6": "English",
+        "7": "Frenchs"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        400,
+        220,
+        110,
+        40
+      ],
+      "version": 51,
+      "maps": 1,
+      "turn": 1,
+      "limit": 184,
+      "default_seat": 1
+    },
+    {
+      "name": "Epic Casual WWII Europe (Turc)",
+      "age": "Second World War",
+      "file": "Scenario/Epic Casual WWII Europe/EpicCasualWWiiEuropeTurc.SCN",
+      "civs": {
+        "1": "Soviets",
+        "2": "Turcs",
+        "3": "Nazis",
+        "4": "Spanish",
+        "5": "Italians",
+        "6": "English",
+        "7": "Frenchs"
+      },
+      "protagonist": 2,
+      "thresholds": [
+        200,
+        125,
+        80,
+        45
+      ],
+      "version": 51,
+      "maps": 1,
+      "turn": 1,
+      "limit": 184,
+      "default_seat": 1
+    },
+    {
+      "name": "Fortress Europe",
+      "age": "Second World War",
+      "file": "Scenario/Fortress Europe/FORTRESSv1-3BETA.scn",
+      "civs": {
+        "1": "Soviets",
+        "2": "Turkish",
+        "3": "Axis",
+        "4": "Spanish",
+        "5": "Vichy French",
+        "6": "Allies",
+        "7": "Finnish"
+      },
+      "protagonist": 6,
+      "thresholds": [
+        156,
+        142,
+        44,
+        42
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 85,
+      "default_seat": 6
+    },
+    {
+      "name": "Fortress Sevastopol",
+      "age": "Second World War",
+      "file": "Scenario/Fortress Sevastopol/fortress.scn",
+      "civs": {
+        "1": "Crimea Army Group",
+        "5": "11. Armee"
+      },
+      "protagonist": 5,
+      "thresholds": [
+        22,
+        18,
+        14,
+        9
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 32,
+      "default_seat": 5
+    },
+    {
+      "name": "Operation Market Garden",
+      "age": "Second World War",
+      "file": "Scenario/Market Garden/Market-Garden.scn",
+      "civs": {
+        "3": "Germans",
+        "6": "Allies"
+      },
+      "protagonist": 6,
+      "thresholds": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": -1,
+      "limit": 50,
+      "default_seat": 6
+    }
+  ]
+}

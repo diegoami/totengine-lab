@@ -1,0 +1,168 @@
+{
+  "title": "One strong-player seat against the original AI: Cold War and after, part 1",
+  "question": "Which civilizations can win in these Cold War and after starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "Great War of Africa (congo[C]); Great War of Africa (congo[R]); Iron Curtain v1.2; Soviet Steel; The Korean War (Alpha); The Korean War Redux",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 432,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "Great War of Africa (congo[C])",
+      "age": "Cold War and after",
+      "file": "Scenario/Great War of Africa/congo[C].scn",
+      "civs": {
+        "1": "Angolans",
+        "2": "South Africans",
+        "3": "Rwandans",
+        "4": "Neutral States",
+        "5": "Zimbabweans",
+        "6": "Congolese",
+        "7": "Ugandans"
+      },
+      "protagonist": 6,
+      "thresholds": [
+        49,
+        43,
+        34,
+        22
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 60,
+      "default_seat": 3
+    },
+    {
+      "name": "Great War of Africa (congo[R])",
+      "age": "Cold War and after",
+      "file": "Scenario/Great War of Africa/congo[R].SCN",
+      "civs": {
+        "1": "Angolans",
+        "2": "South Africans",
+        "3": "Rwandans",
+        "4": "Neutral States",
+        "5": "Zimbabweans",
+        "6": "Congolese",
+        "7": "Ugandans"
+      },
+      "protagonist": 6,
+      "thresholds": [
+        49,
+        43,
+        34,
+        22
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 60,
+      "default_seat": 3
+    },
+    {
+      "name": "Iron Curtain v1.2",
+      "age": "Cold War and after",
+      "file": "Scenario/IronCurtain/Iron Curtain.scn",
+      "civs": {
+        "1": "USSR",
+        "2": "USA",
+        "3": "NATO",
+        "4": "China",
+        "5": "India",
+        "6": "SEATO",
+        "7": "Pro-east"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        50,
+        40,
+        30,
+        20
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 0,
+      "limit": 200,
+      "default_seat": 1
+    },
+    {
+      "name": "Soviet Steel",
+      "age": "Cold War and after",
+      "file": "Scenario/Soviet Steel/Sov-Steel1.scn",
+      "civs": {
+        "1": "USSR",
+        "2": "United Socialist States",
+        "3": "European Free States",
+        "4": "Neutral States",
+        "5": "USA",
+        "6": "Independent States",
+        "7": "Chinese Republic"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        70,
+        40,
+        10,
+        5
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 240,
+      "default_seat": 1
+    },
+    {
+      "name": "The Korean War (Alpha)",
+      "age": "Cold War and after",
+      "file": "Scenario/Korea/Korea.scn",
+      "civs": {
+        "3": "North Koreans",
+        "4": "United Nations",
+        "5": "Chinese",
+        "6": "Chinese Border"
+      },
+      "protagonist": 4,
+      "thresholds": [
+        34,
+        16,
+        6,
+        0
+      ],
+      "version": 51,
+      "maps": 1,
+      "turn": 1,
+      "limit": 38,
+      "default_seat": 3
+    },
+    {
+      "name": "The Korean War Redux",
+      "age": "Cold War and after",
+      "file": "Scenario/Korean War Redux/KOREAN WAR ToTPP v1.scn",
+      "civs": {
+        "3": "North Koreans",
+        "4": "United Nations",
+        "5": "Chinese",
+        "6": "Chinese Border"
+      },
+      "protagonist": 4,
+      "thresholds": [
+        101,
+        49,
+        48,
+        0
+      ],
+      "version": 51,
+      "maps": 1,
+      "turn": 1,
+      "limit": 38,
+      "default_seat": 3
+    }
+  ]
+}

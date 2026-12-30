@@ -1,0 +1,122 @@
+{
+  "title": "One strong-player seat against the original AI: Ancient, part 2",
+  "question": "Which civilizations can win in these Ancient starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "Hellas; Quest for Asia; Roman Civil Wars; The Rise of Rome",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 336,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "Hellas",
+      "age": "Ancient",
+      "file": "Scenario/Hellas/Hellas.scn",
+      "civs": {
+        "1": "Other Greeks",
+        "2": "Spartans",
+        "3": "Persians and Medes",
+        "4": "Athenians",
+        "5": "Chalcideans",
+        "6": "Corinthians",
+        "7": "Thebans"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        21,
+        11,
+        7,
+        3
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 196,
+      "default_seat": 2
+    },
+    {
+      "name": "Quest for Asia",
+      "age": "Ancient",
+      "file": "Scenario/Quest for Asia/Alex.scn",
+      "civs": {
+        "1": "Bactrians",
+        "2": "Taxilans",
+        "3": "Greeks",
+        "4": "Oikumene",
+        "5": "Persians",
+        "6": "Macedonians",
+        "7": "Indians"
+      },
+      "protagonist": 6,
+      "thresholds": [
+        46,
+        26,
+        10,
+        4
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 0,
+      "limit": 134,
+      "default_seat": 6
+    },
+    {
+      "name": "Roman Civil Wars",
+      "age": "Ancient",
+      "file": "Scenario/Roman Civil Wars/RomCivWars.SCN",
+      "civs": {
+        "1": "Roman Senate",
+        "2": "Syrian Legions",
+        "3": "Gauls",
+        "4": "Egyptians",
+        "5": "Parthians",
+        "6": "Spanish Legions",
+        "7": "Cisalpine Legions"
+      },
+      "protagonist": null,
+      "thresholds": [
+        36,
+        24,
+        12,
+        6
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 164,
+      "default_seat": 1
+    },
+    {
+      "name": "The Rise of Rome",
+      "age": "Ancient",
+      "file": "Scenario/ROME/ROME.SCN",
+      "civs": {
+        "1": "Romans",
+        "2": "Carthaginians",
+        "3": "Macedonian Greeks",
+        "4": "Ptolemaic Greeks",
+        "5": "Seleucid Greeks",
+        "6": "Ind. Greeks and Allies",
+        "7": "Celts"
+      },
+      "protagonist": null,
+      "thresholds": [
+        14,
+        9,
+        3,
+        -1
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 0,
+      "limit": 250,
+      "default_seat": 7
+    }
+  ]
+}

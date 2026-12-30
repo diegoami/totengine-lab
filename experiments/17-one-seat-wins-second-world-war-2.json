@@ -1,0 +1,174 @@
+{
+  "title": "One strong-player seat against the original AI: Second World War, part 2",
+  "question": "Which civilizations can win in these Second World War starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "Dainichi Sekai Taisen (Pearl Harbor); Dictator II - Final Battle v2.1; Dictator V; Dictator VI - Nations of Steel; Dictator VII v2; East Wind, Rain",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 504,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "Dainichi Sekai Taisen (Pearl Harbor)",
+      "age": "Second World War",
+      "file": "Scenario/Dainichi Sekai Taisen/Pearlharbor.scn",
+      "civs": {
+        "1": "Japanese",
+        "2": "Japanese(P)",
+        "3": "Allies(W)",
+        "4": "Allies(E)",
+        "5": "Nationalists",
+        "6": "Europeans",
+        "7": "Unaligned"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        32,
+        28,
+        24,
+        20
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 58,
+      "limit": 104,
+      "default_seat": 1
+    },
+    {
+      "name": "Dictator II - Final Battle v2.1",
+      "age": "Second World War",
+      "file": "Scenario/Dictator II/dict-final1.SCN",
+      "civs": {
+        "1": "Soviet Union",
+        "2": "Japanese Empire",
+        "3": "Third Reich",
+        "4": "Allied Nations",
+        "5": "United States",
+        "6": "British Allies",
+        "7": "Eastern Allies"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        6,
+        4,
+        1,
+        0
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 120,
+      "default_seat": 3
+    },
+    {
+      "name": "Dictator V",
+      "age": "Second World War",
+      "file": "Scenario/Dictator V/D5.SCN",
+      "civs": {
+        "1": "USSR",
+        "2": "Japanese Empire",
+        "3": "Third Reich",
+        "4": "Chinese Empire",
+        "5": "USA",
+        "6": "British Empire",
+        "7": "Commonwealth"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        20,
+        15,
+        5,
+        0
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 72,
+      "default_seat": 6
+    },
+    {
+      "name": "Dictator VI - Nations of Steel",
+      "age": "Second World War",
+      "file": "Scenario/Dictator VI/DictatorVI.SCN",
+      "civs": {
+        "1": "USSR",
+        "2": "Japanese Empire",
+        "3": "Third Reich",
+        "4": "Australians",
+        "5": "USA",
+        "6": "British Empire",
+        "7": "Chinese Republic"
+      },
+      "protagonist": null,
+      "thresholds": [
+        24,
+        14,
+        2,
+        1
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 68,
+      "default_seat": 3
+    },
+    {
+      "name": "Dictator VII v2",
+      "age": "Second World War",
+      "file": "Scenario/Dictator VII/Dictator7.scn",
+      "civs": {
+        "1": "Italian Empire",
+        "2": "Republic of Finland",
+        "3": "Third Reich",
+        "4": "Romanian Nation",
+        "5": "Vichy Regime",
+        "6": "Western Allies",
+        "7": "Soviet Union"
+      },
+      "protagonist": 3,
+      "thresholds": [
+        6,
+        4,
+        1,
+        0
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 67,
+      "default_seat": 3
+    },
+    {
+      "name": "East Wind, Rain",
+      "age": "Second World War",
+      "file": "Scenario/EASTWIND/EASTWIND.SCN",
+      "civs": {
+        "1": "Russians",
+        "2": "Japanese",
+        "3": "Free French",
+        "4": "Netherlands",
+        "5": "Chinese",
+        "6": "British Commonwealth",
+        "7": "Americans"
+      },
+      "protagonist": 2,
+      "thresholds": [
+        55,
+        28,
+        27,
+        9
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 46,
+      "default_seat": 2
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "title": "One strong-player seat against the original AI: Long spans of history",
+  "question": "Which civilizations can win in these Long spans of history starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "Atolon; Hidden; Zeus",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 252,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "Atolon",
+      "age": "Long spans of history",
+      "file": "Scenario/ATOLON/ATOLON.SCN",
+      "civs": {
+        "1": "Shamans",
+        "2": "Smiling Faces",
+        "3": "Ultrariches",
+        "4": "Peacemakers",
+        "5": "Ecologists",
+        "6": "Hypnotists",
+        "7": "Bloodseekers"
+      },
+      "protagonist": null,
+      "thresholds": [
+        15,
+        10,
+        3,
+        0
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 101,
+      "limit": 201,
+      "default_seat": 6
+    },
+    {
+      "name": "Hidden",
+      "age": "Long spans of history",
+      "file": "Scenario/HIDDEN/HIDDEN.SCN",
+      "civs": {
+        "1": "Hidden Foundation",
+        "2": "G-Philes",
+        "3": "Freaks",
+        "4": "Paranoids",
+        "5": "UNITED NATIONS",
+        "6": "Revolutionaries",
+        "7": "Martians"
+      },
+      "protagonist": 1,
+      "thresholds": [
+        29,
+        28,
+        20,
+        15
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 201,
+      "limit": 400,
+      "default_seat": 7
+    },
+    {
+      "name": "Zeus",
+      "age": "Long spans of history",
+      "file": "Scenario/ZEUS/ZEUS.SCN",
+      "civs": {
+        "1": "OLYMPUS",
+        "2": "Goody-goodies",
+        "3": "The Followers",
+        "4": "Right Men",
+        "5": "Cowards",
+        "6": "The Believers",
+        "7": "HADES"
+      },
+      "protagonist": 4,
+      "thresholds": [
+        15,
+        14,
+        13,
+        10
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 151,
+      "limit": 250,
+      "default_seat": 7
+    }
+  ]
+}

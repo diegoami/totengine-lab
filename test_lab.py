@@ -89,7 +89,12 @@ class LabTests(unittest.TestCase):
         with_cities = player | {"cities"}
         for path in (lab.ROOT / "results").rglob("*.jsonl"):
             for g in lab.load(path).values():
-                self.assertIn(set(g), (known, player, with_cities, openciv2), path)
+                arena_with_event = known | {"owners", "event"}
+                self.assertIn(set(g), (known, arena_with_event, player, with_cities, openciv2), path)
+                if set(g) == arena_with_event:
+                    self.assertIs(type(g["event"]), bool, path)
+                    self.assertIsInstance(g["owners"], list, path)
+                    self.assertTrue(all(type(owner) is int for owner in g["owners"]), path)
 
 
 if __name__ == "__main__":

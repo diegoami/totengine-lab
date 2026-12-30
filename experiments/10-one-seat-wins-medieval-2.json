@@ -1,0 +1,93 @@
+{
+  "title": "One strong-player seat against the original AI: Middle Ages, part 2",
+  "question": "Which civilizations can win in these Middle Ages starts with builtin-2 in one seat and original-units-1 in all others?",
+  "answer": "Not played yet.",
+  "short": "Not played yet.",
+  "success": "Seeds 1–12, with builtin-2 in the tested seat and original-units-1 in every other seat. Count marginal or decisive victory under the arena's objective verdict. A non-protagonist's verdict is the reverse of the protagonist's, so the protagonist's defeat counts as an opponent victory and a stalemate stays a stalemate. Count early victories only when the scenario's own winner can be verified.",
+  "limits": "Use each path and its installed scenario resources. A non-protagonist victory is credited against the protagonist. Report gaps, faults, and unverifiable early endings separately from losses. Results apply to these seeds and this engine.",
+  "scenario": "The Conquest of Britain; The Fall of Great Kesh; The Mongol Horde",
+  "engine": "Commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12 for each civilization.",
+  "engine_short": "`51f43cd9`",
+  "engine_commit": "51f43cd9f56740dd69c67586e70bc5535b012653",
+  "seeds": "1-12",
+  "games": "0",
+  "planned_games": 216,
+  "page_by_hand": true,
+  "batch": [
+    {
+      "name": "The Conquest of Britain",
+      "age": "Middle Ages",
+      "file": "Scenario/BRIT1011/BRITAIN.SCN",
+      "civs": {
+        "1": "Scots and Welsh",
+        "3": "Norwegians",
+        "4": "Normans",
+        "6": "Saxons"
+      },
+      "protagonist": null,
+      "thresholds": [
+        18,
+        10,
+        6,
+        2
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 0,
+      "limit": 72,
+      "default_seat": 1
+    },
+    {
+      "name": "The Fall of Great Kesh",
+      "age": "Middle Ages",
+      "file": "Scenario/KESH/KESH.SCN",
+      "civs": {
+        "1": "Midekemia",
+        "2": "Telis",
+        "3": "Kyhra",
+        "4": "Manikor",
+        "5": "Empire Of Great Kesh",
+        "6": "Empire Of Novindus",
+        "7": "Ancients"
+      },
+      "protagonist": null,
+      "thresholds": [
+        70,
+        60,
+        15,
+        5
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 300,
+      "default_seat": 7
+    },
+    {
+      "name": "The Mongol Horde",
+      "age": "Middle Ages",
+      "file": "Scenario/MONGOL/mongol.SCN",
+      "civs": {
+        "1": "Turks",
+        "2": "Japanese",
+        "3": "Franks",
+        "4": "Egyptians",
+        "5": "Chinese",
+        "6": "Byzantine Greeks",
+        "7": "Mongols"
+      },
+      "protagonist": 7,
+      "thresholds": [
+        54,
+        32,
+        18,
+        0
+      ],
+      "version": 50,
+      "maps": 1,
+      "turn": 1,
+      "limit": 120,
+      "default_seat": 7
+    }
+  ]
+}
