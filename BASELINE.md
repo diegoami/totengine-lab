@@ -2,7 +2,7 @@
 
 Frozen ToTEngine commit `51f43cd9f56740dd69c67586e70bc5535b012653`. Seeds 1–12, one `builtin-2` seat and `original-units-1` everywhere else.
 
-**Progress.** 3/18 batches reported, 1,380/6,900 scheduled arena rows, 17/89 starts with a baseline game. 14 starts have a winning baseline seat. 37 seats went 0/12, and 0 reported seats have no win with at least one missing, faulty, or unscored game.
+**Progress.** 4/18 batches reported, 1,872/6,900 scheduled arena rows, 23/89 starts with a baseline game. 19 starts have a winning baseline seat. 55 seats went 0/12, and 0 reported seats have no win with at least one missing, faulty, or unscored game.
 
 The original 13 starts are covered by experiments 01–04. The [preflight exclusions](BASELINE-EXCLUSIONS.md) give the reasons for starts outside this run.
 
@@ -13,7 +13,7 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 | [One strong-player seat against the original AI: Fall of Rome variants](results/06-one-seat-wins-rome-variants/README.md) | 7 | 588 | Reported |
 | [One strong-player seat against the original AI: Ancient, part 1](results/07-one-seat-wins-ancient-1/README.md) | 6 | 456 | Reported |
 | [One strong-player seat against the original AI: Ancient, part 2](results/08-one-seat-wins-ancient-2/README.md) | 4 | 336 | Reported |
-| [One strong-player seat against the original AI: Middle Ages, part 1](results/09-one-seat-wins-medieval-1/README.md) | 6 | 0 | Registered |
+| [One strong-player seat against the original AI: Middle Ages, part 1](results/09-one-seat-wins-medieval-1/README.md) | 6 | 492 | Reported |
 | [One strong-player seat against the original AI: Middle Ages, part 2](results/10-one-seat-wins-medieval-2/README.md) | 3 | 0 | Registered |
 | [One strong-player seat against the original AI: Renaissance to 18th century, part 1](results/11-one-seat-wins-renaissance-1/README.md) | 6 | 0 | Registered |
 | [One strong-player seat against the original AI: Renaissance to 18th century, part 2](results/12-one-seat-wins-renaissance-2/README.md) | 3 | 0 | Registered |
@@ -34,7 +34,7 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 | Age | Registered starts | Reported starts | Starts with wins | Starts with own-objective wins | Scored 0/12 seats |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Ancient | 17 | 17 | 14 | 4 | 37 |
-| Middle Ages | 9 | 0 | 0 | 0 | 0 |
+| Middle Ages | 9 | 6 | 5 | 3 | 18 |
 | Renaissance to 18th century | 9 | 0 | 0 | 0 | 0 |
 | Napoleonic | 4 | 0 | 0 | 0 | 0 |
 | Industrial | 6 | 0 | 0 | 0 | 0 |
@@ -124,9 +124,33 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **Quest for Asia**, [Oikumene](results/08-one-seat-wins-ancient-2/quest-for-asia/civ4.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **Quest for Asia**, [Persians](results/08-one-seat-wins-ancient-2/quest-for-asia/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
 - **Quest for Asia**, [Indians](results/08-one-seat-wins-ancient-2/quest-for-asia/civ7.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Daroae**, [Venetians](results/09-one-seat-wins-medieval-1/daroae/civ1.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Daroae**, [Trapezuntines](results/09-one-seat-wins-medieval-1/daroae/civ2.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Daroae**, [Epirotes](results/09-one-seat-wins-medieval-1/daroae/civ3.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Daroae**, [Latins](results/09-one-seat-wins-medieval-1/daroae/civ4.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Daroae**, [Ottomans](results/09-one-seat-wins-medieval-1/daroae/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Daroae**, [Serbs](results/09-one-seat-wins-medieval-1/daroae/civ7.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Hammer of the North**, [Germans](results/09-one-seat-wins-medieval-1/hammer-of-the-north/civ3.jsonl). 1/12, seed 6; own objectives.
+- **Hundred Years War**, [Scots](results/09-one-seat-wins-medieval-1/hundred-years-war/civ1.jsonl). 5/12, seed 2; protagonist’s opponent.
+- **Hundred Years War**, [English](results/09-one-seat-wins-medieval-1/hundred-years-war/civ2.jsonl). 2/12, seed 10; protagonist’s opponent.
+- **Hundred Years War**, [French](results/09-one-seat-wins-medieval-1/hundred-years-war/civ3.jsonl). 11/12, seed 1; own objectives.
+- **Hundred Years War**, [Burgundians](results/09-one-seat-wins-medieval-1/hundred-years-war/civ5.jsonl). 2/12, seed 3; protagonist’s opponent.
+- **Hundred Years War**, [Navarrese](results/09-one-seat-wins-medieval-1/hundred-years-war/civ6.jsonl). 1/12, seed 7; protagonist’s opponent.
+- **Hundred Years War**, [Flemish](results/09-one-seat-wins-medieval-1/hundred-years-war/civ7.jsonl). 1/12, seed 11; protagonist’s opponent.
+- **Jihad, the Rise of Islam**, [Arabs](results/09-one-seat-wins-medieval-1/jihad-the-rise-of-islam/civ1.jsonl). 2/12, seed 2; protagonist’s opponent.
+- **Jihad, the Rise of Islam**, [Persians](results/09-one-seat-wins-medieval-1/jihad-the-rise-of-islam/civ5.jsonl). 2/12, seed 2; protagonist’s opponent.
+- **Jihad, the Rise of Islam**, [Byzantines](results/09-one-seat-wins-medieval-1/jihad-the-rise-of-islam/civ6.jsonl). 11/12, seed 1; own objectives.
+- **Jihad, the Rise of Islam**, [Indians](results/09-one-seat-wins-medieval-1/jihad-the-rise-of-islam/civ7.jsonl). 1/12, seed 2; protagonist’s opponent.
+- **Mongols ToT v3.1a**, [Chin / Kara-Khitai](results/09-one-seat-wins-medieval-1/mongols-tot-v3-1a/civ2.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Mongols ToT v3.1a**, [Sung Chinese](results/09-one-seat-wins-medieval-1/mongols-tot-v3-1a/civ3.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Mongols ToT v3.1a**, [Indians](results/09-one-seat-wins-medieval-1/mongols-tot-v3-1a/civ4.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Mongols ToT v3.1a**, [Khwarizmians](results/09-one-seat-wins-medieval-1/mongols-tot-v3-1a/civ5.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Mongols ToT v3.1a**, [Muslims](results/09-one-seat-wins-medieval-1/mongols-tot-v3-1a/civ6.jsonl). 12/12, seed 1; protagonist’s opponent.
+- **Mongols ToT v3.1a**, [Christians](results/09-one-seat-wins-medieval-1/mongols-tot-v3-1a/civ7.jsonl). 12/12, seed 1; protagonist’s opponent.
 
 ## Scored 0/12
 
+- **Cross and Crescent ToT**. All its tested seats went 0/12.
 - **Hellas**. All its tested seats went 0/12.
 - **Roman Civil Wars**. All its tested seats went 0/12.
 - **The Rise of Rome**. All its tested seats went 0/12.
@@ -134,8 +158,23 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **Britain 53 AD**, [Romans](results/07-one-seat-wins-ancient-1/britain-53-ad/civ1.jsonl). 0/12; own objectives.
 - **Caesar's Gallic Wars**, [Romans](results/07-one-seat-wins-ancient-1/caesar-s-gallic-wars/civ6.jsonl). 0/12; own objectives.
 - **Celts and Iberians**, [Romans](results/07-one-seat-wins-ancient-1/celts-and-iberians/civ5.jsonl). 0/12; own objectives.
+- **Cross and Crescent ToT**, [Byzantines](results/09-one-seat-wins-medieval-1/cross-and-crescent-tot/civ1.jsonl). 0/12; own objectives.
+- **Cross and Crescent ToT**, [Almohads](results/09-one-seat-wins-medieval-1/cross-and-crescent-tot/civ2.jsonl). 0/12; own objectives.
+- **Cross and Crescent ToT**, [Germans](results/09-one-seat-wins-medieval-1/cross-and-crescent-tot/civ3.jsonl). 0/12; own objectives.
+- **Cross and Crescent ToT**, [Aijubides](results/09-one-seat-wins-medieval-1/cross-and-crescent-tot/civ4.jsonl). 0/12; own objectives.
+- **Cross and Crescent ToT**, [Franks](results/09-one-seat-wins-medieval-1/cross-and-crescent-tot/civ5.jsonl). 0/12; own objectives.
+- **Cross and Crescent ToT**, [English](results/09-one-seat-wins-medieval-1/cross-and-crescent-tot/civ6.jsonl). 0/12; own objectives.
+- **Cross and Crescent ToT**, [Independants](results/09-one-seat-wins-medieval-1/cross-and-crescent-tot/civ7.jsonl). 0/12; own objectives.
+- **Daroae**, [Byzantines](results/09-one-seat-wins-medieval-1/daroae/civ6.jsonl). 0/12; own objectives.
 - **Germanicus on the Rhine**, [Rhine Legions](results/07-one-seat-wins-ancient-1/germanicus-on-the-rhine/civ1.jsonl). 0/12; own objectives.
+- **Hammer of the North**, [Norsemen](results/09-one-seat-wins-medieval-1/hammer-of-the-north/civ1.jsonl). 0/12; own objectives.
+- **Hammer of the North**, [Danes](results/09-one-seat-wins-medieval-1/hammer-of-the-north/civ2.jsonl). 0/12; own objectives.
+- **Hammer of the North**, [Anglo-Saxons](results/09-one-seat-wins-medieval-1/hammer-of-the-north/civ4.jsonl). 0/12; own objectives.
+- **Hammer of the North**, [Franks](results/09-one-seat-wins-medieval-1/hammer-of-the-north/civ5.jsonl). 0/12; own objectives.
+- **Hammer of the North**, [Frisians](results/09-one-seat-wins-medieval-1/hammer-of-the-north/civ6.jsonl). 0/12; own objectives.
+- **Hammer of the North**, [Scots](results/09-one-seat-wins-medieval-1/hammer-of-the-north/civ7.jsonl). 0/12; own objectives.
 - **Hellas**, [Persians and Medes](results/08-one-seat-wins-ancient-2/hellas/civ3.jsonl). 0/12; own objectives.
+- **Mongols ToT v3.1a**, [Mongols](results/09-one-seat-wins-medieval-1/mongols-tot-v3-1a/civ1.jsonl). 0/12; own objectives.
 - **Quest for Asia**, [Macedonians](results/08-one-seat-wins-ancient-2/quest-for-asia/civ6.jsonl). 0/12; own objectives.
 - **Roman Civil Wars**, [Roman Senate](results/08-one-seat-wins-ancient-2/roman-civil-wars/civ1.jsonl). 0/12; own objectives.
 - **Roman Civil Wars**, [Syrian Legions](results/08-one-seat-wins-ancient-2/roman-civil-wars/civ2.jsonl). 0/12; own objectives.
@@ -168,6 +207,9 @@ The original 13 starts are covered by experiments 01–04. The [preflight exclus
 - **Hellas**, [Chalcideans](results/08-one-seat-wins-ancient-2/hellas/civ5.jsonl). 0/12; protagonist’s opponent.
 - **Hellas**, [Corinthians](results/08-one-seat-wins-ancient-2/hellas/civ6.jsonl). 0/12; protagonist’s opponent.
 - **Hellas**, [Thebans](results/08-one-seat-wins-ancient-2/hellas/civ7.jsonl). 0/12; protagonist’s opponent.
+- **Hundred Years War**, [Castillians](results/09-one-seat-wins-medieval-1/hundred-years-war/civ4.jsonl). 0/12; protagonist’s opponent.
+- **Jihad, the Rise of Islam**, [Visigoths](results/09-one-seat-wins-medieval-1/jihad-the-rise-of-islam/civ2.jsonl). 0/12; protagonist’s opponent.
+- **Jihad, the Rise of Islam**, [Franks](results/09-one-seat-wins-medieval-1/jihad-the-rise-of-islam/civ3.jsonl). 0/12; protagonist’s opponent.
 
 ## Unclassified seats from reported batches
 
