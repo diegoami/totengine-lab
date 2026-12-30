@@ -9,3 +9,7 @@ Keep the second phalanx (slot 53) at Thebes on T1 by removing only its initial t
 ## Second Prince intervention
 
 The extra phalanx improved T10 Thebes retention from 10 to 11 but left the five-city count at 1. Instead keep veteran gun 52 in Thebes until T11. Drop its own first six turns of orders, keeping the phalanx trip and all other orders. Compare on the same development seeds at T10, with the same measures. A better home defense that costs Sardis needs a separate acquisition plan.
+
+## Third Prince intervention
+
+The gun arm lost all three Sardis captures with no net improvement at Thebes. Thebes begins without City Walls. Keep the two-gun attack and the envoy purchase. Instead order and pay for walls in Thebes after the T5 orders. Record observed walls, treasury, all three home cities, Ephesus, Miletus and Sardis by T10 on the same seeds. Compare with the original Prince runs before trying to extend the horizon. Expect a cost to the revolt budget. No seed exclusions or additional deadline games.

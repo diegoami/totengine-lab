@@ -5,8 +5,8 @@ from alexander_convoy import PLAYER, SCENARIO, CIV
 from alexander_coast import schedule
 
 
-def opening(seed, dest, retain=False, gun=False):
-    p = PLAYER(SCENARIO, CIV, seed, difficulty=2 if retain or gun else 1)
+def opening(seed, dest, retain=False, gun=False, walls=False):
+    p = PLAYER(SCENARIO, CIV, seed, difficulty=2 if retain or gun or walls else 1)
     try:
         # Same initialization as Convoy.play and Coast.play, stop before T11.
         p.last, p.sailing, p.jobs = set(), {}, {}
@@ -22,9 +22,12 @@ def opening(seed, dest, retain=False, gun=False):
         p.began = dict(substitutions=0, missing=0, refused=0)
         while not p.over and p.state["turn"] < 11:
             p.turn()
+            if walls and p.state["turn"] == 5 and p.city_at((2, 14)):
+                p.act("build", city=24, improvement=8)
+                p.act("buy", city=24)
             if not p.over:
                 p.end_turn()
-        arm = "gun" if gun else "retain" if retain else "warlord"
+        arm = "walls" if walls else "gun" if gun else "retain" if retain else "warlord"
         (dest / f"{arm}-{seed}.orders").write_text(json.dumps(p.recorded()))
     finally:
         p.close()
@@ -37,3 +40,4 @@ if __name__ == "__main__":
         opening(seed, dest)
         opening(seed, dest, True)
         opening(seed, dest, gun=True)
+        opening(seed, dest, walls=True)
