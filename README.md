@@ -44,6 +44,23 @@ For a scenario, a seat and the engine commit named there:
 
 [Ancient Empires 3500 BC, Assyria](results/ae3500-assyria/README.md) — 0/24 for the siege program, idle and the original AI on the same fresh seeds.
 
+## Local scenario coverage and difficulty, 2026-12-30
+
+On engine `58f1fdaa`, **186 of 187 starts opened**, and both bots completed a round on 173 after a longer check of Warring States. Escape from Sol v1.2 was the sole load failure. The original AI declined 13 multi-map starts that `builtin-1` could play. Sobieski, Colonialism and Struggle for Empire all opened and advanced with both bots.
+
+A ten-scenario difficulty pilot used seeds 31001–31003 and `original-units-1` in the tested seat. The opponents were either all `original-units-1` or all `builtin-1`. The table gives the best scored result across those two line-ups. The experiments above use the lab's `builtin-2` baseline against the original AI.
+
+| Scenario and side | Best score | Points needed to win |
+| --- | ---: | ---: |
+| Caesar’s Gallic Wars, Romans | 4 | 50 |
+| Sobieski, Poles and Lithuanians | 7 | 12 |
+| Hannibal, Carthaginians | 33 | 40 |
+| Struggle for Empire, French | 33 | 42 |
+| Roman Civil Wars, Roman Senate | 21 | 24 |
+| World War One v2.0, German Empire | 78 | 80 |
+
+West Rome won 0/3 against the original AI and 3/3 against `builtin-1`. Constantine won 3/3 in each line-up. Germany won 1/3 against `builtin-1` in The First World War v2.0. Caesar’s all-original games timed out. Napoléon I yielded no usable verdict because of timeouts and gaps in the original AI port. The pilot measures these AI line-ups. The walkthroughs archive holds the complete coverage and run records.
+
 ## What was tested in `docs/lab`
 
 The old reports (`builtin-2`, characters, scenario bench, Fall of Rome pilot, scenarios by age) and their raw data are on the archived branch under `docs-lab/`:
