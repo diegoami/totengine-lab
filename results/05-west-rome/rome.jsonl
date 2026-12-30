@@ -1,0 +1,6 @@
+{"seed": 20001, "cities": 29, "verdict": "Decisive Victory", "won": true, "own": 42, "deciding": 42, "total": 96, "turn": 111, "reason": "deadline", "board": "ba49a48433a5ab76", "seconds": 1062.5}
+{"seed": 20002, "cities": 31, "verdict": "Marginal Victory", "won": true, "own": 37, "deciding": 37, "total": 97, "turn": 111, "reason": "deadline", "board": "7552ff95fb3dbb91", "seconds": 2190.8}
+{"seed": 20003, "cities": 39, "verdict": "Marginal Victory", "won": true, "own": 38, "deciding": 38, "total": 96, "turn": 111, "reason": "deadline", "board": "423d559c2ec34753", "seconds": 2021.1}
+{"seed": 20004, "cities": 50, "verdict": "Decisive Victory", "won": true, "own": 48, "deciding": 48, "total": 96, "turn": 111, "reason": "deadline", "board": "03a7b83c023bec1b", "seconds": 2578.6}
+{"seed": 20005, "cities": 35, "verdict": "Marginal Victory", "won": true, "own": 40, "deciding": 40, "total": 95, "turn": 111, "reason": "deadline", "board": "3d7c25d84836739f", "seconds": 1781.7}
+{"seed": 20006, "cities": 32, "verdict": "Stalemate", "won": false, "own": 36, "deciding": 36, "total": 96, "turn": 111, "reason": "deadline", "board": "6712b1f6951d487f", "seconds": 970.8}
