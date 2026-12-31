@@ -22,3 +22,12 @@ opening data fixed from the first order to the deadline. The pass condition
 is the same engine victory and 21/30 threshold. If a candidate fails, keep
 that result and make a policy change before another transfer on the next
 unused seed. A single pass verifies the launcher's reproduction seed.
+
+On the next revision, run one fixed batch on unused seeds **32108–32111**.
+The same program plays all four games. Source SHA-256
+`bdcfab80dae924f399c571daa5eb9b1159ce0e84d7dfe284fdfe3bfbdfc2f67d`.
+Opening data SHA-256
+`da1a17883779bdc878fba1af19120eb25544baaef3a7cd89fa2a29394f4e37cd`.
+Keep all outcomes, including errors. If there is a pass, use the lowest
+winning seed for the desktop reproduction. This small transfer batch has
+no control arms.
