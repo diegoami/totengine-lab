@@ -31,3 +31,14 @@ Opening data SHA-256
 Keep all outcomes, including errors. If there is a pass, use the lowest
 winning seed for the desktop reproduction. This small transfer batch has
 no control arms.
+
+Seed 32112 tested a revised siege scout, which advances to reveal defenders
+before the artillery fires. That candidate closed at 17/30. For the next
+transfer, test seeds **32113–32115** with a single frozen player that keeps
+the siege train together and prioritizes reinforcements when Gaza falls
+late. The prediction is that a late Gaza capture can still lead to an
+assault on Memphis. Apply the same pass condition and keep all results.
+Source SHA-256
+`6bdeafe0a23e7f36863322c4cc983c2c705323f8dc78d4723d9a42c2ddd2aa98`.
+The opening data digest is unchanged. Use the lowest qualifying seed for
+the launcher.
