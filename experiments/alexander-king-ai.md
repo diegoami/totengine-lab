@@ -13,3 +13,12 @@ city milestones with the hand route. This is a one-game transfer check for a
 specific player, with no control arms or judged win-rate claim. If a revised
 player is tested, retire the first seed and use 32102, 32103, and so on in
 order. Keep all completed transfer results.
+
+## Winning-version follow-up
+
+The hand seed and seeds 32001 and 32101–32104 are available for development
+comparisons. The next transfer seed is **32105**. Keep the chosen source and
+opening data fixed from the first order to the deadline. The pass condition
+is the same engine victory and 21/30 threshold. If a candidate fails, keep
+that result and make a policy change before another transfer on the next
+unused seed. A single pass verifies the launcher's reproduction seed.
