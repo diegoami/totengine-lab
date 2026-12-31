@@ -1,0 +1,322 @@
+[
+  {
+    "player": "v5",
+    "seed": 32101,
+    "difficulty": 3,
+    "barbarian_level": 2,
+    "cities": 8,
+    "parts": {
+      "cities": [
+        [
+          1,
+          7,
+          [
+            "Athens",
+            "Pella",
+            "Thebes"
+          ],
+          []
+        ],
+        [
+          5,
+          8,
+          [
+            "Sardis"
+          ],
+          []
+        ],
+        [
+          8,
+          9,
+          [
+            "Ephesus"
+          ],
+          []
+        ],
+        [
+          22,
+          10,
+          [
+            "Miletus"
+          ],
+          []
+        ],
+        [
+          65,
+          13,
+          [
+            "Halicarnassus"
+          ],
+          []
+        ],
+        [
+          107,
+          16,
+          [
+            "Tyre"
+          ],
+          []
+        ]
+      ]
+    },
+    "verdict": "Marginal Defeat",
+    "won": false,
+    "own": 16,
+    "deciding": 16,
+    "total": 30,
+    "turn": 150,
+    "reason": "deadline",
+    "board": "d649d5ba3f663003",
+    "seconds": 36.3
+  },
+  {
+    "player": "v6",
+    "seed": 32102,
+    "difficulty": 3,
+    "barbarian_level": 2,
+    "cities": 3,
+    "parts": {
+      "cities": [
+        [
+          1,
+          7,
+          [
+            "Athens",
+            "Pella",
+            "Thebes"
+          ],
+          []
+        ],
+        [
+          8,
+          8,
+          [
+            "Ephesus"
+          ],
+          []
+        ],
+        [
+          68,
+          7,
+          [],
+          [
+            "Ephesus"
+          ]
+        ]
+      ]
+    },
+    "verdict": "Decisive Defeat",
+    "won": false,
+    "own": 7,
+    "deciding": 7,
+    "total": 30,
+    "turn": 150,
+    "reason": "deadline",
+    "board": "360e652090823d44",
+    "seconds": 18.9
+  },
+  {
+    "player": "v7",
+    "seed": 32103,
+    "difficulty": 3,
+    "barbarian_level": 2,
+    "cities": 8,
+    "parts": {
+      "cities": [
+        [
+          1,
+          7,
+          [
+            "Athens",
+            "Pella",
+            "Thebes"
+          ],
+          []
+        ],
+        [
+          5,
+          8,
+          [
+            "Sardis"
+          ],
+          []
+        ],
+        [
+          8,
+          9,
+          [
+            "Ephesus"
+          ],
+          []
+        ],
+        [
+          16,
+          10,
+          [
+            "Miletus"
+          ],
+          []
+        ],
+        [
+          40,
+          13,
+          [
+            "Halicarnassus"
+          ],
+          []
+        ],
+        [
+          53,
+          16,
+          [
+            "Tyre"
+          ],
+          []
+        ],
+        [
+          63,
+          17,
+          [
+            "Gaza"
+          ],
+          []
+        ],
+        [
+          102,
+          17,
+          [
+            "Pelusium"
+          ],
+          []
+        ],
+        [
+          108,
+          17,
+          [],
+          [
+            "Pelusium"
+          ]
+        ],
+        [
+          123,
+          16,
+          [],
+          [
+            "Gaza"
+          ]
+        ]
+      ]
+    },
+    "verdict": "Marginal Defeat",
+    "won": false,
+    "own": 16,
+    "deciding": 16,
+    "total": 30,
+    "turn": 150,
+    "reason": "deadline",
+    "board": "b759d9bf8880d553",
+    "seconds": 46.8
+  },
+  {
+    "player": "v8",
+    "seed": 32104,
+    "difficulty": 3,
+    "barbarian_level": 2,
+    "cities": 8,
+    "parts": {
+      "cities": [
+        [
+          1,
+          7,
+          [
+            "Athens",
+            "Pella",
+            "Thebes"
+          ],
+          []
+        ],
+        [
+          5,
+          8,
+          [
+            "Sardis"
+          ],
+          []
+        ],
+        [
+          8,
+          9,
+          [
+            "Ephesus"
+          ],
+          []
+        ],
+        [
+          19,
+          10,
+          [
+            "Miletus"
+          ],
+          []
+        ],
+        [
+          61,
+          13,
+          [
+            "Halicarnassus"
+          ],
+          []
+        ],
+        [
+          87,
+          16,
+          [
+            "Tyre"
+          ],
+          []
+        ],
+        [
+          129,
+          17,
+          [
+            "Ancyra"
+          ],
+          []
+        ],
+        [
+          130,
+          14,
+          [],
+          [
+            "Tyre"
+          ]
+        ],
+        [
+          132,
+          13,
+          [],
+          [
+            "Ancyra"
+          ]
+        ],
+        [
+          142,
+          16,
+          [
+            "Tyre"
+          ],
+          []
+        ]
+      ]
+    },
+    "verdict": "Marginal Defeat",
+    "won": false,
+    "own": 16,
+    "deciding": 16,
+    "total": 30,
+    "turn": 150,
+    "reason": "deadline",
+    "board": "0250cf2666f14644",
+    "seconds": 31.1
+  }
+]
