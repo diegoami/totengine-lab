@@ -13,3 +13,7 @@ The extra phalanx improved T10 Thebes retention from 10 to 11 but left the five-
 ## Third Prince intervention
 
 The gun arm lost all three Sardis captures with no net improvement at Thebes. Thebes begins without City Walls. Keep the two-gun attack and the envoy purchase. Instead order and pay for walls in Thebes after the T5 orders. Record observed walls, treasury, all three home cities, Ephesus, Miletus and Sardis by T10 on the same seeds. Compare with the original Prince runs before trying to extend the horizon. Expect a cost to the revolt budget. No seed exclusions or additional deadline games.
+
+## Prospective opening check on unused seeds 31601–31624
+
+Testing the T5 walls action alone against 02e64d96 on Prince, Restless Tribes, stock seat ebcf3c06 and original-units-1 rivals. Run both arms to the start of T30 on each seed. The primary outcome is simultaneous retention of Pella, Athens, Thebes, Miletus and Ephesus at T30. Count missing, failed or eliminated runs as failures. Also report T10 and T30 Thebes, T30 Sardis, Halicarnassus and treasury. Compare matched wins and losses with a two-sided exact sign test on discordant pairs. Require positive change and p < .01 to call the primary comparison persuasive. Any other signal is exploratory. This is a short test, not a judgment of a program or full scenario. Retire these seeds from subsequent fresh tests.
