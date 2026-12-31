@@ -17,7 +17,8 @@ def sample(p):
 
 def play(job):
     seed, walls = job
-    arm = "walls" if walls else "baseline"
+    delay = walls == "delay"
+    arm = "delay" if delay else "walls" if walls else "baseline"
     out = dict(seed=seed, arm=arm, held=False)
     p = None
     try:
@@ -27,14 +28,17 @@ def play(job):
         p.began = dict(substitutions=0, missing=0, refused=0)
         while not p.over:
             t = p.state["turn"]
-            if t in (6, 10, 30):
+            if t in (6, 7, 10, 30):
                 out[str(t)] = sample(p)
             if t >= 30:
                 break
             p.turn()
             if walls and t == 5 and p.city_at((2, 14)):
                 p.act("build", city=24, improvement=8)
-                p.act("buy", city=24)
+            if walls and t == (6 if delay else 5) and p.city_at((2, 14)):
+                before = p.state["civ"]["gold"]
+                purchase = p.act("buy", city=24)
+                out["paid"] = before - p.state["civ"]["gold"] if purchase.get("ok") else None
             if not p.over:
                 p.end_turn()
         Path(f"hold/{arm}-{seed}.orders").write_text(json.dumps(p.recorded()))
