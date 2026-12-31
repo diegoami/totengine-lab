@@ -25,4 +25,6 @@ and replayed to the same 16/30 result. The terminal board is
 `b759d9bf8880d553`. The client shows the last played turn (149) in the map
 header when the scenario scores at the turn-150 deadline.
 
+[Later trials, development victory, and desktop script](follow-up/README.md)
+
 [Registration](../../experiments/alexander-king-ai.md) · [Results](runs.json) · [Orders](games/) · [Player and desktop launcher](https://github.com/diegoami/totengine-walkthroughs/tree/ac3f440/campaigns/alexander-prince/king-ai)

@@ -1,0 +1,101 @@
+{
+  "seed": 32103,
+  "difficulty": 3,
+  "barbarian_level": 2,
+  "cities": 12,
+  "parts": {
+    "cities": [
+      [
+        1,
+        7,
+        [
+          "Athens",
+          "Pella",
+          "Thebes"
+        ],
+        []
+      ],
+      [
+        5,
+        8,
+        [
+          "Sardis"
+        ],
+        []
+      ],
+      [
+        8,
+        9,
+        [
+          "Ephesus"
+        ],
+        []
+      ],
+      [
+        16,
+        10,
+        [
+          "Miletus"
+        ],
+        []
+      ],
+      [
+        40,
+        13,
+        [
+          "Halicarnassus"
+        ],
+        []
+      ],
+      [
+        53,
+        16,
+        [
+          "Tyre"
+        ],
+        []
+      ],
+      [
+        63,
+        17,
+        [
+          "Gaza"
+        ],
+        []
+      ],
+      [
+        81,
+        17,
+        [
+          "Pelusium"
+        ],
+        []
+      ],
+      [
+        97,
+        18,
+        [
+          "Ancyra"
+        ],
+        []
+      ],
+      [
+        101,
+        21,
+        [
+          "Memphis"
+        ],
+        []
+      ]
+    ]
+  },
+  "verdict": "Marginal Victory",
+  "won": true,
+  "own": 21,
+  "deciding": 21,
+  "total": 30,
+  "turn": 150,
+  "reason": "deadline",
+  "board": "b17528e9cf007f91",
+  "seconds": 32.1
+}
