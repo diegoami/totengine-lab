@@ -75,3 +75,13 @@ All 70 scored script boards matched on replay. The nine eliminations without a b
 ## Financing diagnostic on the same development pairs
 
 Keep the T5 payment and try to replace the 320 spent by selling four markets, in Thebes, Ephesus, Pella and Miletus. Sell each at most once on T6–10, conditional on ownership. Preserve the Athenian market. Compare the five-city measure, Halicarnassus, Sardis and T30 treasury against the same three arms. Examine lost income before taking the policy beyond the opening. This is the last exploratory arm, with no deadline games.
+
+[Financing results](finance.json) · [Decision before play](https://github.com/diegoami/totengine-lab/commit/52b83d9)
+
+All 24 runs spent 320 and raised 320 from the four markets. At T30, 23 held Thebes, 23 Pella, 24 Athens, 20 Miletus and 16 Ephesus. Sixteen held all five. Halicarnassus recovered to 14, Sardis fell to two and median gold was 386.5. Losing markets can reduce future trade income and happiness. A T30 treasury comparison alone cannot isolate that cost. Use [delay.py](delay.py) and [finance.py](finance.py) with the same environment as hold.py to reproduce these follow-ups.
+
+## Decision for the next session
+
+Keep both veteran guns in the Sardis force. Treat the financed wall as a candidate. The earlier intervention with immediate payment had considerable opportunity cost. On previously unused pairs compare the candidate against the unchanged policy to T60. Register all criteria first. Include net tax after upkeep over T10–60, disorder turns, points still held, and healthy guns and loaded ships that actually reach the Tyre coast. Fix a minimum acceptable cash reserve based on observed revolt prices and what one emergency defender costs. Report any seed that loses a home city. A position with a large treasury but no operational fleet fails the transport test.
+
+Separately, inspect the T3 landing at 12,16, counts of surviving attackers on T4 and T5, and an affordable diplomatic alternative before committing the next assault. A single opening does not prove a landing is safe. Resume deadline trials only after the economy, holding force and transport all work in the same openings. Keep the four levels of evidence separate — hand observations, exploratory comparisons, predefined opening checks and a later independent deadline judgment.

@@ -1,0 +1,1332 @@
+[
+ {
+  "seed": 31601,
+  "arm": "finance",
+  "held": false,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 442,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 434,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 68,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Halicarnassus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 305,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31602,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 439,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 429,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 57,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 588,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31603,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 381,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 366,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 372,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 584,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31604,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 439,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 427,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 57,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 385,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31605,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 439,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 427,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 53,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 409,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31606,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Sardis",
+    "Thebes"
+   ],
+   "gold": 500,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 658,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 397,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 584,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31607,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Sardis",
+    "Thebes"
+   ],
+   "gold": 497,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Sardis",
+    "Thebes"
+   ],
+   "gold": 703,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Sardis",
+    "Thebes"
+   ],
+   "gold": 200,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Sardis",
+    "Thebes"
+   ],
+   "gold": 585,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31608,
+  "arm": "finance",
+  "held": false,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 442,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 432,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 69,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 567,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31609,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 442,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 432,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 63,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 597,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31610,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 395,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 381,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 392,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 310,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31611,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 439,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 429,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 58,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 388,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31612,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 381,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 633,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 373,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 346,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31613,
+  "arm": "finance",
+  "held": false,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 442,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 696,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 75,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 570,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31614,
+  "arm": "finance",
+  "held": false,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 442,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 696,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 437,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 323,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31615,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Sardis",
+    "Thebes"
+   ],
+   "gold": 496,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Sardis",
+    "Thebes"
+   ],
+   "gold": 656,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Sardis",
+    "Thebes"
+   ],
+   "gold": 98,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Sardis",
+    "Thebes"
+   ],
+   "gold": 407,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31616,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 381,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 366,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 377,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 334,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31617,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 439,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 691,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 423,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 272,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31618,
+  "arm": "finance",
+  "held": false,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Sardis",
+    "Thebes"
+   ],
+   "gold": 497,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Sardis",
+    "Thebes"
+   ],
+   "gold": 658,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Sardis",
+    "Thebes"
+   ],
+   "gold": 103,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 260,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31619,
+  "arm": "finance",
+  "held": false,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 439,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 691,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 418,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Miletus",
+    "Thebes"
+   ],
+   "gold": 221,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31620,
+  "arm": "finance",
+  "held": false,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 442,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 434,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 68,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 527,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31621,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 442,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 696,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 434,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 366,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31622,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 381,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 366,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 377,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 339,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31623,
+  "arm": "finance",
+  "held": true,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 442,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 432,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 66,
+   "walls": true
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Halicarnassus",
+    "Miletus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 568,
+   "walls": true
+  }
+ },
+ {
+  "seed": 31624,
+  "arm": "finance",
+  "held": false,
+  "paid": 320,
+  "6": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 439,
+   "walls": true
+  },
+  "sales": {
+   "Thebes": 80,
+   "Ephesus": 80,
+   "Pella": 80,
+   "Miletus": 80
+  },
+  "7": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Pella",
+    "Thebes"
+   ],
+   "gold": 691,
+   "walls": true
+  },
+  "10": {
+   "cities": [
+    "Athens",
+    "Ephesus",
+    "Miletus",
+    "Pella"
+   ],
+   "gold": 374,
+   "walls": false
+  },
+  "30": {
+   "cities": [
+    "Athens",
+    "Pella"
+   ],
+   "gold": 253,
+   "walls": false
+  }
+ }
+]
