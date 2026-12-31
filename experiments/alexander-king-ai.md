@@ -42,3 +42,14 @@ Source SHA-256
 `6bdeafe0a23e7f36863322c4cc983c2c705323f8dc78d4723d9a42c2ddd2aa98`.
 The opening data digest is unchanged. Use the lowest qualifying seed for
 the launcher.
+
+The fresh batch at 32113–32115 had no wins. Retesting two of those seeds
+isolated a further loss on the coastal approach. Loaded ships reached
+the northern landing late and were sunk before unloading. The next
+frozen player preserves the existing early campaign and switches to
+same-turn unloading or the documented southern road landing if Tyre
+is still contested from T60. Test on unused seeds **32116–32118**, retain
+all outcomes, and use the lowest seed that meets the same pass condition.
+Source SHA-256
+`4731eaa2dc123c6c8026ea3714df5cd67aaf5ca03d3cff57dd5f3c76e4973dac`.
+The opening data digest is unchanged.
