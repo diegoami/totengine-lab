@@ -45,3 +45,33 @@ For the short comparisons use an empty working directory, set PYTHONPATH to the 
 ## Exploratory timing follow-up on the now used 31601–31624
 
 The T5 purchase cost 320 gold in median T6 treasury relative to the baseline. This protected Thebes but delayed Halicarnassus. Start City Walls at the same time but defer payment for one production cycle until after T6 orders. Check actual spending, completed walls, T30 Thebes, Miletus, Ephesus, Halicarnassus, Sardis and the original five-city measure. This follow-up reuses the 24 pairs and cannot replace their result. Stop at T30.
+
+## What the tests show
+
+In the [16-seed comparison](comparison.json), the original Prince opening held Thebes in 10 games by T10. Keeping one extra phalanx raised that to 11. Keeping a veteran gun instead yielded 10 and eliminated all three Sardis captures. Ordering walls and paying on T5 held Thebes in all 16. The wall policy still held Sardis in only three games. The comparable Warlord opening held Thebes in 16 and Sardis in four. Pella, Athens, Ephesus and Miletus were held at T10 across these arms.
+
+[Registration](https://github.com/diegoami/totengine-lab/commit/aecefde) · [24-pair results](hold.json) · [Stock orders](hold/) · [Protocol](hold.py)
+
+| Measure | Baseline | Pay T5 |
+|---|---:|---:|
+| Walls present at Thebes T6 | 0 | 24 |
+| Median gold T6 | 760.5 | 440.5 |
+| Thebes T10 | 14 | 23 |
+| Thebes T30 | 13 | 23 |
+| Athens and Pella T30 | 24 | 24 |
+| Ephesus T30 | 15 | 14 |
+| Miletus T30 | 21 | 19 |
+| **All five T30** | **8** | **13** |
+| Sardis T30 | 3 | 3 |
+| Halicarnassus T30 | 16 | 6 |
+| Median gold T30 | 481.5 | 340.5 |
+
+Nine pairs improved and four worsened on the primary outcome. The two-sided sign test gave p = 0.26685, above the prespecified 0.01 cutoff. Thebes alone improved substantially, but the original comparison did not establish a reliable improvement across the five cities. Halicarnassus is worth three points, Thebes one. A defense that loses the revolt budget can be expensive in victory points. This test ends at T30 and says nothing direct about deadline success.
+
+All 70 scored script boards matched on replay. The nine eliminations without a board hash returned GameOver at their recorded turns. The four Warlord hand boards matched too. The six [Ancient Empires openings](https://github.com/diegoami/totengine/tree/b442cd40/docs/play/ae-openings) matched T40 gold, city and unit counts.
+
+[Waiting until T6](delay.json) reduced payment to 146 in all 24 cases. All showed walls at T7, but only 18 held Thebes by T30. The original five-city count dropped back to eight. Only five held Halicarnassus. Timing alone did not recover the advantage.
+
+## Financing diagnostic on the same development pairs
+
+Keep the T5 payment and try to replace the 320 spent by selling four markets, in Thebes, Ephesus, Pella and Miletus. Sell each at most once on T6–10, conditional on ownership. Preserve the Athenian market. Compare the five-city measure, Halicarnassus, Sardis and T30 treasury against the same three arms. Examine lost income before taking the policy beyond the opening. This is the last exploratory arm, with no deadline games.

@@ -18,7 +18,8 @@ def sample(p):
 def play(job):
     seed, walls = job
     delay = walls == "delay"
-    arm = "delay" if delay else "walls" if walls else "baseline"
+    finance = walls == "finance"
+    arm = "finance" if finance else "delay" if delay else "walls" if walls else "baseline"
     out = dict(seed=seed, arm=arm, held=False)
     p = None
     try:
@@ -26,6 +27,7 @@ def play(job):
         p.last, p.sailing, p.jobs = set(), {}, {}
         p.plan_turns, p.cast = schedule(), {}
         p.began = dict(substitutions=0, missing=0, refused=0)
+        sales = {}
         while not p.over:
             t = p.state["turn"]
             if t in (6, 7, 10, 30):
@@ -39,6 +41,14 @@ def play(job):
                 before = p.state["civ"]["gold"]
                 purchase = p.act("buy", city=24)
                 out["paid"] = before - p.state["civ"]["gold"] if purchase.get("ok") else None
+            if finance and 6 <= t <= 10:
+                for pos in [(2, 14), (12, 20), (2, 4), (13, 23)]:
+                    c = p.city_at(pos)
+                    if c and c["name"] not in sales and any(i["id"] == 5 for i in c["improvements"]):
+                        old_gold = p.state["civ"]["gold"]
+                        if p.act("sell", city=c["index"], improvement=5).get("ok"):
+                            sales[c["name"]] = p.state["civ"]["gold"] - old_gold
+                out["sales"] = sales
             if not p.over:
                 p.end_turn()
         Path(f"hold/{arm}-{seed}.orders").write_text(json.dumps(p.recorded()))
