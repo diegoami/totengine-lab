@@ -1,0 +1,15 @@
+# Alexander King route transfer
+
+Use the stock seat at ebcf3c06 and the same scenario installation as the
+Macedonian King hand win on seed 31801. Native Deity (5) and Restless Tribes
+(2). Override to King (3), keep Restless Tribes (2), and use
+original-units-1 in all six rival seats. Every game starts from turn one.
+
+Use seed 32001 for development and debugging. After development, freeze the
+player before the first full run on unused seed 32101. The primary outcome is
+an engine victory at the turn-150 deadline with at least 21/30 objectives.
+Record settings, result, score, board hash, and the player's orders. Compare
+city milestones with the hand route. This is a one-game transfer check for a
+specific player, with no control arms or judged win-rate claim. If a revised
+player is tested, retire the first seed and use 32102, 32103, and so on in
+order. Keep all completed transfer results.
