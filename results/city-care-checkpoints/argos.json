@@ -1,0 +1,415 @@
+{
+  "commit": "7a85c9db",
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "policy": "original-units-1",
+  "scenario": "Scenario/AE3500 5Y Greeks Prince Roving/AE-3500B.SCN",
+  "civ": 6,
+  "seed": 32106,
+  "until": 401,
+  "settings": {
+    "defend": [
+      [
+        9,
+        29
+      ]
+    ],
+    "guards": 3,
+    "money": 20,
+    "food_rows": null,
+    "slow_growth": false,
+    "growth_cities": null
+  },
+  "control": {
+    "fixes": [],
+    "start_digest": "0e74d62e07577bf4ebffd59b6aed16d47652332630dc005737ac5a96286dbf77",
+    "daily": [
+      {
+        "turn": 394,
+        "cities": 12,
+        "units": 75,
+        "gold": 133,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 2,
+            "walls": false,
+            "infantry": 0
+          }
+        }
+      },
+      {
+        "turn": 395,
+        "cities": 12,
+        "units": 76,
+        "gold": 144,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 2,
+            "walls": false,
+            "infantry": 0
+          }
+        },
+        "units_gone": 1,
+        "cities_lost": []
+      },
+      {
+        "turn": 396,
+        "cities": 12,
+        "units": 76,
+        "gold": 155,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 2,
+            "walls": false,
+            "infantry": 0
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 397,
+        "cities": 12,
+        "units": 76,
+        "gold": 166,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 2,
+            "walls": false,
+            "infantry": 0
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 398,
+        "cities": 12,
+        "units": 76,
+        "gold": 177,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 2,
+            "walls": false,
+            "infantry": 0
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 399,
+        "cities": 12,
+        "units": 77,
+        "gold": 189,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 2,
+            "walls": false,
+            "infantry": 0
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 400,
+        "cities": 11,
+        "units": 73,
+        "gold": 199,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": null
+        },
+        "units_gone": 5,
+        "cities_lost": [
+          [
+            9,
+            29
+          ]
+        ]
+      },
+      {
+        "turn": 401,
+        "cities": 11,
+        "units": 73,
+        "gold": 209,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": null
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      }
+    ],
+    "orders": {
+      "end_turn": 7
+    },
+    "terminal": null
+  },
+  "treatment": {
+    "fixes": [
+      "garrisons"
+    ],
+    "start_digest": "0e74d62e07577bf4ebffd59b6aed16d47652332630dc005737ac5a96286dbf77",
+    "daily": [
+      {
+        "turn": 394,
+        "cities": 12,
+        "units": 75,
+        "gold": 133,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 2,
+            "walls": false,
+            "infantry": 0
+          }
+        }
+      },
+      {
+        "turn": 395,
+        "cities": 12,
+        "units": 77,
+        "gold": 144,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 1,
+            "walls": false,
+            "infantry": 1
+          }
+        },
+        "units_gone": 1,
+        "cities_lost": []
+      },
+      {
+        "turn": 396,
+        "cities": 12,
+        "units": 78,
+        "gold": 35,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 0,
+            "walls": false,
+            "infantry": 2
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 397,
+        "cities": 12,
+        "units": 79,
+        "gold": 42,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 0,
+            "walls": false,
+            "infantry": 2
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 398,
+        "cities": 12,
+        "units": 79,
+        "gold": 53,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 0,
+            "walls": false,
+            "infantry": 2
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 399,
+        "cities": 12,
+        "units": 80,
+        "gold": 65,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 0,
+            "walls": false,
+            "infantry": 2
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 400,
+        "cities": 12,
+        "units": 81,
+        "gold": 77,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 0,
+            "walls": false,
+            "infantry": 2
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 401,
+        "cities": 12,
+        "units": 81,
+        "gold": 89,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "9,29": {
+            "name": "Argos",
+            "size": 1,
+            "food": 0,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 0,
+            "walls": false,
+            "infantry": 2
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      }
+    ],
+    "orders": {
+      "build": 2,
+      "end_turn": 7,
+      "fortify": 3,
+      "buy": 2
+    },
+    "terminal": null
+  }
+}

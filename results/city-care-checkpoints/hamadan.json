@@ -1,0 +1,668 @@
+{
+  "commit": "7a85c9db",
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "policy": "original-units-1",
+  "scenario": "Scenario/AE3500 5Y Persians Prince Roving/AE-3500B.SCN",
+  "civ": 5,
+  "seed": 32105,
+  "until": 397,
+  "settings": {
+    "defend": [
+      [
+        146,
+        38
+      ]
+    ],
+    "guards": 8,
+    "money": 50,
+    "food_rows": null,
+    "slow_growth": false,
+    "growth_cities": null
+  },
+  "control": {
+    "fixes": [],
+    "start_digest": "f2f966571a4e0842f9facc32d4ad0cf20ae92adfd69e706a47d2f1f0c9477ee7",
+    "daily": [
+      {
+        "turn": 385,
+        "cities": 13,
+        "units": 74,
+        "gold": 31,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 4
+          }
+        }
+      },
+      {
+        "turn": 386,
+        "cities": 13,
+        "units": 74,
+        "gold": 28,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 4
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 387,
+        "cities": 13,
+        "units": 74,
+        "gold": 25,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 4
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 388,
+        "cities": 13,
+        "units": 74,
+        "gold": 22,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 4
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 389,
+        "cities": 13,
+        "units": 74,
+        "gold": 19,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 4
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 390,
+        "cities": 13,
+        "units": 74,
+        "gold": 16,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 4
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 391,
+        "cities": 13,
+        "units": 74,
+        "gold": 13,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 4
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 392,
+        "cities": 13,
+        "units": 73,
+        "gold": 10,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 3
+          }
+        },
+        "units_gone": 1,
+        "cities_lost": []
+      },
+      {
+        "turn": 393,
+        "cities": 13,
+        "units": 72,
+        "gold": 7,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 3,
+            "walls": true,
+            "infantry": 2
+          }
+        },
+        "units_gone": 1,
+        "cities_lost": []
+      },
+      {
+        "turn": 394,
+        "cities": 13,
+        "units": 72,
+        "gold": 4,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 3,
+            "walls": true,
+            "infantry": 2
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 395,
+        "cities": 13,
+        "units": 72,
+        "gold": 82,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 3,
+            "walls": true,
+            "infantry": 2
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 396,
+        "cities": 13,
+        "units": 72,
+        "gold": 80,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 3,
+            "walls": true,
+            "infantry": 2
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 397,
+        "cities": 13,
+        "units": 72,
+        "gold": 78,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 3,
+            "walls": true,
+            "infantry": 2
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      }
+    ],
+    "orders": {
+      "end_turn": 12
+    },
+    "terminal": null
+  },
+  "treatment": {
+    "fixes": [
+      "garrisons"
+    ],
+    "start_digest": "f2f966571a4e0842f9facc32d4ad0cf20ae92adfd69e706a47d2f1f0c9477ee7",
+    "daily": [
+      {
+        "turn": 385,
+        "cities": 13,
+        "units": 74,
+        "gold": 31,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 4
+          }
+        }
+      },
+      {
+        "turn": 386,
+        "cities": 13,
+        "units": 74,
+        "gold": 28,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 8
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 387,
+        "cities": 13,
+        "units": 74,
+        "gold": 25,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 8
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 388,
+        "cities": 13,
+        "units": 74,
+        "gold": 22,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 8
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 389,
+        "cities": 13,
+        "units": 74,
+        "gold": 19,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 8
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 390,
+        "cities": 13,
+        "units": 74,
+        "gold": 16,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 8
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 391,
+        "cities": 13,
+        "units": 74,
+        "gold": 13,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 1,
+            "walls": true,
+            "infantry": 8
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 392,
+        "cities": 13,
+        "units": 74,
+        "gold": 10,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 7
+          }
+        },
+        "units_gone": 1,
+        "cities_lost": []
+      },
+      {
+        "turn": 393,
+        "cities": 13,
+        "units": 74,
+        "gold": 7,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 7
+          }
+        },
+        "units_gone": 1,
+        "cities_lost": []
+      },
+      {
+        "turn": 394,
+        "cities": 13,
+        "units": 74,
+        "gold": 4,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 7
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 395,
+        "cities": 13,
+        "units": 74,
+        "gold": 82,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 8
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 396,
+        "cities": 13,
+        "units": 74,
+        "gold": 80,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 8
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 397,
+        "cities": 13,
+        "units": 74,
+        "gold": 78,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "146,38": {
+            "name": "Hamadan",
+            "size": 2,
+            "food": 0,
+            "food_box": 0,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 8
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      }
+    ],
+    "orders": {
+      "move": 22,
+      "fortify": 16,
+      "end_turn": 12,
+      "build": 3
+    },
+    "terminal": null
+  }
+}

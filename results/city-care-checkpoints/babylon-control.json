@@ -1,0 +1,13 @@
+{
+  "verdict": "Stalemate",
+  "won": false,
+  "own": 4,
+  "turn": 352,
+  "board": "3f2c0f3f37ae01ac",
+  "arm": "control",
+  "fixes": [],
+  "commit": "7a85c9db",
+  "scenario": "Scenario/AE3500 Babylon Prince Roving/AE-3500B.SCN",
+  "seed": 782403,
+  "home_city_orders": 0
+}

@@ -1,0 +1,282 @@
+{
+  "commit": "7a85c9db",
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "policy": "original-units-1",
+  "scenario": "Scenario/AE3500 5Y Babylon Prince Roving/AE-3500B.SCN",
+  "civ": 2,
+  "seed": 20030,
+  "until": 280,
+  "settings": {
+    "defend": [],
+    "guards": 3,
+    "money": 50,
+    "food_rows": 20,
+    "slow_growth": true,
+    "growth_cities": [
+      [
+        142,
+        76
+      ]
+    ]
+  },
+  "control": {
+    "fixes": [],
+    "start_digest": "fa1ddfaa8df39399001ec72ad126fcb58de959edd2cea634d38d844ebede25e9",
+    "daily": [
+      {
+        "turn": 276,
+        "cities": 9,
+        "units": 49,
+        "gold": 88,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "142,76": {
+            "name": "Ur",
+            "size": 3,
+            "food": 3,
+            "food_box": 80,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 1
+          }
+        }
+      },
+      {
+        "turn": 277,
+        "cities": 9,
+        "units": 49,
+        "gold": 91,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "142,76": {
+            "name": "Ur",
+            "size": 4,
+            "food": 3,
+            "food_box": 3,
+            "disorder": false,
+            "shields": 3,
+            "walls": true,
+            "infantry": 1
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 278,
+        "cities": 9,
+        "units": 50,
+        "gold": 94,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "142,76": {
+            "name": "Ur",
+            "size": 4,
+            "food": 3,
+            "food_box": 6,
+            "disorder": false,
+            "shields": 3,
+            "walls": true,
+            "infantry": 1
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 279,
+        "cities": 9,
+        "units": 50,
+        "gold": 97,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "142,76": {
+            "name": "Ur",
+            "size": 4,
+            "food": 3,
+            "food_box": 9,
+            "disorder": false,
+            "shields": 3,
+            "walls": true,
+            "infantry": 1
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 280,
+        "cities": 9,
+        "units": 51,
+        "gold": 100,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "142,76": {
+            "name": "Ur",
+            "size": 4,
+            "food": 3,
+            "food_box": 12,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 1
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      }
+    ],
+    "orders": {
+      "end_turn": 4
+    },
+    "terminal": null
+  },
+  "treatment": {
+    "fixes": [
+      "citizens"
+    ],
+    "start_digest": "fa1ddfaa8df39399001ec72ad126fcb58de959edd2cea634d38d844ebede25e9",
+    "daily": [
+      {
+        "turn": 276,
+        "cities": 9,
+        "units": 49,
+        "gold": 88,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "142,76": {
+            "name": "Ur",
+            "size": 3,
+            "food": 3,
+            "food_box": 80,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 1
+          }
+        }
+      },
+      {
+        "turn": 277,
+        "cities": 9,
+        "units": 49,
+        "gold": 91,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "142,76": {
+            "name": "Ur",
+            "size": 4,
+            "food": 1,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 1
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 278,
+        "cities": 9,
+        "units": 50,
+        "gold": 94,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "142,76": {
+            "name": "Ur",
+            "size": 4,
+            "food": 1,
+            "food_box": 2,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 1
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 279,
+        "cities": 9,
+        "units": 50,
+        "gold": 97,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "142,76": {
+            "name": "Ur",
+            "size": 4,
+            "food": 1,
+            "food_box": 3,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 1
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 280,
+        "cities": 9,
+        "units": 50,
+        "gold": 100,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "142,76": {
+            "name": "Ur",
+            "size": 4,
+            "food": 1,
+            "food_box": 4,
+            "disorder": false,
+            "shields": 2,
+            "walls": true,
+            "infantry": 1
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      }
+    ],
+    "orders": {
+      "work": 1,
+      "end_turn": 4
+    },
+    "terminal": null
+  }
+}

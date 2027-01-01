@@ -1,0 +1,142 @@
+{
+  "commit": "7a85c9db",
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "policy": "original-units-1",
+  "scenario": "Scenario/AE3500 5Y Egyptians Prince Roving/AE-3500B.SCN",
+  "civ": 4,
+  "seed": 32104,
+  "until": 211,
+  "settings": {
+    "defend": [],
+    "guards": 3,
+    "money": 50,
+    "support_at_zero": false,
+    "food_rows": null,
+    "slow_growth": false,
+    "growth_cities": null
+  },
+  "control": {
+    "fixes": [],
+    "start_digest": "dfec79064a3ee5970a3bff466ba90ab40c46476ff476486a81c46ede9c26d4bb",
+    "daily": [
+      {
+        "turn": 208,
+        "cities": 10,
+        "units": 34,
+        "gold": 247,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 3,
+        "watched": {}
+      },
+      {
+        "turn": 209,
+        "cities": 10,
+        "units": 31,
+        "gold": 252,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {},
+        "units_gone": 3,
+        "cities_lost": []
+      },
+      {
+        "turn": 210,
+        "cities": 10,
+        "units": 31,
+        "gold": 257,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {},
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 211,
+        "cities": 10,
+        "units": 31,
+        "gold": 262,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {},
+        "units_gone": 0,
+        "cities_lost": []
+      }
+    ],
+    "orders": {
+      "end_turn": 3
+    },
+    "terminal": null
+  },
+  "treatment": {
+    "fixes": [
+      "support"
+    ],
+    "start_digest": "dfec79064a3ee5970a3bff466ba90ab40c46476ff476486a81c46ede9c26d4bb",
+    "daily": [
+      {
+        "turn": 208,
+        "cities": 10,
+        "units": 34,
+        "gold": 247,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 3,
+        "watched": {}
+      },
+      {
+        "turn": 209,
+        "cities": 10,
+        "units": 33,
+        "gold": 252,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {},
+        "units_gone": 1,
+        "cities_lost": []
+      },
+      {
+        "turn": 210,
+        "cities": 10,
+        "units": 33,
+        "gold": 257,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {},
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 211,
+        "cities": 10,
+        "units": 33,
+        "gold": 262,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {},
+        "units_gone": 0,
+        "cities_lost": []
+      }
+    ],
+    "orders": {
+      "home_city": 2,
+      "end_turn": 3
+    },
+    "terminal": null
+  }
+}

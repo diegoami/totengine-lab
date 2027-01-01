@@ -1,0 +1,24 @@
+{
+  "verdict": null,
+  "won": null,
+  "own": null,
+  "turn": 261,
+  "board": null,
+  "arm": "proactive",
+  "fixes": [
+    "support"
+  ],
+  "commit": "7a85c9db",
+  "scenario": "Scenario/AE3500 Babylon Prince Roving/AE-3500B.SCN",
+  "seed": 782403,
+  "home_city_orders": 3,
+  "terminal": {
+    "ending": "Some(Ending { cause: Defeat, turn: 261, year: -910, civ: Some(2), score: Some(Score { citizens: 0, achievements: 0, pollution: 0, peace: 0, future: 0, barbarians: -25, casualties: 0, betrayals: 0, ship: 0, total: 0, bonus: 0 }) })",
+    "event": "Some(EventGameOver { turn: 261, endscreens: true })",
+    "reason": "GameOver",
+    "turn": 261,
+    "type": "game_over",
+    "won": null
+  },
+  "support_at_zero": true
+}
