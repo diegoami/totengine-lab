@@ -47,11 +47,12 @@ T60. Two games occupied Tyre, neither advanced to Gaza, and the third lost
 its Anatolian bridgehead.
 
 To reproduce the development win on the Cloud desktop, open ToTEngine and
-click **Watch Alexander AI (King)**. The launcher uses the archived
+choose **Watch Alexander AI (King)** on the title screen or under **Game**.
+The launcher uses the archived
 development player and prefills seed 32103. A separate stock seat replay
 reproduced the 21/30 victory and the same terminal board.
 
-[ToTEngine launcher guide](https://github.com/diegoami/totengine-walkthroughs/tree/4d337d7/campaigns/alexander-prince/king-ai)
+[ToTEngine launcher guide](https://github.com/diegoami/totengine-walkthroughs/tree/c926036/campaigns/alexander-prince/king-ai)
 
 The archived desktop script can also start the game from Terminal.
 
