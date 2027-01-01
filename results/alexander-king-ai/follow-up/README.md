@@ -30,8 +30,8 @@ game and finished at 20/30. It took Memphis but never took Ancyra.
 | 32117 | 8 | 7 | Decisive Defeat |
 | 32118 | 17 | 14 | Marginal Defeat |
 
-Seeds 32105–32107 used successive revisions. Seeds 32108–32111 and
-32113–32115 and 32116–32118 were frozen batches. The siege-scout revision tested on seed
+Seeds 32105–32107 used successive revisions. Seeds 32108–32111,
+32113–32115, and 32116–32118 were three frozen batches. The siege-scout revision tested on seed
 32112 reached 18/30 with both Gaza and Ancyra, stalled before Pelusium,
 then lost Gaza. The port support revision tested on seeds 32113–32115
 did not take Gaza. In each of those games Tyre first held after T78.
@@ -44,12 +44,16 @@ and Ancyra. Against the longer Anatolian sieges on the fresh seeds, the
 southern timetable remained too slow. The final batch tested immediate
 unloading and the southern road landing if Tyre was still contested from
 T60. Two games occupied Tyre, neither advanced to Gaza, and the third lost
-its Anatolian bridgehead. The launcher promotion is pending a fresh win.
+its Anatolian bridgehead.
 
-To play the development game again and open its outcome on the Cloud desktop,
-run this from Terminal. The native desktop run displayed **Macedonian
-Marginal Victory** with 21 of 30 objectives on seed 32103. A separate stock
-seat replay reproduced the same board.
+To reproduce the development win on the Cloud desktop, open ToTEngine and
+click **Watch Alexander AI (King)**. The launcher uses the archived
+development player and prefills seed 32103. A separate stock seat replay
+reproduced the 21/30 victory and the same terminal board.
+
+[ToTEngine launcher guide](https://github.com/diegoami/totengine-walkthroughs/tree/4d337d7/campaigns/alexander-prince/king-ai)
+
+The archived desktop script can also start the game from Terminal.
 
 ```sh
 /workspace/lab/results/alexander-king-ai/follow-up/development/run-king-development.sh

@@ -19,7 +19,7 @@ opening purchases, the Anatolian advance, and the siege crossing. The furthest
 Egyptian advance reached Pelusium. None of these trials captured Memphis.
 Egyptian and Persian positions required more protection against retaliation.
 
-The desktop launcher ships v7. Seed 32103 reached the most milestones of
+The desktop launcher shipped v7 during these trials. Seed 32103 reached the most milestones of
 the hand route, and the native launch from the title menu ran it from turn one
 and replayed to the same 16/30 result. The terminal board is
 `b759d9bf8880d553`. The client shows the last played turn (149) in the map
