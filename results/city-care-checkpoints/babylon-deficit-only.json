@@ -1,0 +1,21 @@
+{
+  "arm": "deficit-only",
+  "fixes": [
+    "support"
+  ],
+  "terminal": {
+    "board": "3f2c0f3f37ae01ac",
+    "deciding": 4,
+    "own": 4,
+    "reason": "deadline",
+    "total": 7,
+    "turn": 352,
+    "type": "game_over",
+    "verdict": "Stalemate",
+    "won": false
+  },
+  "commit": "7a85c9db",
+  "scenario": "Scenario/AE3500 Babylon Prince Roving/AE-3500B.SCN",
+  "seed": 782403,
+  "home_city_orders": 0
+}

@@ -1,0 +1,236 @@
+{
+  "commit": "7a85c9db",
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "policy": "original-units-1",
+  "scenario": "Scenario/AE3500 5Y Egyptians Prince Roving/AE-3500B.SCN",
+  "civ": 4,
+  "seed": 32104,
+  "until": 247,
+  "settings": {
+    "defend": [],
+    "guards": 3,
+    "money": 50,
+    "support_at_zero": false,
+    "food_rows": 20,
+    "slow_growth": true,
+    "growth_cities": [
+      [
+        55,
+        83
+      ]
+    ]
+  },
+  "control": {
+    "fixes": [],
+    "start_digest": "fc1c4e3d0502c12703a0e4e3baeabca32accf638e0f2f06d59a36d2362da2edf",
+    "daily": [
+      {
+        "turn": 244,
+        "cities": 10,
+        "units": 38,
+        "gold": 510,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "55,83": {
+            "name": "Tanis",
+            "size": 5,
+            "food": 3,
+            "food_box": 120,
+            "disorder": false,
+            "shields": 0,
+            "walls": true,
+            "infantry": 0
+          }
+        }
+      },
+      {
+        "turn": 245,
+        "cities": 10,
+        "units": 38,
+        "gold": 506,
+        "objectives": 1,
+        "disorder": 1,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "55,83": {
+            "name": "Tanis",
+            "size": 6,
+            "food": 2,
+            "food_box": 2,
+            "disorder": true,
+            "shields": 1,
+            "walls": true,
+            "infantry": 0
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 246,
+        "cities": 10,
+        "units": 38,
+        "gold": 502,
+        "objectives": 1,
+        "disorder": 1,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "55,83": {
+            "name": "Tanis",
+            "size": 6,
+            "food": 2,
+            "food_box": 4,
+            "disorder": true,
+            "shields": 1,
+            "walls": true,
+            "infantry": 0
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 247,
+        "cities": 10,
+        "units": 38,
+        "gold": 498,
+        "objectives": 1,
+        "disorder": 1,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "55,83": {
+            "name": "Tanis",
+            "size": 6,
+            "food": 2,
+            "food_box": 6,
+            "disorder": true,
+            "shields": 1,
+            "walls": true,
+            "infantry": 0
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      }
+    ],
+    "orders": {
+      "end_turn": 3
+    },
+    "terminal": null
+  },
+  "treatment": {
+    "fixes": [
+      "support",
+      "citizens"
+    ],
+    "start_digest": "fc1c4e3d0502c12703a0e4e3baeabca32accf638e0f2f06d59a36d2362da2edf",
+    "daily": [
+      {
+        "turn": 244,
+        "cities": 10,
+        "units": 38,
+        "gold": 510,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "55,83": {
+            "name": "Tanis",
+            "size": 5,
+            "food": 3,
+            "food_box": 120,
+            "disorder": false,
+            "shields": 0,
+            "walls": true,
+            "infantry": 0
+          }
+        }
+      },
+      {
+        "turn": 245,
+        "cities": 10,
+        "units": 38,
+        "gold": 508,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "55,83": {
+            "name": "Tanis",
+            "size": 6,
+            "food": 1,
+            "food_box": 1,
+            "disorder": false,
+            "shields": 0,
+            "walls": true,
+            "infantry": 0
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 246,
+        "cities": 10,
+        "units": 38,
+        "gold": 506,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "55,83": {
+            "name": "Tanis",
+            "size": 6,
+            "food": 1,
+            "food_box": 2,
+            "disorder": false,
+            "shields": 0,
+            "walls": true,
+            "infantry": 0
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      },
+      {
+        "turn": 247,
+        "cities": 10,
+        "units": 38,
+        "gold": 504,
+        "objectives": 1,
+        "disorder": 0,
+        "food_debt": 0,
+        "shield_deficit": 0,
+        "watched": {
+          "55,83": {
+            "name": "Tanis",
+            "size": 6,
+            "food": 1,
+            "food_box": 3,
+            "disorder": false,
+            "shields": 0,
+            "walls": true,
+            "infantry": 0
+          }
+        },
+        "units_gone": 0,
+        "cities_lost": []
+      }
+    ],
+    "orders": {
+      "work": 3,
+      "end_turn": 3
+    },
+    "terminal": null
+  }
+}
